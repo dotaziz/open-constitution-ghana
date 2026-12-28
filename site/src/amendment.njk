@@ -4,6 +4,7 @@ pagination: { data: model.acts, size: 1, alias: act }
 permalink: "/amendments/{{ act.slug }}/"
 eleventyComputed:
   title: "{{ act.number }}"
+  description: "{{ act.short_title }} ({{ act.number }}): the old and new wording of each article of Ghana’s Constitution it changed."
 ---
 {% import "macros.njk" as m %}
 <h1>{{ act.short_title }}</h1>

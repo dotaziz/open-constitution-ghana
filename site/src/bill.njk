@@ -4,6 +4,7 @@ pagination: { data: model.bills, size: 1, alias: bill }
 permalink: "/bills/{{ bill.slug }}/"
 eleventyComputed:
   title: "{{ bill.title | safe }}"
+  description: "{{ bill.title | safe }}: what it would change in Ghana’s 1992 Constitution, its timeline and its status."
 ---
 <h1>{{ bill.title }}</h1>
 <p class="alert"><strong>{{ bill.statusLabel }}{% if not bill.status.verified %} (not confirmed){% endif %}.</strong> {{ bill.status.detail }}</p>

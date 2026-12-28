@@ -4,6 +4,7 @@ pagination: { data: model.schedules, size: 1, alias: schedule }
 permalink: "/schedule/{{ schedule.num }}/"
 eleventyComputed:
   title: "{{ schedule.title }}"
+  description: "{{ schedule.title }}, from Ghana’s 1992 Constitution."
 ---
 {% import "macros.njk" as m %}
 <div data-pagefind-body>

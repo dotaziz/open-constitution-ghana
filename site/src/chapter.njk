@@ -4,6 +4,7 @@ pagination: { data: model.chapters, size: 1, alias: chapter }
 permalink: "/chapter/{{ chapter.num }}/"
 eleventyComputed:
   title: "Chapter {{ chapter.num }}: {{ chapter.title }}"
+  description: "Chapter {{ chapter.num }} of Ghana’s 1992 Constitution, {{ chapter.title }}: articles {{ chapter.articles[0].num }} to {{ (chapter.articles | last).num }}."
 ---
 <h1><span class="num">{{ chapter.num }}</span> {{ chapter.title }}</h1>
 <ul class="contents">

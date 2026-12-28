@@ -4,7 +4,8 @@ pagination: { data: model.articles, size: 1, alias: article }
 permalink: "{{ article.url }}"
 scripts: [article.js]
 eleventyComputed:
-  title: "Article {{ article.num }}: {{ article.title | safe }}"
+  title: "Article {{ article.num }} of Ghana’s Constitution: {{ article.title | safe }}"
+  description: "{{ article.description | safe }}"
 ---
 {% import "macros.njk" as m %}
 <div class="reading">

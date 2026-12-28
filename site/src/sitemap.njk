@@ -1,0 +1,13 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for path in ["/", "/preamble/", "/amendments/", "/bills/", "/proposals/", "/findings/", "/about/"] %}<url><loc>{{ site.url }}{{ path }}</loc></url>
+{% endfor %}{% for item in model.chapters %}<url><loc>{{ site.url }}/chapter/{{ item.num }}/</loc></url>
+{% endfor %}{% for item in model.articles %}<url><loc>{{ site.url }}{{ item.url }}</loc></url>
+{% endfor %}{% for item in model.schedules %}<url><loc>{{ site.url }}/schedule/{{ item.num }}/</loc></url>
+{% endfor %}{% for item in model.acts %}<url><loc>{{ site.url }}/amendments/{{ item.slug }}/</loc></url>
+{% endfor %}{% for item in model.bills %}<url><loc>{{ site.url }}/bills/{{ item.slug }}/</loc></url>
+{% endfor %}</urlset>

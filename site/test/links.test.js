@@ -35,3 +35,29 @@ test("every internal link and anchor in the built site works", { skip: !existsSy
   assert.ok(pages.length > 300);
   assert.deepEqual([...problems].slice(0, 20), []);
 });
+
+test(
+  "search engines get a distinct title, description and address for every page",
+  { skip: !existsSync(root) },
+  () => {
+    const urls = [
+      ...readFileSync(join(root, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]+)<\/loc>/g),
+    ].map((m) => m[1]);
+    assert.ok(urls.length > 340);
+    const seen = { title: new Set(), description: new Set() };
+    for (const url of urls) {
+      const html = readFileSync(
+        join(root, new URL(url).pathname.replace("/open-constitution-ghana", ""), "index.html"),
+        "utf8",
+      );
+      assert.ok(html.includes(`<link rel="canonical" href="${url}">`), url);
+      const title = html.match(/<title>([^<]+)<\/title>/)[1];
+      const description = html.match(/<meta name="description" content="([^"]+)">/)[1];
+      assert.ok(description.length > 25 && description.length < 260, `${url}: ${description}`);
+      for (const [name, value] of Object.entries({ title, description })) {
+        assert.ok(!seen[name].has(value), `${url} repeats the ${name} ${value}`);
+        seen[name].add(value);
+      }
+    }
+  },
+);

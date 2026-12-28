@@ -94,3 +94,10 @@ export function diffWords(before, after) {
   }
   return { old, now };
 }
+
+/** Cuts text at a word, for page descriptions. Straight quotes would end the attribute they sit in. */
+export function shorten(text, max) {
+  const plain = text.replaceAll('"', "'");
+  if (plain.length <= max) return plain;
+  return `${plain.slice(0, plain.lastIndexOf(" ", max)).replace(/[\s,;:-]+$/, "")}…`;
+}

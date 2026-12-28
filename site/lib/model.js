@@ -1,5 +1,5 @@
 import { readFileSync, readdirSync } from "node:fs";
-import { describePath, diffWords, escapeHtml, sentenceCase } from "./text.js";
+import { describePath, diffWords, escapeHtml, sentenceCase, shorten } from "./text.js";
 
 const DATA = new URL("../../data/", import.meta.url);
 const read = (name) => JSON.parse(readFileSync(new URL(name, DATA), "utf8"));
@@ -290,12 +290,19 @@ export function buildModel() {
     return known ? `${known.title} (${law})` : law;
   };
 
+  const textOf = new Map(
+    corpus.map((item) => [item.id, item.units.map((unit) => unit.text).join(" ")]),
+  );
   const articles = provisions.filter((item) => item.kind === "article");
   for (const [index, article] of articles.entries()) {
     const brief = (item) => item && { num: item.num, title: item.title, url: item.url };
     article.previous = brief(articles[index - 1]);
     article.next = brief(articles[index + 1]);
     article.chapterTitle = CHAPTERS[article.chapter - 1];
+    article.description = shorten(
+      `Article ${article.num}, ${article.title}: ${textOf.get(article.id)}`,
+      158,
+    );
     article.accessibleName = [
       `Article ${article.num}`,
       article.title,
