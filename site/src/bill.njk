@@ -1,0 +1,29 @@
+---
+layout: base.njk
+pagination: { data: model.bills, size: 1, alias: bill }
+permalink: "/bills/{{ bill.slug }}/"
+eleventyComputed:
+  title: "{{ bill.title | safe }}"
+---
+<h1>{{ bill.title }}</h1>
+<p class="alert"><strong>{{ bill.statusLabel }}{% if not bill.status.verified %} (not confirmed){% endif %}.</strong> {{ bill.status.detail }}</p>
+{% if bill.sponsor %}<p>Sponsor: {{ bill.sponsor }}</p>{% endif %}
+{% set note = billNotes[bill.id] %}
+{% if bill.amended_text %}
+<section><h2>Latest proposed wording</h2>
+<p>Amended on {{ bill.amended_text.date | date }}. This is a proposal and has not become law.{% if note.latest %} {{ note.latest }}{% endif %}</p>
+<blockquote><p>{{ bill.amended_text.clause_1 }}</p></blockquote>
+{% if note.source %}<p>Source: <a href="{{ note.source }}">{{ note.sourceTitle }}</a>.</p>{% endif %}
+{% if note.unchanged %}<p>{{ note.unchanged }}</p>{% endif %}
+</section>
+{% endif %}
+{% if bill.provisions.length %}
+<section><h2>{{ 'Original version as gazetted' if bill.amended_text else 'What it would change' }}</h2>
+<ul>{% for p in bill.provisions %}<li>{% if p.article %}<a href="/article/{{ p.article }}/">{{ p.provision | replace("art ", "Article ") }}</a>{% else %}{{ p.provision }}{% endif %}: {{ note.original[p.article] or p.change }}{% if p.entrenched %} (entrenched){% endif %}</li>{% endfor %}</ul></section>
+{% endif %}
+{% if bill.history.length %}
+<section><h2>Timeline</h2><dl class="timeline">{% for event in bill.history %}<dt>{{ event.date }}</dt><dd>{{ event.event }}</dd>{% endfor %}</dl></section>
+{% endif %}
+{% if bill.sources.length %}
+<section><h2>Sources</h2><ul class="sources">{% for source in bill.sources %}<li><a href="{{ source.url or source }}">{{ source.title or source.url or source }}</a></li>{% endfor %}</ul></section>
+{% endif %}

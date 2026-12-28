@@ -1,0 +1,467 @@
+{
+ "pdfPages": [
+  11,
+  20
+ ],
+ "pages": [
+  {
+   "pdfPage": 11,
+   "side": "left",
+   "printedPage": "xv",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 162: \"Freedom and Responsibility of the Media\" (ours has no \"the\")."
+    ]
+   }
+  },
+  {
+   "pdfPage": 11,
+   "side": "right",
+   "printedPage": "xvi",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 183: \"The Central Bank\" (ours has no \"The\")."
+    ]
+   }
+  },
+  {
+   "pdfPage": 12,
+   "side": "left",
+   "printedPage": "xvii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 12,
+   "side": "right",
+   "printedPage": "xviii",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 202: \"The Inspector-General of Police and ...\" (ours has no \"The\")."
+    ]
+   }
+  },
+  {
+   "pdfPage": 13,
+   "side": "left",
+   "printedPage": "xix",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 223: \"Terms and Conditions of Service of Commission\" (ours: Commissioners)."
+    ]
+   }
+  },
+  {
+   "pdfPage": 13,
+   "side": "right",
+   "printedPage": "xx",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 14,
+   "side": "left",
+   "printedPage": "xxi",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 14,
+   "side": "right",
+   "printedPage": "xxii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 15,
+   "side": "left",
+   "printedPage": "xxiii",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "notes": [
+    "The contents entry for article 292 is misnumbered 192."
+   ]
+  },
+  {
+   "pdfPage": 15,
+   "side": "right",
+   "printedPage": null,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "preamble"
+   ]
+  },
+  {
+   "pdfPage": 16,
+   "side": "left",
+   "printedPage": 1,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/1",
+    "art/2"
+   ]
+  },
+  {
+   "pdfPage": 16,
+   "side": "right",
+   "printedPage": 2,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/2",
+    "art/3"
+   ]
+  },
+  {
+   "pdfPage": 17,
+   "side": "left",
+   "printedPage": 3,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/3"
+   ]
+  },
+  {
+   "pdfPage": 17,
+   "side": "right",
+   "printedPage": 4,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/4",
+    "art/5"
+   ]
+  },
+  {
+   "pdfPage": 18,
+   "side": "left",
+   "printedPage": 5,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/5"
+   ]
+  },
+  {
+   "pdfPage": 18,
+   "side": "right",
+   "printedPage": 6,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/6",
+    "art/7"
+   ]
+  },
+  {
+   "pdfPage": 19,
+   "side": "left",
+   "printedPage": 7,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/7",
+    "art/8",
+    "art/9"
+   ],
+   "notes": [
+    "An edge image inside the PDF covers most of the first four lines (end of article 7(5)). It was removed and the lines were read in full; they match."
+   ]
+  },
+  {
+   "pdfPage": 19,
+   "side": "right",
+   "printedPage": 8,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/9",
+    "art/10"
+   ]
+  },
+  {
+   "pdfPage": 20,
+   "side": "left",
+   "printedPage": 9,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/11"
+   ]
+  },
+  {
+   "pdfPage": 20,
+   "side": "right",
+   "printedPage": 10,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/11"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "preamble",
+   "path": "[2]",
+   "ours": "We the People of Ghana,",
+   "scan": "We the people of Ghana,",
+   "change": {
+    "ours": "People",
+    "scan": "people"
+   },
+   "pdfPage": 15,
+   "printedPage": null,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "We the people of Ghana,"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "preamble",
+   "path": "[6]",
+   "ours": "Freedom, Justice, Probity and Accountability;",
+   "scan": "Freedom, Justice, Probity, and Accountability;",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 15,
+   "printedPage": null,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Freedom, Justice, Probity, and Accountability;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/1",
+   "path": "(1)",
+   "ours": "and within the limits laid down in this Constitution.",
+   "scan": "and within the limits laid down in the Constitution.",
+   "change": {
+    "ours": "this",
+    "scan": "the"
+   },
+   "pdfPage": 16,
+   "printedPage": 1,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "and within the limits laid down in the Constitution."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/2",
+   "path": "",
+   "ours": "2.",
+   "scan": "2",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 16,
+   "printedPage": 1,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "2"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/2",
+   "path": "(1)(a)",
+   "ours": "enactment or anything contained in or done under the authority of that or any",
+   "scan": "enactment or anything contained in or done, under the authority of that or any",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 16,
+   "printedPage": 1,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "enactment or anything contained in or done, under the authority of that or any"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/3",
+   "path": "(2)",
+   "ours": "any other person or any class of persons, or persons generally is unlawful.",
+   "scan": "any other person or any class of person, or persons generally is unlawful.",
+   "change": {
+    "ours": "persons",
+    "scan": "person"
+   },
+   "pdfPage": 16,
+   "printedPage": 2,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "any other person or any class of person, or persons generally is unlawful."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/5",
+   "path": "(2)(b)",
+   "ours": "or not the alteration involves the creation of a new region; or",
+   "scan": "or not the alteration involves the creation or a new region; or",
+   "change": {
+    "ours": "of",
+    "scan": "or"
+   },
+   "pdfPage": 17,
+   "printedPage": 4,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "or not the alteration involves the creation or a new region; or"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "\"creation or a new region\" for \"creation of a new region\"."
+  },
+  {
+   "id": "art/6",
+   "path": "(1)",
+   "ours": "continue to be a citizen of Ghana.",
+   "scan": "continue to be a citizen of Ghana",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 18,
+   "printedPage": 6,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "continue to be a citizen of Ghana"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/8",
+   "path": "",
+   "ours": "(1) A citizen of Ghana may hold the citizenship of any other country in addition to his citizenship of Ghana. (2) Without prejudice to article 94(2)(a) of the Constitution, no citizen of Ghana shall qualify to be appointed as a holder of any office specified in this clause if he holds the citizenship of any other country in addition to his citizenship of Ghana- (a) Ambassador or High Commissioner; (b) Secretary to the Cabinet; (c) Chief of Defence Staff or any Service Chief; (d) Inspector-General of Police; (e) Commissioner, Customs, Excise and Preventive Service; (f) Director of Immigration Service; and (g) any office specified by an Act of Parliament. (3) Where the law of a country requires a person who marries a citizen of that country to renounce the citizenship of his own country by virtue of that marriage, a citizen of Ghana who is deprived of his citizenship of Ghana by virtue of that marriage shall, on the dissolution of that marriage, become a citizen of Ghana.",
+   "scan": "(1) Subject to this article, a citizen of Ghana shall cease forthwith to be a citizen of Ghana if, on attaining the age of twenty-one years, he, by a voluntary act, other than marriage, acquires or retains the citizenship of a country other than Ghana. (2) A person who becomes a citizen of Ghana by registration and immediately after the day on which he becomes a citizen of Ghana is also a citizen of some other country, shall cease to be a citizen of Ghana unless he has renounced his citizenship of that other country, taken an oath of allegiance specified in the Second Schedule to this Constitution and made and registered such declaration of his intentions concerning residence as may be prescribed by law, or unless he has obtained an extension of time for taking those steps and the extended period has not expired. (3) A Ghanaian citizen who loses his Ghanaian citizenship as a result of the acquisition or possession of the citizenship of a country other than Ghana shall, on the renunciation of his citizenship of that other country, become a citizen of Ghana. (4) Where the law of a country, other than Ghana, requires a person who marries a citizen of that country to renounce the citizenship of his own country by virtue of that marriage, a citizen of Ghana who is deprived of his citizenship of Ghana by virtue of that marriage shall, on the dissolution of that marriage, if he thereby loses his citizenship acquired by that marriage, become a citizen of Ghana.",
+   "pdfPage": 19,
+   "printedPage": 7,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) Subject to this article, a citizen of Ghana shall cease forthwith to be a citizen of Ghana if, on attaining the age of twenty-one years, he, by a voluntary act, other than marriage, acquires or retains the citizenship of a country other than Ghana. (2) A person who becomes a citizen of Ghana by registration and immediately after the day on which he becomes a citizen of Ghana is also a citizen of some other country, shall cease to be a citizen of Ghana unless he has renounced his citizenship of that other country, taken an oath of allegiance specified in the Second Schedule to this Constitution and made and registered such declaration of his intentions concerning residence as may be prescribed by law, or unless he has obtained an extension of time for taking those steps and the extended period has not expired. (3) A Ghanaian citizen who loses his Ghanaian citizenship as a result of the acquisition or possession of the citizenship of a country other than Ghana shall, on the renunciation of his citizenship of that other country, become a citizen of Ghana. (4) Where the law of a country, other than Ghana, requires a person who marries a citizen of that country to renounce the citizenship of his own country by virtue of that marriage, a citizen of Ghana who is deprived of his citizenship of Ghana by virtue of that marriage shall, on the dissolution of that marriage, if he thereby loses his citizenship acquired by that marriage, become a citizen of Ghana.",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 1. The scan prints the 1992 wording. The entry covers the whole article."
+  },
+  {
+   "id": "art/9",
+   "path": "(5)",
+   "ours": "(5) Parliament may make provision by Act of Parliament for- (a) the renunciation by any person of his citizenship of Ghana; (b) the circumstances in which a person may acquire citizenship of Ghana or cease to be a citizen of Ghana.",
+   "scan": "(5) Parliament may make provision for the renunciation by any person of his citizenship of Ghana.",
+   "pdfPage": 19,
+   "printedPage": 8,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(5) Parliament may make provision for the renunciation by any person of his citizenship of Ghana.",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 2. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/9",
+   "path": "(3)(a)",
+   "ours": "inimical to the security of the State or prejudicial to public morality or the public",
+   "scan": "inimical to the security of the State of prejudicial to public morality or the public",
+   "change": {
+    "ours": "or",
+    "scan": "of"
+   },
+   "pdfPage": 19,
+   "printedPage": 8,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "inimical to the security of the State of prejudicial to public morality or the public"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "As printed, the sentence does not parse; \"or\" is the evident sense."
+  }
+ ]
+}

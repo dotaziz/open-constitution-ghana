@@ -1,0 +1,356 @@
+{
+ "pdfPages": [
+  1,
+  10
+ ],
+ "pages": [
+  {
+   "pdfPage": 1,
+   "side": "left",
+   "printedPage": null,
+   "read": true,
+   "content": "blank",
+   "provisions": []
+  },
+  {
+   "pdfPage": 1,
+   "side": "right",
+   "printedPage": 1,
+   "read": true,
+   "content": "Act 527",
+   "provisions": [
+    "art/8"
+   ]
+  },
+  {
+   "pdfPage": 2,
+   "side": "left",
+   "printedPage": 2,
+   "read": true,
+   "content": "Act 527",
+   "provisions": [
+    "art/8",
+    "art/9",
+    "art/112"
+   ]
+  },
+  {
+   "pdfPage": 2,
+   "side": "right",
+   "printedPage": 3,
+   "read": true,
+   "content": "Act 527",
+   "provisions": [
+    "art/114",
+    "art/166",
+    "art/199"
+   ]
+  },
+  {
+   "pdfPage": 3,
+   "side": "left",
+   "printedPage": 4,
+   "read": true,
+   "content": "Act 527",
+   "provisions": [
+    "art/199",
+    "art/201",
+    "art/206",
+    "art/211"
+   ]
+  },
+  {
+   "pdfPage": 3,
+   "side": "right",
+   "printedPage": null,
+   "read": true,
+   "content": "title page",
+   "provisions": []
+  },
+  {
+   "pdfPage": 4,
+   "side": "left",
+   "printedPage": null,
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 4,
+   "side": "right",
+   "printedPage": "ii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 5,
+   "side": "left",
+   "printedPage": "iii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 5,
+   "side": "right",
+   "printedPage": "iv",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 6,
+   "side": "left",
+   "printedPage": "v",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 6,
+   "side": "right",
+   "printedPage": null,
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 7,
+   "side": "left",
+   "printedPage": "vii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 7,
+   "side": "right",
+   "printedPage": "viii",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 49: \"Voting at Election and Referenda\" (ours: Elections).",
+     "Article 51: \"Regulation for Election and Referenda\" (ours: Regulations, Elections)."
+    ]
+   }
+  },
+  {
+   "pdfPage": 8,
+   "side": "left",
+   "printedPage": "ix",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "notes": [
+    "Edge images inside the PDF cover the first entries of this page. They were removed to read it."
+   ]
+  },
+  {
+   "pdfPage": 8,
+   "side": "right",
+   "printedPage": "x",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "notes": [
+    "Edge images inside the PDF cover the first entries of this page. They were removed to read it."
+   ]
+  },
+  {
+   "pdfPage": 9,
+   "side": "left",
+   "printedPage": "xi",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 9,
+   "side": "right",
+   "printedPage": "xii",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  },
+  {
+   "pdfPage": 10,
+   "side": "left",
+   "printedPage": "xiii",
+   "read": true,
+   "content": "contents list",
+   "provisions": [],
+   "contentsList": {
+    "readings": 1,
+    "differsFromOurHeading": [
+     "Article 126: \"Composition and Mode or Exercise of Power of Judiciary\".",
+     "Article 128: \"Composition and Mode of Exercise of Power of Judiciary\", the heading of article 126 again."
+    ]
+   }
+  },
+  {
+   "pdfPage": 10,
+   "side": "right",
+   "printedPage": "xiv",
+   "read": true,
+   "content": "contents list",
+   "provisions": []
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/8",
+   "path": "(1)",
+   "ours": "his citizenship of Ghana.",
+   "scan": "his citizenship of Ghana",
+   "pdfPage": 1,
+   "printedPage": 1,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "his citizenship of Ghana"
+   },
+   "confidence": "medium",
+   "note": "The page is faded; a full stop may have been lost."
+  },
+  {
+   "id": "art/8",
+   "path": "(2)(a)",
+   "ours": "Ambassador or High Commissioner;",
+   "scan": "Ambassador or High Commissioner[; or :]",
+   "pdfPage": 1,
+   "printedPage": 1,
+   "class": "unclear",
+   "secondReading": {
+    "agrees": false,
+    "text": "Ambassador or High Commissioner[; or :]"
+   },
+   "confidence": "low",
+   "note": "Page 1 of the Act is faded and the two readers could not tell the marks apart. The comma or semicolon is the likely mark."
+  },
+  {
+   "id": "art/8",
+   "path": "(2)(d)",
+   "ours": "Inspector-General of Police;",
+   "scan": "Inspector-General of Police[; or :]",
+   "pdfPage": 1,
+   "printedPage": 1,
+   "class": "unclear",
+   "secondReading": {
+    "agrees": false,
+    "text": "Inspector-General of Police[; or :]"
+   },
+   "confidence": "low",
+   "note": "Page 1 of the Act is faded and the two readers could not tell the marks apart. The comma or semicolon is the likely mark."
+  },
+  {
+   "id": "art/8",
+   "path": "(2)(e)",
+   "ours": "Commissioner, Customs",
+   "scan": "Commissioner[, or .] Customs",
+   "pdfPage": 1,
+   "printedPage": 1,
+   "class": "unclear",
+   "secondReading": {
+    "agrees": false,
+    "text": "Commissioner[, or .] Customs"
+   },
+   "confidence": "low",
+   "note": "Page 1 of the Act is faded and the two readers could not tell the marks apart. The comma or semicolon is the likely mark."
+  },
+  {
+   "id": "art/8",
+   "path": "(3)",
+   "ours": "(3) Where the law of a country",
+   "scan": "3. Where the law of a country",
+   "pdfPage": 2,
+   "printedPage": 2,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "3. Where the law of a country"
+   },
+   "confidence": "high",
+   "note": "The clause marker is printed \"3.\" and not \"(3)\"."
+  },
+  {
+   "id": "art/8",
+   "path": "(3)",
+   "ours": "his own country",
+   "scan": "his own Country",
+   "pdfPage": 2,
+   "printedPage": 2,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "his own Country"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "art/9",
+   "path": "(5)(b)",
+   "ours": "cease to be a citizen of Ghana.",
+   "scan": "cease to be a citizen of Ghana",
+   "pdfPage": 2,
+   "printedPage": 2,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "cease to be a citizen of Ghana"
+   },
+   "confidence": "high",
+   "note": "No full stop before or after the closing quotation mark."
+  },
+  {
+   "id": "art/114",
+   "path": "",
+   "ours": "on his death or on his ceasing to be a member",
+   "scan": "on his death or on ceasing to be a member",
+   "pdfPage": 2,
+   "printedPage": 3,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "on his death or on ceasing to be a member"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "alreadyRecorded": true,
+   "note": "Text of Act 527 section 4."
+  },
+  {
+   "id": "art/114",
+   "path": "",
+   "ours": "as a member of Parliament, or where he vacates",
+   "scan": "as a member of Parliament or where he vacates",
+   "pdfPage": 2,
+   "printedPage": 3,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "as a member of Parliament or where he vacates"
+   },
+   "confidence": "high",
+   "note": "Text of Act 527 section 4."
+  },
+  {
+   "id": "art/166",
+   "path": "(1)(a)(xi)",
+   "ours": "the Association of Private Broadcasters.",
+   "scan": "the Association of Private Broadcasters\";",
+   "pdfPage": 2,
+   "printedPage": 3,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Association of Private Broadcasters'';"
+   },
+   "confidence": "high",
+   "note": "Text of Act 527 section 5(a). The semicolon stands after the closing quotation mark and may belong to the Act. Item (b) follows item (xi) in the consolidated article."
+  }
+ ]
+}

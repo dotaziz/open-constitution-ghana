@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="preload" href="/assets/fonts/andika-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/assets/find.js"></script>
+  {% for script in scripts %}<script type="module" src="/assets/{{ script }}"></script>{% endfor %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="notice">Draft site. The text is unofficial and still being checked. It is not legal advice. <a href="/about/">How we check it</a></p>
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="36" height="36">{{ site.name }}</a>
+    <nav aria-label="Main">
+      {% for item in [["/", "Constitution"], ["/amendments/", "Changes"], ["/bills/", "Bills"], ["/proposals/", "Proposals"], ["/findings/", "Findings"]] %}
+      <a href="{{ item[0] }}"{% if page.url == item[0] %} aria-current="page"{% endif %}>{{ item[1] }}</a>
+      {% endfor %}
+      {% if not config.readOnly %}<a href="/suggest/"{% if page.url == "/suggest/" %} aria-current="page"{% endif %}>Suggest a change</a>{% elif config.reportUrl %}<a href="{{ config.reportUrl }}">Report a mistake</a>{% endif %}
+    </nav>
+    <form class="find" id="find" action="/search/" role="search">
+      <label for="find-input">Find an article</label>
+      <input id="find-input" name="q" type="search" placeholder="Number or word, such as 21 or citizenship" autocomplete="off" aria-controls="find-results">
+      <ul id="find-results" hidden></ul>
+    </form>
+  </header>
+  <main id="main">{{ content | safe }}</main>
+  <footer class="foot">
+    <p>The official text is the one published by the Republic of Ghana. Ours comes from public copies compared with each other. <a href="/about/">Sources and limits</a></p>
+    {% if not config.readOnly %}<p><a href="/suggest/">Suggest a change</a> <a href="/suggestions/">Suggestions and decisions</a> <a href="/review/">For reviewers</a></p>{% endif %}
+  </footer>
+</body>
+</html>

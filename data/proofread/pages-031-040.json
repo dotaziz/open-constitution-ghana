@@ -1,0 +1,578 @@
+{
+ "pdfPages": [
+  31,
+  40
+ ],
+ "pages": [
+  {
+   "pdfPage": 31,
+   "side": "left",
+   "printedPage": 31,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/34",
+    "art/35"
+   ]
+  },
+  {
+   "pdfPage": 31,
+   "side": "right",
+   "printedPage": 32,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/35",
+    "art/36"
+   ]
+  },
+  {
+   "pdfPage": 32,
+   "side": "left",
+   "printedPage": 33,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/36"
+   ]
+  },
+  {
+   "pdfPage": 32,
+   "side": "right",
+   "printedPage": 34,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/36",
+    "art/37"
+   ]
+  },
+  {
+   "pdfPage": 33,
+   "side": "left",
+   "printedPage": 35,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/37",
+    "art/38",
+    "art/39"
+   ]
+  },
+  {
+   "pdfPage": 33,
+   "side": "right",
+   "printedPage": 36,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/39",
+    "art/40",
+    "art/41"
+   ]
+  },
+  {
+   "pdfPage": 34,
+   "side": "left",
+   "printedPage": 37,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/41"
+   ]
+  },
+  {
+   "pdfPage": 34,
+   "side": "right",
+   "printedPage": 38,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/42",
+    "art/43",
+    "art/44"
+   ]
+  },
+  {
+   "pdfPage": 35,
+   "side": "left",
+   "printedPage": 39,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/45",
+    "art/46",
+    "art/47"
+   ]
+  },
+  {
+   "pdfPage": 35,
+   "side": "right",
+   "printedPage": 40,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/47",
+    "art/48",
+    "art/49"
+   ]
+  },
+  {
+   "pdfPage": 36,
+   "side": "left",
+   "printedPage": 41,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/49",
+    "art/50",
+    "art/51",
+    "art/52"
+   ]
+  },
+  {
+   "pdfPage": 36,
+   "side": "right",
+   "printedPage": 42,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/52",
+    "art/53",
+    "art/54",
+    "art/55"
+   ]
+  },
+  {
+   "pdfPage": 37,
+   "side": "left",
+   "printedPage": 43,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/55"
+   ]
+  },
+  {
+   "pdfPage": 37,
+   "side": "right",
+   "printedPage": 44,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/56"
+   ]
+  },
+  {
+   "pdfPage": 38,
+   "side": "left",
+   "printedPage": 45,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/57",
+    "art/58"
+   ]
+  },
+  {
+   "pdfPage": 38,
+   "side": "right",
+   "printedPage": 46,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/58",
+    "art/59",
+    "art/60"
+   ]
+  },
+  {
+   "pdfPage": 39,
+   "side": "left",
+   "printedPage": 47,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/60",
+    "art/61",
+    "art/62"
+   ]
+  },
+  {
+   "pdfPage": 39,
+   "side": "right",
+   "printedPage": 48,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/62",
+    "art/63"
+   ]
+  },
+  {
+   "pdfPage": 40,
+   "side": "left",
+   "printedPage": 49,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/63",
+    "art/64"
+   ]
+  },
+  {
+   "pdfPage": 40,
+   "side": "right",
+   "printedPage": 50,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/64",
+    "art/65",
+    "art/66",
+    "art/67",
+    "art/68"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/35",
+   "path": "(1)",
+   "ours": "in the people of Ghana from whom Government derives all its powers and authority through",
+   "scan": "in the people of Ghana from whom government derives all its powers and authority through",
+   "change": {
+    "ours": "Government",
+    "scan": "government"
+   },
+   "pdfPage": 31,
+   "printedPage": 31,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "in the people of Ghana from whom government derives all its powers and authority through"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/35",
+   "path": "(6)(e)",
+   "ours": "a Government or public institution offering any service is situated in an area within any",
+   "scan": "a Government or public institution offering any services is situated in an area within any",
+   "change": {
+    "ours": "service",
+    "scan": "services"
+   },
+   "pdfPage": 31,
+   "printedPage": 32,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "a Government or public institution offering any services is situated in an area within any"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/35",
+   "path": "(9)",
+   "ours": "(9) The state shall promote among the people of Ghana",
+   "scan": "(9) The State shall promote among the people of Ghana",
+   "change": {
+    "ours": "state",
+    "scan": "State"
+   },
+   "pdfPage": 31,
+   "printedPage": 32,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(9) The State shall promote among the people of Ghana"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/36",
+   "path": "(2)(a)",
+   "ours": "order to encourage continued production and higher productivity;",
+   "scan": "order to encourage continued production and higher - productivity;",
+   "change": {
+    "ours": "",
+    "scan": "-"
+   },
+   "pdfPage": 31,
+   "printedPage": 32,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "order to encourage continued production and higher - productivity;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/36",
+   "path": "(10)",
+   "ours": "shall establish the basis for the full deployment of the creative potential of all Ghanaians",
+   "scan": "shall establish the basis for the full development of the creative potential of all Ghanaians",
+   "change": {
+    "ours": "deployment",
+    "scan": "development"
+   },
+   "pdfPage": 32,
+   "printedPage": 34,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "shall establish the basis for the full development of the creative potential of all Ghanaians"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"development\" and \"deployment\" are different objectives.",
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/41",
+   "path": "(h)",
+   "ours": "(h) to defend Ghana and render national service",
+   "scan": "(a) to defend Ghana and render national service",
+   "change": {
+    "ours": "(h)",
+    "scan": "(a)"
+   },
+   "pdfPage": 34,
+   "printedPage": 37,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) to defend Ghana and render national service"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "The print repeats the marker (a). A citation of article 41(h) has no printed counterpart."
+  },
+  {
+   "id": "art/47",
+   "path": "(1)",
+   "ours": "each constituency shall be represented by one member of Parliament.",
+   "scan": "each constituency shall be represented by one Member of Parliament.",
+   "change": {
+    "ours": "member",
+    "scan": "Member"
+   },
+   "pdfPage": 35,
+   "printedPage": 39,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "each constituency shall be represented by one Member of Parliament."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/49",
+   "path": "(4)",
+   "ours": "the votes cast, at least seventy percent voted in favour of the issue.",
+   "scan": "the votes cast, at least seventy per cent voted in favour of the issue.",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 36,
+   "printedPage": 41,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "the votes cast, at least seventy per cent voted in favour of the issue."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/50",
+   "path": "(3)",
+   "ours": "no election and that candidate shall be declared elected.",
+   "scan": "no election and that candidate shall be declare elected.",
+   "change": {
+    "ours": "declared",
+    "scan": "declare"
+   },
+   "pdfPage": 36,
+   "printedPage": 41,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "no election and that candidate shall be declare elected."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/50",
+   "path": "(4)",
+   "ours": "constituency or unit shall be postponed for twenty-one days.",
+   "scan": "constituency or unit shall be postponed for twenty one days.",
+   "change": {
+    "ours": "twenty-one",
+    "scan": "twenty one"
+   },
+   "pdfPage": 36,
+   "printedPage": 41,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "constituency or unit shall be postponed for twenty one days."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as the scan"
+   }
+  },
+  {
+   "id": "art/55",
+   "path": "(7)(c)",
+   "ours": "confined only to a part of Ghana.",
+   "scan": "confined only to a part of Ghana",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 37,
+   "printedPage": 43,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "confined only to a part of Ghana"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/55",
+   "path": "(14)(b)",
+   "ours": "to the public annually their audited accounts.",
+   "scan": "to the public annually their audited accounts,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 37,
+   "printedPage": 43,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "to the public annually their audited accounts,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/60",
+   "path": "heading",
+   "ours": "THE VICE-PRESIDENT AND SUCCESSION TO THE PRESIDENCY",
+   "scan": "THE VICE - PRESIDENT AND SUCCESSION TO THE PRESIDENCY",
+   "change": {
+    "ours": "THE VICE-PRESIDENT AND SUCCESSION TO THE PRESIDENCY",
+    "scan": "THE VICE - PRESIDENT AND SUCCESSION TO THE PRESIDENCY"
+   },
+   "pdfPage": 38,
+   "printedPage": 46,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "THE VICE - PRESIDENT AND SUCCESSION TO THE PRESIDENCY"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/62",
+   "path": "(c)",
+   "ours": "Member of Parliament, except that the disqualifications set out in paragraphs (c), (d)",
+   "scan": "Member of Parliament, except that the disqualification set out in paragraphs (c), (d)",
+   "change": {
+    "ours": "disqualifications",
+    "scan": "disqualification"
+   },
+   "pdfPage": 39,
+   "printedPage": 48,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Member of Parliament, except that the disqualification set out in paragraphs (c), (d)"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/63",
+   "path": "(1)(d)",
+   "ours": "(d) designates a person to serve as Vice-President.",
+   "scan": "(d) designated a person to serve as Vice-President.",
+   "change": {
+    "ours": "designates",
+    "scan": "designated"
+   },
+   "pdfPage": 39,
+   "printedPage": 48,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(d) designated a person to serve as Vice-President."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

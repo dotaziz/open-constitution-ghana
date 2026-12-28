@@ -1,0 +1,5482 @@
+{
+ "meta": {
+  "title": "Statutes on rights, citizenship, finance, audit, lands, minerals and natural resources, chieftaincy, public officers, information, commissions of inquiry and legal aid",
+  "retrieved": "2026-12-27",
+  "totals": {
+   "statutes": 110,
+   "with_text": 94,
+   "verified": 105,
+   "by_status": {
+    "partlyInvalid": 3,
+    "presumedInForce": 58,
+    "amendingAct": 27,
+    "repealed": 16,
+    "principalRepealed": 1,
+    "reportedRepealed": 2,
+    "unknown": 1,
+    "reportedInForce": 2
+   }
+  },
+  "verified_means": "true: number and title matched by script or read by eye in a saved copy, or, where no text was saved, read in Parliament's own list. It does not cover status, completeness of amendments or the article mapping, and nothing was checked against the Gazette.",
+  "status_values": {
+   "presumedInForce": "no repeal found in the texts used; not confirmed",
+   "partlyInvalid": "a court is reported to have struck down part; see invalidity; the rest is presumed in force",
+   "repealed": "repeal clause read in a saved later Act",
+   "reportedRepealed": "repeal known only from a list or search result",
+   "reportedInForce": "reported as enacted; no text read",
+   "amendingAct": "amends another Act; listed for the amendment chain",
+   "principalRepealed": "amends an Act that has since been repealed",
+   "unknown": "no evidence either way"
+  },
+  "implements_note": "Article links are editorial (tier T4). relation: mandated = the article directs or requires legislation; enabled = the article allows it; implements = subject match. cited_in_saved_text is a pattern match on article numbers next to \"of the Constitution\". article_mentions_legislation is a phrase match on the article text.",
+  "amended_by_note": "basis text = read in a saved copy; titleInParliamentList = inferred from the amending Act's title; searchResult = search only. Not a complete history. Amending Acts not listed here may exist.",
+  "text_note": "text/ holds machine text (text layer or 170 dpi tesseract OCR) for searching, not for quoting. Several copies are the later Revised Edition or carry a publisher's annotations, so they are not the text as enacted.",
+  "sources_not_used": [
+   "ghalii.org and judy.legal: robots.txt bars AI agents. One Act 591 page and robots/index pages were requested before this was read; nothing from them was saved.",
+   "extranet.who.int: robots.txt restricts AI services.",
+   "webarchive.archive.unhcr.org: browser check, not bypassed.",
+   "ghanalegal.com: the page titled Act 550 shows the text of the human rights commission Act; not used.",
+   "kuclawstudentsunion.com: site serves gambling spam; not used.",
+   "policyvault.africa: connection failed."
+  ],
+  "overlap_note": "also_in_core marks entries that core.json also lists."
+ },
+ "constitution_calls": [
+  {
+   "id": "art/7",
+   "path": "(1)",
+   "subject": "spouse registration",
+   "statutes": [
+    "act591"
+   ]
+  },
+  {
+   "id": "art/9",
+   "path": "(1), (4)",
+   "subject": "acquisition, loss and renunciation of citizenship",
+   "statutes": [
+    "act591"
+   ]
+  },
+  {
+   "id": "art/22",
+   "path": "(2)",
+   "subject": "property rights of spouses",
+   "statutes": []
+  },
+  {
+   "id": "art/28",
+   "path": "(1)",
+   "subject": "children",
+   "statutes": [
+    "act560",
+    "act937"
+   ]
+  },
+  {
+   "id": "art/29",
+   "path": "(8)",
+   "subject": "persons with disability",
+   "statutes": [
+    "act715"
+   ]
+  },
+  {
+   "id": "art/31",
+   "path": "(8)-(10)",
+   "subject": "state of emergency",
+   "statutes": [
+    "act472"
+   ]
+  },
+  {
+   "id": "art/174",
+   "path": "(1)",
+   "subject": "taxation only under an Act",
+   "statutes": [
+    "act915",
+    "act1083"
+   ]
+  },
+  {
+   "id": "art/179",
+   "path": "",
+   "subject": "Appropriation Act and procedure",
+   "statutes": [
+    "act921",
+    "act1126"
+   ]
+  },
+  {
+   "id": "art/181",
+   "path": "(3), (4)",
+   "subject": "loans under an Act",
+   "statutes": [
+    "act921"
+   ]
+  },
+  {
+   "id": "art/216",
+   "path": "",
+   "subject": "human rights commission",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/218",
+   "path": "",
+   "subject": "functions of the commission",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/219",
+   "path": "",
+   "subject": "powers of the commission",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/220",
+   "path": "",
+   "subject": "commission branches",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/252",
+   "path": "(5)",
+   "subject": "Common Fund Administrator",
+   "statutes": [
+    "act936"
+   ]
+  },
+  {
+   "id": "art/267",
+   "path": "(2), (9)",
+   "subject": "Administrator of Stool Lands",
+   "statutes": [
+    "act481"
+   ]
+  },
+  {
+   "id": "art/269",
+   "path": "(1)",
+   "subject": "Minerals, Forestry and Fisheries Commissions",
+   "statutes": [
+    "act450",
+    "act571",
+    "act1146"
+   ]
+  },
+  {
+   "id": "art/274",
+   "path": "(2)",
+   "subject": "membership of Regional Houses of Chiefs",
+   "statutes": [
+    "act759"
+   ]
+  },
+  {
+   "id": "art/281",
+   "path": "(2)",
+   "subject": "rules for commissions of inquiry",
+   "statutes": [
+    "ci65",
+    "ci66"
+   ]
+  },
+  {
+   "id": "art/286",
+   "path": "(5)",
+   "subject": "further officers who must declare assets",
+   "statutes": [
+    "act550"
+   ]
+  },
+  {
+   "id": "art/294",
+   "path": "(2)",
+   "subject": "legal aid",
+   "statutes": [
+    "act977"
+   ]
+  }
+ ],
+ "statutes": [
+  {
+   "id": "act591",
+   "title": "Citizenship Act, 2000",
+   "number": "Act 591",
+   "year": 2000,
+   "topic": "citizenship",
+   "assent": "2000-12-29",
+   "implements": [
+    {
+     "id": "art/6",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/7",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/8",
+     "relation": "enabled",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/9",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "partlyInvalid",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2919c743-1a29-47e2-a78c-fc40b815cd57/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act591.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2919c743-1a29-47e2-a78c-fc40b815cd57/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1774",
+     "sha256": "daad909239d24bbc4cb78e1068411075765b890ecd808073b877d54469195446",
+     "bytes": 247063,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act591.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "",
+   "invalidity": [
+    {
+     "provision": "s.16(2)(a) and (h)-(l)",
+     "case": "Francis Osei-Bonsu v Attorney-General",
+     "date": "2024-04-24",
+     "writ": null,
+     "url": "https://superlawgh.com/?p=4528",
+     "verified": false,
+     "note": "Outcome taken from press and search results. The writ number is J1/18/2023 on SuperLawGH and J1/16/2023 in one report. An unofficial copy was opened only in part. One commentary adds s.16(2)(m)."
+    },
+    {
+     "provision": "s.16(2)(m)",
+     "case": "Asare v Attorney-General",
+     "date": "2012-05-22",
+     "writ": "J1/6/2011",
+     "url": "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+     "verified": false,
+     "note": "Reported by Frimpong and Agyeman-Budu (2018) 18 AHRLJ 244 at 262. Another opened source says the reliefs were unanimously dismissed. The judgment must be read before this is stated as fact."
+    }
+   ]
+  },
+  {
+   "id": "act573",
+   "title": "Immigration Act, 2000",
+   "number": "Act 573",
+   "year": 2000,
+   "topic": "citizenship",
+   "assent": "2000-02-02",
+   "implements": [
+    {
+     "id": "art/21",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 848",
+     "basis": "titleInParliamentList",
+     "verified": false
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/65703ca0-e98b-429c-9636-ea8a2602d7c8/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act573.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/65703ca0-e98b-429c-9636-ea8a2602d7c8/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1860",
+     "sha256": "d6085dcc6e11d545a6ab57cb2d7b2bc63aed789eb90d14f09b06cea266049c0b",
+     "bytes": 307613,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act573.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 21(1)(g) and (4) allow lawful limits on entry and movement; the Act does not cite the article."
+  },
+  {
+   "id": "act560",
+   "title": "Children's Act, 1998",
+   "number": "Act 560",
+   "year": 1998,
+   "topic": "rights",
+   "assent": "1998-12-30",
+   "implements": [
+    {
+     "id": "art/28",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 651",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 937",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d333e8c0-9828-4168-8a83-7ca875153652/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act560.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d333e8c0-9828-4168-8a83-7ca875153652/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1772",
+     "sha256": "b2ec22efe56bf6d28a1f695ad4e4367fb2191f7cd40340929efd9b1f7704ed21",
+     "bytes": 452771,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act560.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 28(1) directs Parliament to enact laws on children."
+  },
+  {
+   "id": "act937",
+   "title": "Children's (Amendment) Act, 2016",
+   "number": "Act 937",
+   "year": 2016,
+   "topic": "rights",
+   "assent": "2016-11-23",
+   "implements": [
+    {
+     "id": "art/28",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha204511.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act937.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha204511.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "50de705b135b4ff7b76f636626b40190d8723abb98c1c91baf868c000f82ea98",
+     "bytes": 203812,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act937.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 560."
+  },
+  {
+   "id": "act653",
+   "title": "Juvenile Justice Act, 2003",
+   "number": "Act 653",
+   "year": 2003,
+   "topic": "rights",
+   "assent": "2003-10-28",
+   "implements": [
+    {
+     "id": "art/15",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/28",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/c8ba146c-b133-45ae-b556-e8ff58b90d43/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act653.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/c8ba146c-b133-45ae-b556-e8ff58b90d43/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1891",
+     "sha256": "2d4820c79e942ddb4ac6a2220472fb8d19d0ccfe0b86aad0ec25ea58c5383303",
+     "bytes": 319705,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act653.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 15(4) requires a juvenile offender in custody to be kept separately from an adult offender."
+  },
+  {
+   "id": "act715",
+   "title": "Persons with Disability Act, 2006",
+   "number": "Act 715",
+   "year": 2006,
+   "topic": "rights",
+   "assent": "2006-08-09",
+   "implements": [
+    {
+     "id": "art/29",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/ae413167-ee52-40a0-bea9-3941aa3b562a/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act715.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/ae413167-ee52-40a0-bea9-3941aa3b562a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1910",
+     "sha256": "31678045dcc31d192288ab71454dcb32c9df3b20986cf7f1888b0bc5398a0de3",
+     "bytes": 263563,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act715.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 29(8) directs Parliament to enact laws to enforce the article."
+  },
+  {
+   "id": "act732",
+   "title": "Domestic Violence Act, 2007",
+   "number": "Act 732",
+   "year": 2007,
+   "topic": "rights",
+   "assent": "2007-05-03",
+   "implements": [
+    {
+     "id": "art/15",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/27",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2be5a542-82ac-46ba-99a9-4c2d35cacde7/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act732.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2be5a542-82ac-46ba-99a9-4c2d35cacde7/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2448",
+     "sha256": "c8efc9583a7db468ed49108ba557f646acf48ee1b0d311542fbc51b2947cf2c4",
+     "bytes": 523552,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act732.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act694",
+   "title": "Human Trafficking Act, 2005",
+   "number": "Act 694",
+   "year": 2005,
+   "topic": "rights",
+   "assent": "2005-12-05",
+   "implements": [
+    {
+     "id": "art/16",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 784",
+     "basis": "titleInParliamentList",
+     "verified": false
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/db4580fe-fc96-43ee-86bd-03d7fd66d3c2/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act694.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/db4580fe-fc96-43ee-86bd-03d7fd66d3c2/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1859",
+     "sha256": "493b8f24dda665e9e21ade55a6b254bf0c0d94e49e50f6ecd78f06393ec1e5e6",
+     "bytes": 257438,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act694.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act491",
+   "title": "Public Order Act, 1994",
+   "number": "Act 491",
+   "year": 1994,
+   "topic": "rights",
+   "assent": "1994-12-30",
+   "implements": [
+    {
+     "id": "art/21",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/405471b0-8620-4063-8267-319f5ba4e424/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act491.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/405471b0-8620-4063-8267-319f5ba4e424/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2040",
+     "sha256": "2a67be67387792124d7f9b28dcf99db3f9504ea1ae7e1d6c9c8b1f59fabebce7",
+     "bytes": 224389,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act491.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": ""
+  },
+  {
+   "id": "act472",
+   "title": "Emergency Powers Act, 1994",
+   "number": "Act 472",
+   "year": 1994,
+   "topic": "rights",
+   "assent": "1994-02-14",
+   "implements": [
+    {
+     "id": "art/31",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/32",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/fa46e854-145f-49a0-acfe-58f44c4305c0/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act472.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/fa46e854-145f-49a0-acfe-58f44c4305c0/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1814",
+     "sha256": "945f01411b0e7498879fe5f59d74be24d6548a3012ba86bbc7978f38c62cc5e8",
+     "bytes": 129601,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act472.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": ""
+  },
+  {
+   "id": "act456",
+   "title": "Commission on Human Rights and Administrative Justice Act, 1993",
+   "number": "Act 456",
+   "year": 1993,
+   "topic": "rights",
+   "assent": "1993-07-06",
+   "implements": [
+    {
+     "id": "art/216",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/218",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/219",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/220",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/287",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/79645f9e-53a2-41b8-89ce-418c858b192a/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act456.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/79645f9e-53a2-41b8-89ce-418c858b192a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1778",
+     "sha256": "669808cbb3231f73ef4746c8d658157aa52924c045bc3afdb282e992c3a73578",
+     "bytes": 251237,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act456.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": ""
+  },
+  {
+   "id": "act244",
+   "title": "Habeas Corpus Act, 1964",
+   "number": "Act 244",
+   "year": 1964,
+   "topic": "rights",
+   "assent": "1964-05-26",
+   "implements": [
+    {
+     "id": "art/14",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/33",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/26875aa7-1123-4bfd-8a42-ec7ffc0f70a8/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act244.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/26875aa7-1123-4bfd-8a42-ec7ffc0f70a8/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1857",
+     "sha256": "33dac9e6ce9e4dbc80d29710dfb23239429ed4fcd951e8f3f165e0ca7c993f9a",
+     "bytes": 209475,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act244.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law. The repository also lists C.I. 6 of 1993, an adaptation of this Act to the Constitution (handle 123456789/2549), not saved here."
+  },
+  {
+   "id": "act1121",
+   "title": "Affirmative Action (Gender Equity) Act, 2024",
+   "number": "Act 1121",
+   "year": 2024,
+   "topic": "rights",
+   "assent": "2024-09-11",
+   "implements": [
+    {
+     "id": "art/17",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/27",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/35",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha239061.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1121.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha239061.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "6854bded907289fe39f5858d8837ae2d9c2ab425623abbd052cc09c41b051f76",
+     "bytes": 41267797,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1121.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "The print gives 11th September without a year; 2024 is from the title."
+  },
+  {
+   "id": "act651",
+   "title": "Labour Act, 2003",
+   "number": "Act 651",
+   "year": 2003,
+   "topic": "rights",
+   "assent": "2003-10-08",
+   "implements": [
+    {
+     "id": "art/24",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/16",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/ee969fe1-2e2d-4dff-af2f-5fbc8062884f/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act651.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/ee969fe1-2e2d-4dff-af2f-5fbc8062884f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1874",
+     "sha256": "1f0bd3a2916c425a1d85373fc500ac9ef8ac0a03fd92609979b28a922c564795",
+     "bytes": 443421,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act651.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act720",
+   "title": "Whistleblower Act, 2006",
+   "number": "Act 720",
+   "year": 2006,
+   "topic": "public_officers",
+   "assent": "2006-10-16",
+   "implements": [
+    {
+     "id": "art/35",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/c714237a-5eff-4edb-a53f-9a951b32056b/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act720.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/c714237a-5eff-4edb-a53f-9a951b32056b/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2054",
+     "sha256": "8c67ab4c7aa020d9ea56273a15cea3d72fdd6f79f85220f5c771635806bea5a2",
+     "bytes": 257107,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act720.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 35(8) directs the State to eradicate corrupt practices. Editorial link."
+  },
+  {
+   "id": "act975",
+   "title": "Witness Protection Act, 2018",
+   "number": "Act 975",
+   "year": 2018,
+   "topic": "public_officers",
+   "assent": "2018-08-24",
+   "implements": [
+    {
+     "id": "art/35",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/40f47072-5b5f-4a1e-a7d3-e555e1c000cf/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act975.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/40f47072-5b5f-4a1e-a7d3-e555e1c000cf/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2051",
+     "sha256": "4dee78065921e40f9d4646aac73890f93ebb0f874e4e349b62efa2bcc4b71706",
+     "bytes": 296271,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act975.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Editorial link."
+  },
+  {
+   "id": "pndcl111",
+   "title": "Intestate Succession Act, 1985",
+   "number": "P.N.D.C.L. 111",
+   "year": 1985,
+   "topic": "rights",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/22",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "P.N.D.C.L. 264",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/73de8594-eb37-47a8-b1d0-4e680d6698ab/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/pndcl111.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/73de8594-eb37-47a8-b1d0-4e680d6698ab/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2457",
+     "sha256": "13eaeedc49b5428e373aab3b585d0f02bbb251d7650f35808e5d53a7f9e97fe9",
+     "bytes": 348458,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/pndcl111.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law. Art 22(1) covers reasonable provision for a surviving spouse. It is not the legislation on spouses' property that art 22(2) directs. The instrument was made as a P.N.D.C. Law; the Revised Edition calls it an Act."
+  },
+  {
+   "id": "act778",
+   "title": "Education Act, 2008",
+   "number": "Act 778",
+   "year": 2008,
+   "topic": "rights",
+   "assent": "2009-01-06",
+   "implements": [
+    {
+     "id": "art/25",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/38",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 802",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/ab144b9d-5a95-4383-b242-bf14047d2da8/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act778.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/ab144b9d-5a95-4383-b242-bf14047d2da8/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1809",
+     "sha256": "acd6cd48cbff4d726065a922ea41514910bd89747795554a7b49e2a4e603dc3e",
+     "bytes": 174936,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act778.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act843",
+   "title": "Data Protection Act, 2012",
+   "number": "Act 843",
+   "year": 2012,
+   "topic": "rights",
+   "assent": "2012-05-10",
+   "implements": [
+    {
+     "id": "art/18",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act843.pdf",
+     "url": "https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf",
+     "source": "dataprotection.org.gh",
+     "sha256": "7f12c2730862086be27c0feafb19aaf13b8cc91be64354b2712fdf498661358c",
+     "bytes": 372268,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act843.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number printed in words (eight hundred and forty-third)",
+   "text_checks": {
+    "title": true,
+    "number": false,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "A Data Protection Bill, 2025 would replace it; no enactment found."
+  },
+  {
+   "id": "act989",
+   "title": "Right to Information Act, 2019",
+   "number": "Act 989",
+   "year": 2019,
+   "topic": "information",
+   "assent": "2019-05-21",
+   "implements": [
+    {
+     "id": "art/21",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/deb41427-e712-4f7f-9dec-f23c2e1ed035/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act989.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/deb41427-e712-4f7f-9dec-f23c2e1ed035/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2142",
+     "sha256": "1ae0652364419292ff77070c4cedf92046595d56a2a5dd44bd5aab1009351855",
+     "bytes": 446156,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act989.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 21(1)(f): right to information, subject to necessary qualifications and laws."
+  },
+  {
+   "id": "act977",
+   "title": "Legal Aid Commission Act, 2018",
+   "number": "Act 977",
+   "year": 2018,
+   "topic": "legal_aid",
+   "assent": "2018-09-13",
+   "implements": [
+    {
+     "id": "art/294",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/14",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/19",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/83ff5edc-2782-45ac-b419-b8bff630e450/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act977.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/83ff5edc-2782-45ac-b419-b8bff630e450/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1881",
+     "sha256": "e6e6b65ddc25a998a93483ecbd08e452f3af1d19c863b9f4a5ff814c0bd88c53",
+     "bytes": 281089,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act977.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Art 294(2) directs Parliament to regulate legal aid by or under an Act."
+  },
+  {
+   "id": "act542",
+   "title": "Legal Aid Scheme Act, 1997",
+   "number": "Act 542",
+   "year": 1997,
+   "topic": "legal_aid",
+   "assent": "1997-12-31",
+   "implements": [
+    {
+     "id": "art/294",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 977",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/64ec1cc8-bad9-4914-9e8a-4cd2046fb328/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act542.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/64ec1cc8-bad9-4914-9e8a-4cd2046fb328/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2485",
+     "sha256": "8be41e2e9c72f833f8bc98197aa3fbeaf03b65856273b9b08fe2738ea73f94b7",
+     "bytes": 259402,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act542.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": ""
+  },
+  {
+   "id": "act921",
+   "title": "Public Financial Management Act, 2016",
+   "number": "Act 921",
+   "year": 2016,
+   "topic": "finance",
+   "assent": "2016-08-25",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/177",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/178",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/179",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/180",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/181",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/182",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 1136",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://audit.gov.gh/files/publications/Public_Financial_Management_Act,_20161365956782.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act921.pdf",
+     "url": "https://audit.gov.gh/files/publications/Public_Financial_Management_Act,_20161365956782.pdf",
+     "source": "audit.gov.gh",
+     "sha256": "6b425a5e5f14a7b88ee16943d78165b79f38039b79c7ac2058390a442b5a36fd",
+     "bytes": 311668,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act921.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "A Public Financial Management (Amendment) Bill, 2026 was reported passed on 2026-12-18 and awaiting assent; see pending."
+  },
+  {
+   "id": "act1136",
+   "title": "Public Financial Management (Amendment) Act, 2025",
+   "number": "Act 1136",
+   "year": 2025,
+   "topic": "finance",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/179",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/181",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/9fa94288-2336-448a-93e4-e4188e91ac0f/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1136.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/9fa94288-2336-448a-93e4-e4188e91ac0f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4548",
+     "sha256": "e318d3bb633e5d6ff49b21352be54a3bc099d07f74070569a8565ed6237df84d",
+     "bytes": 18626838,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1136.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 921 and adds Act 982 to its repeal section."
+  },
+  {
+   "id": "act982",
+   "title": "Fiscal Responsibility Act, 2018",
+   "number": "Act 982",
+   "year": 2018,
+   "topic": "finance",
+   "assent": "2018-12-28",
+   "implements": [
+    {
+     "id": "art/179",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1136",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/3d66aa8b-5e24-4292-823e-e3f5f5ce518d/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act982.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/3d66aa8b-5e24-4292-823e-e3f5f5ce518d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1831",
+     "sha256": "739be3111180c04030336d2da7df748c00e2d843967d8d2ac44118ee86d36392",
+     "bytes": 125091,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act982.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act760",
+   "title": "Financial Administration (Amendment) Act, 2008",
+   "number": "Act 760",
+   "year": 2008,
+   "topic": "finance",
+   "assent": "2008-07-02",
+   "implements": [
+    {
+     "id": "art/178",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "principalRepealed",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/19928c64-8b89-4306-978b-03035f93e0d0/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act760.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/19928c64-8b89-4306-978b-03035f93e0d0/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1828",
+     "sha256": "dbe1fad11bcea7a485a272bcb0e4bc84ab8146617e26142161354339f3fa88bc",
+     "bytes": 111889,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act760.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 654, which Act 921 s.103(1) repeals."
+  },
+  {
+   "id": "act335",
+   "title": "Loans Act, 1970",
+   "number": "Act 335",
+   "year": 1970,
+   "topic": "finance",
+   "assent": "1970-07-03",
+   "implements": [
+    {
+     "id": "art/181",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 921",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/f7f07c56-4821-49d5-9e31-43a5c94b4a44/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act335.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/f7f07c56-4821-49d5-9e31-43a5c94b4a44/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2513",
+     "sha256": "b2d1b9e038ec9de25877366ed41e58a4ec15fe006f6446e3fa5e1b9cb4f1e96b",
+     "bytes": 273044,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act335.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law. The Revised Edition text refers to art 181."
+  },
+  {
+   "id": "act1083",
+   "title": "Exemptions Act, 2022",
+   "number": "Act 1083",
+   "year": 2022,
+   "topic": "finance",
+   "assent": "2022-09-12",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 1110",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2d43579f-c32c-4dd5-8908-86bbe9eb8154/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1083.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2d43579f-c32c-4dd5-8908-86bbe9eb8154/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2414",
+     "sha256": "ed52ea9168427da8d331f5c06b73a591c2fca3360d2c88aeef0de7f17b7b432c",
+     "bytes": 1139743,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1083.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Assent day is unclear in the scan; the date is the repository's."
+  },
+  {
+   "id": "act1110",
+   "title": "Exemptions (Amendment) Act, 2023",
+   "number": "Act 1110",
+   "year": 2023,
+   "topic": "finance",
+   "assent": "2023-12-29",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/665fef41-fce8-4854-a4ba-c1bf92cc778c/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1110.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/665fef41-fce8-4854-a4ba-c1bf92cc778c/content",
+     "source": "Parliament of Ghana repository, handle 123456789/3973",
+     "sha256": "c89d2907cec902c2140f92694aa97f66f3134967c7f320bd8547ab6fbc2edc59",
+     "bytes": 864228,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1110.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 1083."
+  },
+  {
+   "id": "act915",
+   "title": "Revenue Administration Act, 2016",
+   "number": "Act 915",
+   "year": 2016,
+   "topic": "finance",
+   "assent": "2016-08-10",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 1029",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1086",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1129",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://gra.gov.gh/wp-content/uploads/2023/01/Revenue-Administration-Act-2016-.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act915.pdf",
+     "url": "https://gra.gov.gh/wp-content/uploads/2023/01/Revenue-Administration-Act-2016-.pdf",
+     "source": "gra.gov.gh",
+     "sha256": "21f17d6c0c100e7ae076d92f27356feab30d237875ace4292896205b440fba52",
+     "bytes": 318730,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act915.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act1029",
+   "title": "Revenue Administration (Amendment) Act, 2020",
+   "number": "Act 1029",
+   "year": 2020,
+   "topic": "finance",
+   "assent": "2020-10-06",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/96077aee-49b1-4344-bb62-c5c51e38974f/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1029.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/96077aee-49b1-4344-bb62-c5c51e38974f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2064",
+     "sha256": "cee2b08f82092821d49e62a54d741467e6f83e4a05e892efdf55e9ae3b7e9224",
+     "bytes": 233376,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1029.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 915."
+  },
+  {
+   "id": "act1086",
+   "title": "Revenue Administration (Amendment) Act, 2022",
+   "number": "Act 1086",
+   "year": 2022,
+   "topic": "finance",
+   "assent": "2022-12-29",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/e18a3e4c-dcbc-4932-9a5a-83a46703f366/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1086.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/e18a3e4c-dcbc-4932-9a5a-83a46703f366/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2956",
+     "sha256": "bcc297c57b8eb5178fdf5daeb6e1a6fa913dd8381d7b7ef99f46c29839132549",
+     "bytes": 254486,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1086.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 915."
+  },
+  {
+   "id": "act1129",
+   "title": "Revenue Administration (Amendment) Act, 2025",
+   "number": "Act 1129",
+   "year": 2025,
+   "topic": "finance",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/cdf77ccf-de6d-4ac8-8ab3-e6ae7a4d4313/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1129.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/cdf77ccf-de6d-4ac8-8ab3-e6ae7a4d4313/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4510",
+     "sha256": "c8ad9d6aad30d25f5460caaecf4158c92fdb4226129ce02757c7ef753511612d",
+     "bytes": 2152201,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1129.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 915."
+  },
+  {
+   "id": "act1096",
+   "title": "Ghana Revenue Authority (Amendment) Act, 2023",
+   "number": "Act 1096",
+   "year": 2023,
+   "topic": "finance",
+   "assent": "2023-04-03",
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://gra.gov.gh/wp-content/uploads/2023/04/GHANA-REVENUE-AUTHORITY-AMENDMENT-ACT-2023-ACT-1096.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1096.pdf",
+     "url": "https://gra.gov.gh/wp-content/uploads/2023/04/GHANA-REVENUE-AUTHORITY-AMENDMENT-ACT-2023-ACT-1096.pdf",
+     "source": "gra.gov.gh",
+     "sha256": "c198809aa6a1a7aef38ad79e401c903db03155f7dc8c1ce6287eeccbab8fd737",
+     "bytes": 1003186,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1096.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "title and number garbled by OCR; read by eye in the text",
+   "text_checks": {
+    "title": false,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 791."
+  },
+  {
+   "id": "act1126",
+   "title": "Appropriation Act, 2025",
+   "number": "Act 1126",
+   "year": 2025,
+   "topic": "finance",
+   "assent": "2025-03-29",
+   "implements": [
+    {
+     "id": "art/178",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/179",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/86471f91-8e27-492e-9b09-b6d90829a98e/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1126.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/86471f91-8e27-492e-9b09-b6d90829a98e/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4513",
+     "sha256": "766118accba9a03f9627b58f389bd108e3759ef13a63f000df7694fd53efd824",
+     "bytes": 21212697,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1126.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "One example of the yearly Appropriation Acts; the series is in catalogue.json. Appropriation (No. 2) Act, 2025 is at repository handles 123456789/4521 and 4819."
+  },
+  {
+   "id": "act947",
+   "title": "Earmarked Funds Capping and Realignment Act, 2017",
+   "number": "Act 947",
+   "year": 2017,
+   "topic": "finance",
+   "assent": "2017-04-05",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 994",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1088",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1132",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/50d6c66a-ebf0-485b-9edf-2477782a9c24/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act947.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/50d6c66a-ebf0-485b-9edf-2477782a9c24/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1808",
+     "sha256": "04ddf2be2b76aa4092eb577c6a075025aea9d960577eff36ea334ffe91836759",
+     "bytes": 232071,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act947.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act994",
+   "title": "Earmarked Funds Capping and Realignment (Amendment) Act, 2019",
+   "number": "Act 994",
+   "year": 2019,
+   "topic": "finance",
+   "assent": "2019-08-19",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/937a9f21-abd1-4cac-8ba0-35144f94f55a/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act994.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/937a9f21-abd1-4cac-8ba0-35144f94f55a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1807",
+     "sha256": "65f191ff7136fb9c81bbe102161d3fa231b50e915a5600cf88b41ce44d7c8e1c",
+     "bytes": 115510,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act994.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 947."
+  },
+  {
+   "id": "act1088",
+   "title": "Earmarked Funds Capping and Realignment (Amendment) Act, 2022",
+   "number": "Act 1088",
+   "year": 2022,
+   "topic": "finance",
+   "assent": "2022-12-29",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/1008c8ff-ef4d-44cf-a59b-80ef421b5010/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1088.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/1008c8ff-ef4d-44cf-a59b-80ef421b5010/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2952",
+     "sha256": "f4fff5541511d8c017a3560c6aaf9c42a2aeea9902206ed4853f28cd90beba22",
+     "bytes": 310721,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1088.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 947. The assent day is unclear in the scan; the date is the repository's."
+  },
+  {
+   "id": "act1132",
+   "title": "Earmarked Funds Capping and Realignment (Amendment) Act, 2025",
+   "number": "Act 1132",
+   "year": 2025,
+   "topic": "finance",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/cba8ecef-3fb0-4a35-9019-c73c9da9a798/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1132.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/cba8ecef-3fb0-4a35-9019-c73c9da9a798/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4552",
+     "sha256": "44a594943ace65c36b3e65221fcdfde11d0b35dc34d5d509128113469541ceaa",
+     "bytes": 2242381,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1132.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 947."
+  },
+  {
+   "id": "act455",
+   "title": "District Assemblies Common Fund Act, 1993",
+   "number": "Act 455",
+   "year": 1993,
+   "topic": "finance",
+   "assent": "1993-07-06",
+   "implements": [
+    {
+     "id": "art/252",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 936",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/90ab6f78-7bf7-4d86-8281-59e30acd07e6/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act455.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/90ab6f78-7bf7-4d86-8281-59e30acd07e6/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2446",
+     "sha256": "9048595f047744bd7aadf2a1769f4865c999d55258ad4f335df3fdfa4cef5932",
+     "bytes": 131187,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act455.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Art 252(5) directs Parliament to prescribe the Administrator's functions and tenure. Act 936 (in core.json) repeals this Act by s.235(1)(a)."
+  },
+  {
+   "id": "act612",
+   "title": "Bank of Ghana Act, 2002",
+   "number": "Act 612",
+   "year": 2002,
+   "topic": "finance",
+   "assent": "2002-01-24",
+   "implements": [
+    {
+     "id": "art/183",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/184",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 918",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://www.bog.gov.gh/wp-content/uploads/2019/09/bank-of-ghana-act-2002-act-612.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act612.pdf",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2019/09/bank-of-ghana-act-2002-act-612.pdf",
+     "source": "www.bog.gov.gh",
+     "sha256": "22abd08c7615648e8d5dc8c10a476635cd376e880ff8ec44e0c8d8bbb29b3bfe",
+     "bytes": 3779443,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act612.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "A Bank of Ghana (Amendment) Bill, 2025 was reported passed on 2025-12-18; see pending."
+  },
+  {
+   "id": "act918",
+   "title": "Bank of Ghana (Amendment) Act, 2016",
+   "number": "Act 918",
+   "year": 2016,
+   "topic": "finance",
+   "assent": "2016-08-19",
+   "implements": [
+    {
+     "id": "art/183",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.bog.gov.gh/wp-content/uploads/2019/09/Bank-of-Ghana-Amendment-2016-ACT-918.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act918.pdf",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2019/09/Bank-of-Ghana-Amendment-2016-ACT-918.pdf",
+     "source": "www.bog.gov.gh",
+     "sha256": "723140e9ccb2ac46b40b60ea6a599fa9b2868d6c7c8ffbf1dbcd549aa425b166",
+     "bytes": 5982681,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act918.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 612."
+  },
+  {
+   "id": "pndcl291",
+   "title": "Bank of Ghana Law, 1992",
+   "number": "P.N.D.C.L. 291",
+   "year": 1992,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/183",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 612",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d4bdafbb-463e-482b-9780-59c184cd43fd/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/pndcl291.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d4bdafbb-463e-482b-9780-59c184cd43fd/content",
+     "source": "Parliament of Ghana repository, handle 123456789/3061",
+     "sha256": "715788fd992b53ab5b4feab0f19678b9bf27927bf17affb64e077d77a9ee9f1e",
+     "bytes": 6956093,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/pndcl291.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law."
+  },
+  {
+   "id": "act723",
+   "title": "Foreign Exchange Act, 2006",
+   "number": "Act 723",
+   "year": 2006,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/184",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/cd42e489-fd06-495f-a49c-b5a59dbcc63e/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act723.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/cd42e489-fd06-495f-a49c-b5a59dbcc63e/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1835",
+     "sha256": "86b7fa909da84a8c0f7b9883980d985eecfcf3960a538b9b106e86976886b5af",
+     "bytes": 163781,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act723.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "The saved text leaves the assent date blank; the repository date is 2006-12-29."
+  },
+  {
+   "id": "pndcl135",
+   "title": "Statistical Service Act, 1985",
+   "number": "P.N.D.C.L. 135",
+   "year": 1985,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/185",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/186",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedRepealed",
+   "repealed_by": "Act 1003",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3f4b98-c6d0-4c3c-a3fc-d698f9f9a5b1/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/pndcl135.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3f4b98-c6d0-4c3c-a3fc-d698f9f9a5b1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2653",
+     "sha256": "eeba024493db02067e49fa9b65e6b91dcc49c0ae177ac6b2c8044feba22b8aad",
+     "bytes": 283598,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/pndcl135.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Pre-1993 law. Repeal by Act 1003 comes from a search result; no text of Act 1003 was read."
+  },
+  {
+   "id": "act663",
+   "title": "Public Procurement Act, 2003",
+   "number": "Act 663",
+   "year": 2003,
+   "topic": "finance",
+   "assent": "2003-12-31",
+   "implements": [
+    {
+     "id": "art/284",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 914",
+     "basis": "titleInParliamentList",
+     "verified": false
+    },
+    {
+     "act": "Act 1139",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://faolex.fao.org/docs/pdf/gha225028.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act663.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha225028.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "ab671aaea7989db846fb0eae3dcda7346bb16bc46b44c40af6f2bb1b565b8c36",
+     "bytes": 4135725,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act663.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "FAOLEX copy. Parliament's repository item 123456789/2038 for this Act serves a file whose contents are Act 1039."
+  },
+  {
+   "id": "act1139",
+   "title": "Public Procurement (Amendment) Act, 2025",
+   "number": "Act 1139",
+   "year": 2025,
+   "topic": "finance",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/178",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d86232b4-8995-4442-903f-4c70f87606f6/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1139.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d86232b4-8995-4442-903f-4c70f87606f6/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4545",
+     "sha256": "ad4c1a171965854497e40eccf5586cc42f2e08a571f56059825ecc7fef55e007",
+     "bytes": 2645883,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1139.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 663."
+  },
+  {
+   "id": "act1039",
+   "title": "Public Private Partnership Act, 2020",
+   "number": "Act 1039",
+   "year": 2020,
+   "topic": "finance",
+   "assent": "2020-12-29",
+   "implements": [
+    {
+     "id": "art/181",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/28aa7087-4e2b-470f-86e8-31f659c7bd63/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1039.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/28aa7087-4e2b-470f-86e8-31f659c7bd63/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2039",
+     "sha256": "198f7919c402279495a4979740238baaf0a2da88db064abd83c420f43b8b1fe6",
+     "bytes": 408860,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1039.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "A Public Private Partnership (Amendment) Bill, 2026 was reported passed; see pending."
+  },
+  {
+   "id": "act584",
+   "title": "Audit Service Act, 2000",
+   "number": "Act 584",
+   "year": 2000,
+   "topic": "audit",
+   "assent": "2000-10-10",
+   "implements": [
+    {
+     "id": "art/187",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/188",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/189",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 921",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://audit.gov.gh/files/publications/Audit_Service_Act_2000,_Act_584615500996.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act584.pdf",
+     "url": "https://audit.gov.gh/files/publications/Audit_Service_Act_2000,_Act_584615500996.pdf",
+     "source": "audit.gov.gh",
+     "sha256": "78b9b569576b431ceef2ab0e7b63ed10cd1f2901abbb700ceffe7b2040b60676",
+     "bytes": 93680,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act584.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Act 921 s.103(3) repeals s.30."
+  },
+  {
+   "id": "act658",
+   "title": "Internal Audit Agency Act, 2003",
+   "number": "Act 658",
+   "year": 2003,
+   "topic": "audit",
+   "assent": "2003-12-31",
+   "implements": [
+    {
+     "id": "art/187",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 921",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/4d0498f9-2e44-427a-b400-b48465625cb1/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act658.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/4d0498f9-2e44-427a-b400-b48465625cb1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2479",
+     "sha256": "0b55e91d1235cede420e3a0bfd68131aa01cdd8dbb622a1daec45bd96d1ccdb9",
+     "bytes": 305012,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act658.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Editorial link. Act 921 s.103(2) repeals s.16(8)."
+  },
+  {
+   "id": "act767",
+   "title": "Lands Commission Act, 2008",
+   "number": "Act 767",
+   "year": 2008,
+   "topic": "lands",
+   "assent": "2008-12-04",
+   "implements": [
+    {
+     "id": "art/258",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/259",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/260",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/261",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/262",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/263",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/264",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/265",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/fc55b519-1e2c-4507-8294-15ec55728a2f/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act767.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/fc55b519-1e2c-4507-8294-15ec55728a2f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1888",
+     "sha256": "45aef8529045099e8a7899e3116cb94acf02678761e5218485f697617e601622",
+     "bytes": 265882,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act767.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act483",
+   "title": "Lands Commission Act, 1994",
+   "number": "Act 483",
+   "year": 1994,
+   "topic": "lands",
+   "assent": "1994-09-06",
+   "implements": [
+    {
+     "id": "art/258",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/259",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/260",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/261",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/262",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/263",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/264",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/265",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 767",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/7297cb15-e2ab-4414-a99e-e54463aed604/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act483.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/7297cb15-e2ab-4414-a99e-e54463aed604/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2487",
+     "sha256": "db0a2cbcbbaaceba5f7bb1cf3fc9056143999884e73a555117fa5478b202aac9",
+     "bytes": 303655,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act483.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act1036",
+   "title": "Land Act, 2020",
+   "number": "Act 1036",
+   "year": 2020,
+   "topic": "lands",
+   "assent": "2020-12-23",
+   "implements": [
+    {
+     "id": "art/20",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/258",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/266",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/267",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fdcce40-7c2e-454c-8747-00e23d786227/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1036.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fdcce40-7c2e-454c-8747-00e23d786227/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1875",
+     "sha256": "83d1ab2be31e3a3feee73b36bde085d5051b000720963c766824c89d7faef70b",
+     "bytes": 838204,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1036.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act481",
+   "title": "Office of the Administrator of Stool Lands Act, 1994",
+   "number": "Act 481",
+   "year": 1994,
+   "topic": "lands",
+   "assent": "1994-08-07",
+   "implements": [
+    {
+     "id": "art/267",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/4cf2a827-c37b-413d-a31f-c1e731fe96f7/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act481.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/4cf2a827-c37b-413d-a31f-c1e731fe96f7/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1917",
+     "sha256": "5a22659a24e176aad74022810780a0408a9668838d88ad91947073a3b6956615",
+     "bytes": 219951,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act481.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 267(2) requires the Office; art 267(9) lets Parliament create regional branches."
+  },
+  {
+   "id": "act125",
+   "title": "State Lands Act, 1962",
+   "number": "Act 125",
+   "year": 1962,
+   "topic": "lands",
+   "assent": "1962-06-14",
+   "implements": [
+    {
+     "id": "art/20",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1036",
+   "amended_by": [
+    {
+     "act": "Act 586",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/1cafc70d-6680-49b9-abe3-baee08af6fde/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act125.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/1cafc70d-6680-49b9-abe3-baee08af6fde/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2073",
+     "sha256": "1d00bef0d42cfd26c7abed5a391afdf100af63e87ff8a80b530d1b8593ac90a7",
+     "bytes": 217730,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act125.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law."
+  },
+  {
+   "id": "act123",
+   "title": "Administration of Lands Act, 1962",
+   "number": "Act 123",
+   "year": 1962,
+   "topic": "lands",
+   "assent": "1962-06-14",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/267",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1036",
+   "amended_by": [
+    {
+     "act": "A.F.R.C.D. 61",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2f2092d0-39ce-4089-a77f-d40cb7b40b1f/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act123.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2f2092d0-39ce-4089-a77f-d40cb7b40b1f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1753",
+     "sha256": "0b63a23c9b51d385064c6a54ee45f858af2d66566501cfa0dff39c1317b36d61",
+     "bytes": 260048,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act123.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law."
+  },
+  {
+   "id": "act186",
+   "title": "Lands (Statutory Wayleaves) Act, 1963",
+   "number": "Act 186",
+   "year": 1963,
+   "topic": "lands",
+   "assent": "1963-07-16",
+   "implements": [
+    {
+     "id": "art/20",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a009c79d-0f82-4123-9183-53bf292c2e2e/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act186.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a009c79d-0f82-4123-9183-53bf292c2e2e/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1892",
+     "sha256": "379feee05bf1c8198de6fbfc3a992b0a6c9d3e94be9e3576ddf5a89093571a20",
+     "bytes": 218034,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act186.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Pre-1993 law. Not in the repeal list in Act 1036 s.282."
+  },
+  {
+   "id": "act587",
+   "title": "Stool Lands Boundaries Settlement (Repeal) Act, 2000",
+   "number": "Act 587",
+   "year": 2000,
+   "topic": "lands",
+   "assent": "2000-10-10",
+   "implements": [
+    {
+     "id": "art/267",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/140",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/554f65e0-7822-4c07-b970-577db795cfc4/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act587.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/554f65e0-7822-4c07-b970-577db795cfc4/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2081",
+     "sha256": "058f0000c59c1511950d50221fde841f68a923128bc25645d7d913b7f711dacd",
+     "bytes": 204502,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act587.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Moves stool land boundary disputes to the High Court."
+  },
+  {
+   "id": "act925",
+   "title": "Land Use and Spatial Planning Act, 2016",
+   "number": "Act 925",
+   "year": 2016,
+   "topic": "lands",
+   "assent": "2016-09-14",
+   "implements": [
+    {
+     "id": "art/267",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha180045.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act925.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha180045.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "0fcd0a8ba85d781574b4be5de140cc4181eea6d46548e3184b4ada70bc41beb3",
+     "bytes": 364317,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act925.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 267(3) and (8) depend on development plans."
+  },
+  {
+   "id": "act703",
+   "title": "Minerals and Mining Act, 2006",
+   "number": "Act 703",
+   "year": 2006,
+   "topic": "minerals",
+   "assent": "2006-03-22",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/268",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/20",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 794",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 900",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 995",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1140",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d206c78a-d0ba-4d4f-b877-f188d6ed680d/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act703.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d206c78a-d0ba-4d4f-b877-f188d6ed680d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1884",
+     "sha256": "493ee23bf655e28d950a42ba716c8b2d98cab4a2b7607847b4da8f6782713359",
+     "bytes": 408662,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act703.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Act 794 was itself repealed by Act 900. Act 1140 s.75(1)(b) repeals ss.6, 97 and 104 as they pertain to gold."
+  },
+  {
+   "id": "act900",
+   "title": "Minerals and Mining (Amendment) Act, 2015",
+   "number": "Act 900",
+   "year": 2015,
+   "topic": "minerals",
+   "assent": "2015-12-06",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.mincom.gov.gh/wp-content/uploads/2021/06/Minerals-Mining-Amendment-Act-2015-Act-900.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act900.pdf",
+     "url": "https://www.mincom.gov.gh/wp-content/uploads/2021/06/Minerals-Mining-Amendment-Act-2015-Act-900.pdf",
+     "source": "www.mincom.gov.gh",
+     "sha256": "c3401cbad7ee479adfb035cb3210b9787105aa33cf81d46afe911a8b54894afe",
+     "bytes": 591633,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act900.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 703 and repeals Act 794. The assent day was read by OCR."
+  },
+  {
+   "id": "act995",
+   "title": "Minerals and Mining (Amendment) Act, 2019",
+   "number": "Act 995",
+   "year": 2019,
+   "topic": "minerals",
+   "assent": "2019-08-19",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.mincom.gov.gh/wp-content/uploads/2022/03/Minerals-Commission-Act-2019-Act-995.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act995.pdf",
+     "url": "https://www.mincom.gov.gh/wp-content/uploads/2022/03/Minerals-Commission-Act-2019-Act-995.pdf",
+     "source": "www.mincom.gov.gh",
+     "sha256": "8409ad47bef641c0e789b61f12944223ce7bc7ca57eccd48a0cc7b49024c4713",
+     "bytes": 227453,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act995.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 703."
+  },
+  {
+   "id": "act450",
+   "title": "Minerals Commission Act, 1993",
+   "number": "Act 450",
+   "year": 1993,
+   "topic": "minerals",
+   "assent": "1993-07-06",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/16cf53e9-43ba-4be8-99e3-1ec3e10f36be/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act450.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/16cf53e9-43ba-4be8-99e3-1ec3e10f36be/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1889",
+     "sha256": "16183612eb58a7f673f79557bd49fa7fd3aae69d3b0e2a790d94cc2f3774058f",
+     "bytes": 231778,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act450.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act912",
+   "title": "Minerals Development Fund Act, 2016",
+   "number": "Act 912",
+   "year": 2016,
+   "topic": "minerals",
+   "assent": "2016-03-29",
+   "implements": [
+    {
+     "id": "art/267",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha234335.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act912.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha234335.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "f5f19ab1ccdfb98bdb2e39410d5dd7e0a6424ebc2a60b1988fdebc384db758ae",
+     "bytes": 2217004,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act912.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act978",
+   "title": "Minerals Income Investment Fund Act, 2018",
+   "number": "Act 978",
+   "year": 2018,
+   "topic": "minerals",
+   "assent": "2018-12-03",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 1024",
+     "basis": "searchResult",
+     "verified": false
+    },
+    {
+     "act": "Act 1137",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/60669e0c-9b09-4d8e-b22e-81532289e6c7/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act978.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/60669e0c-9b09-4d8e-b22e-81532289e6c7/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1897",
+     "sha256": "1e74628987a2f44e6109fe7ff640caad1d866dac299db5996800d8e3f15751da",
+     "bytes": 281591,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act978.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act1137",
+   "title": "Minerals Income Investment Fund (Amendment) Act, 2025",
+   "number": "Act 1137",
+   "year": 2025,
+   "topic": "minerals",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/b2a22465-7f06-49c7-9c57-ddf1da5021e9/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1137.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/b2a22465-7f06-49c7-9c57-ddf1da5021e9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4547",
+     "sha256": "cb065eba6c236490b3c96ec268257c06a31f40588b0e28089e3250406a96a04c",
+     "bytes": 5509946,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1137.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 978."
+  },
+  {
+   "id": "act1140",
+   "title": "Ghana Gold Board Act, 2025",
+   "number": "Act 1140",
+   "year": 2025,
+   "topic": "minerals",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2f7c69f9-8e7c-4d26-821e-c00155a769da/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1140.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2f7c69f9-8e7c-4d26-821e-c00155a769da/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4541",
+     "sha256": "ec3c65c1c66601d1201f70a360dfc66ba9d0f172f73676e26851a5af04f88810",
+     "bytes": 18716017,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1140.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act571",
+   "title": "Forestry Commission Act, 1999",
+   "number": "Act 571",
+   "year": 1999,
+   "topic": "natural_resources",
+   "assent": "1999-08-31",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 617",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fc877bb-ea50-4b53-8333-0ff7f318aca2/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act571.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fc877bb-ea50-4b53-8333-0ff7f318aca2/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1837",
+     "sha256": "bba6e90f3a33aa5ba6ffe20deb03cec58cfc14de56f63e42570bc62b88af3767",
+     "bytes": 167669,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act571.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Re-establishes the Commission first set up by Act 453."
+  },
+  {
+   "id": "act547",
+   "title": "Timber Resources Management Act, 1997",
+   "number": "Act 547",
+   "year": 1997,
+   "topic": "natural_resources",
+   "assent": "1998-03-17",
+   "implements": [
+    {
+     "id": "art/268",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 571",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 617",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/e7a87b9c-d06e-4d3c-86aa-f4d0504cd3b9/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act547.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/e7a87b9c-d06e-4d3c-86aa-f4d0504cd3b9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2111",
+     "sha256": "1d0e59b5d1284d435d6c0b47ff51d2e924f733d5028922de3bdf1bdafade01dc",
+     "bytes": 265932,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act547.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act617",
+   "title": "Timber Resources Management (Amendment) Act, 2002",
+   "number": "Act 617",
+   "year": 2002,
+   "topic": "natural_resources",
+   "assent": "2002-04-08",
+   "implements": [
+    {
+     "id": "art/268",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha68409.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act617.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha68409.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "69b3fb1fc45f00e7c748a3326ae68a2fe695928e604a6fab4b507a0697f9ae6d",
+     "bytes": 170042,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act617.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Acts 547 and 571."
+  },
+  {
+   "id": "act457",
+   "title": "Fisheries Commission Act, 1993",
+   "number": "Act 457",
+   "year": 1993,
+   "topic": "natural_resources",
+   "assent": "1993-07-06",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 625",
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha1191.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act457.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha1191.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "fc248bc28c8198836549d2cdadc9205d57ea665f1fe98f3a314a5b348cd5b985",
+     "bytes": 434320,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act457.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act625",
+   "title": "Fisheries Act, 2002",
+   "number": "Act 625",
+   "year": 2002,
+   "topic": "natural_resources",
+   "assent": "2002-01-16",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1146",
+   "amended_by": [
+    {
+     "act": "Act 880",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/ec121cc6-bb6a-4e90-a1a2-e7ec00f90358/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act625.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/ec121cc6-bb6a-4e90-a1a2-e7ec00f90358/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1832",
+     "sha256": "96ae5c0bcc454b57f20b6208f6ddf3756533e6601ea0d2f68ff814bf6db64feb",
+     "bytes": 337884,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act625.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act880",
+   "title": "Fisheries (Amendment) Act, 2014",
+   "number": "Act 880",
+   "year": 2014,
+   "topic": "natural_resources",
+   "assent": "2014-12-09",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1146",
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha151988.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act880.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha151988.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "42e4fb3bde7f5c01f0d42e77bd96f19bed559bd2768d3e67e606c24633d45af5",
+     "bytes": 1658974,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act880.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amended Act 625."
+  },
+  {
+   "id": "act1146",
+   "title": "Fisheries and Aquaculture Act, 2025",
+   "number": "Act 1146",
+   "year": 2025,
+   "topic": "natural_resources",
+   "assent": "2025-08-14",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/fd96bb28-5dc5-4928-8262-8d558d513188/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1146.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/fd96bb28-5dc5-4928-8262-8d558d513188/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4535",
+     "sha256": "ab41d5f4af545d981ec274ea085523cfe1efa2f0546446a3a677181bdd60f545",
+     "bytes": 9432713,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1146.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act919",
+   "title": "Petroleum (Exploration and Production) Act, 2016",
+   "number": "Act 919",
+   "year": 2016,
+   "topic": "natural_resources",
+   "assent": "2016-08-19",
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/268",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a5993b1e-264b-4260-99ea-b7fca25343ab/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act919.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a5993b1e-264b-4260-99ea-b7fca25343ab/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1908",
+     "sha256": "cb2df4231d755013ee9ed6e2a82bafea6a2494a06a2497916d4a7be05b50a8a3",
+     "bytes": 411925,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act919.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act821",
+   "title": "Petroleum Commission Act, 2011",
+   "number": "Act 821",
+   "year": 2011,
+   "topic": "natural_resources",
+   "assent": "2011-07-14",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha215230.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act821.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha215230.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "cc2a02f70f7898612e2cd7ca34ca9e78b3596b183267af6837feff0c1184768d",
+     "bytes": 450879,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act821.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 269(1) lets Parliament add further natural resource commissions. The assent day was read by OCR."
+  },
+  {
+   "id": "act815",
+   "title": "Petroleum Revenue Management Act, 2011",
+   "number": "Act 815",
+   "year": 2011,
+   "topic": "natural_resources",
+   "assent": "2011-04-11",
+   "implements": [
+    {
+     "id": "art/36",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 893",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1138",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1155",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://petrocom.gov.gh/wp-content/uploads/2024/01/petroluem-revenue-management-act815-2011-.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act815.pdf",
+     "url": "https://petrocom.gov.gh/wp-content/uploads/2024/01/petroluem-revenue-management-act815-2011-.pdf",
+     "source": "petrocom.gov.gh",
+     "sha256": "b58cd562f2651d837cd1de1c076a311bbdc282eb3d09aa21b0f76704541a8227",
+     "bytes": 4908913,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act815.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Assent date read from the page image; the text layer garbles it."
+  },
+  {
+   "id": "act893",
+   "title": "Petroleum Revenue Management (Amendment) Act, 2015",
+   "number": "Act 893",
+   "year": 2015,
+   "topic": "natural_resources",
+   "assent": "2015-07-31",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://petrocom.gov.gh/wp-content/uploads/2024/06/PETROLEUM-REVENUE-MANAGMENT-AMENDMENT-ACT-2015-ACT-893-output.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act893.pdf",
+     "url": "https://petrocom.gov.gh/wp-content/uploads/2024/06/PETROLEUM-REVENUE-MANAGMENT-AMENDMENT-ACT-2015-ACT-893-output.pdf",
+     "source": "petrocom.gov.gh",
+     "sha256": "13242343f57c88dc29b9ed999e28186a5a649cdce9e343bc447f753601b66fed",
+     "bytes": 2294193,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act893.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "title and number garbled by OCR; read by eye in the text",
+   "text_checks": {
+    "title": false,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 815."
+  },
+  {
+   "id": "act1138",
+   "title": "Petroleum Revenue Management (Amendment) Act, 2025",
+   "number": "Act 1138",
+   "year": 2025,
+   "topic": "natural_resources",
+   "assent": "2025-04-02",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/7ee06204-ef70-412c-b684-e80940a02c4e/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1138.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/7ee06204-ef70-412c-b684-e80940a02c4e/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4546",
+     "sha256": "30b5c9bb38e62ffc78cf70aa027f1695ad887bc44ab010fde0ab48e8ecbbde89",
+     "bytes": 2381269,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1138.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 815."
+  },
+  {
+   "id": "act1155",
+   "title": "Petroleum Revenue Management (Amendment) (No. 2) Act, 2025",
+   "number": "Act 1155",
+   "year": 2025,
+   "topic": "natural_resources",
+   "assent": "2025-12-24",
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d22afb9c-e51a-4572-9a53-cc71a7d4c489/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1155.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d22afb9c-e51a-4572-9a53-cc71a7d4c489/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4526",
+     "sha256": "d02c3cb902efc55f7e359e46884b0397d36848f57b7754d6aea9e38f8e30a3e0",
+     "bytes": 699841,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1155.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 815. Assent date read from the page image."
+  },
+  {
+   "id": "act522",
+   "title": "Water Resources Commission Act, 1996",
+   "number": "Act 522",
+   "year": 1996,
+   "topic": "natural_resources",
+   "assent": "1996-12-30",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/9cdba552-2e88-4ba4-8372-9fbdc67767ad/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act522.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/9cdba552-2e88-4ba4-8372-9fbdc67767ad/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2056",
+     "sha256": "96115ccbf29da08245789998a6d121bff742df8de282554db22081e3465a2a2c",
+     "bytes": 259613,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act522.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act541",
+   "title": "Energy Commission Act, 1997",
+   "number": "Act 541",
+   "year": 1997,
+   "topic": "natural_resources",
+   "assent": "1997-12-31",
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 933",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a1b48459-00ce-4115-bf1f-ecbded51f741/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act541.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a1b48459-00ce-4115-bf1f-ecbded51f741/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1815",
+     "sha256": "c1238110b782956d07ce4195e4b2299bfd52e6876c657374f2df58dfdbc549e4",
+     "bytes": 193026,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act541.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act490",
+   "title": "Environmental Protection Agency Act, 1994",
+   "number": "Act 490",
+   "year": 1994,
+   "topic": "natural_resources",
+   "assent": "1994-12-30",
+   "implements": [
+    {
+     "id": "art/36",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 1124",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/560cc1a5-dde3-42e9-b27d-32db3205d75b/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act490.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/560cc1a5-dde3-42e9-b27d-32db3205d75b/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1819",
+     "sha256": "79d8debf81efd1500e3cb587f2fd4ea0741a8bcdf7b9dfd0c4d9e9b9bda33a4e",
+     "bytes": 157569,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act490.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act1124",
+   "title": "Environmental Protection Act, 2025",
+   "number": "Act 1124",
+   "year": 2025,
+   "topic": "natural_resources",
+   "assent": "2025-01-06",
+   "implements": [
+    {
+     "id": "art/36",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/1e06a2ff-8e7a-494e-a4d9-795f9c89002e/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1124.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/1e06a2ff-8e7a-494e-a4d9-795f9c89002e/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4514",
+     "sha256": "195a83598137269c3671c0cca27061e150a4a938bf988a9d03309416340b69ad",
+     "bytes": 6441648,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act1124.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Art 36(9) directs the State to protect the environment."
+  },
+  {
+   "id": "act1115",
+   "title": "Wildlife Resources Management Act, 2023",
+   "number": "Act 1115",
+   "year": 2023,
+   "topic": "natural_resources",
+   "assent": "2024-03-15",
+   "implements": [
+    {
+     "id": "art/36",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://faolex.fao.org/docs/pdf/gha226232.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1115.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha226232.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "5cad7d32d4250fec0c32a21b750bc990e1a455fdff5c584f0da332f60df22cd8",
+     "bytes": 933338,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1115.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Titled 2023, assented in March 2024."
+  },
+  {
+   "id": "act759",
+   "title": "Chieftaincy Act, 2008",
+   "number": "Act 759",
+   "year": 2008,
+   "topic": "chieftaincy",
+   "assent": "2008-06-16",
+   "implements": [
+    {
+     "id": "art/270",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/271",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/272",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/273",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/274",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/275",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/276",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/277",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "partlyInvalid",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/57b681f9-111f-4d41-a59f-a0765f40b69d/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act759.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/57b681f9-111f-4d41-a59f-a0765f40b69d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1771",
+     "sha256": "4b1db18d9fbad2f02fe792340e64af6a60e0a0a03e7ee84022d1e7ab0d91c6fb",
+     "bytes": 319043,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act759.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "",
+   "invalidity": [
+    {
+     "provision": "s.63(d)",
+     "case": "Ampofo v Attorney-General",
+     "date": "2011-07-20",
+     "writ": "J1/8/2008",
+     "url": "https://old.ghalii.org/node/1155",
+     "verified": false,
+     "note": "From search results only. GhaLII bars AI agents, so the judgment was not opened."
+    }
+   ]
+  },
+  {
+   "id": "act550",
+   "title": "Public Office Holders (Declaration of Assets and Disqualification) Act, 1998",
+   "number": "Act 550",
+   "year": 1998,
+   "topic": "public_officers",
+   "assent": "1998-05-04",
+   "implements": [
+    {
+     "id": "art/286",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/287",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "partlyInvalid",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/3950e49f-cfab-43c4-bca9-d080b05f2d01/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act550.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/3950e49f-cfab-43c4-bca9-d080b05f2d01/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2041",
+     "sha256": "cef932d45d790368467c6e4652453f5a41ef2cf33e8d10ba37c66bbdf4ab92e4",
+     "bytes": 250612,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act550.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "The Conduct of Public Officers Bill, 2026 would repeal it; see pending.",
+   "invalidity": [
+    {
+     "provision": "s.1(4)",
+     "case": "Mensah Thompson and another v Attorney-General",
+     "date": "2026-03-18",
+     "writ": "J1/20/2023",
+     "url": "https://superlawgh.com/?p=7204",
+     "verified": true,
+     "note": "Holding read at paragraph 68 of an unofficial copy; the other reliefs were dismissed. Paragraph 41 keeps parts of s.1(4), so the exact extent needs a lawyer."
+    }
+   ]
+  },
+  {
+   "id": "pndcl280",
+   "title": "Public and Political Party Office Holders (Declaration of Assets and Eligibility) Law, 1992",
+   "number": "P.N.D.C.L. 280",
+   "year": 1992,
+   "topic": "public_officers",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/286",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 550",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/97940d34-277b-4ca2-86b4-6ebdb061c1d9/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/pndcl280.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/97940d34-277b-4ca2-86b4-6ebdb061c1d9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2638",
+     "sha256": "500f89ab1385ba8fa53c43281664388a1ba448a7b3d0831fa9a8bffa9aa824b0",
+     "bytes": 191401,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/pndcl280.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Pre-1993 law. The Revised Edition calls it \"Public and Political Party Holders ... Act\"."
+  },
+  {
+   "id": "act959",
+   "title": "Office of the Special Prosecutor Act, 2017",
+   "number": "Act 959",
+   "year": 2017,
+   "topic": "public_officers",
+   "assent": "2018-01-02",
+   "implements": [
+    {
+     "id": "art/88",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/284",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/286",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://osp.gov.gh/media/Resources/act959.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act959.pdf",
+     "url": "https://osp.gov.gh/media/Resources/act959.pdf",
+     "source": "osp.gov.gh",
+     "sha256": "742eefc92953c783a71a2c1c95e09fded35d6bb3752dd6ff8b81cb81aafffe0d",
+     "bytes": 7546013,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/act959.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "The Office's website says the Supreme Court dismissed challenges to its prosecutorial powers in 2026; the judgment was not read."
+  },
+  {
+   "id": "act804",
+   "title": "Economic and Organised Crime Office Act, 2010",
+   "number": "Act 804",
+   "year": 2010,
+   "topic": "public_officers",
+   "assent": "2010-09-06",
+   "implements": [
+    {
+     "id": "art/88",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 959",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://faolex.fao.org/docs/pdf/gha202652.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/other/act804.pdf",
+     "url": "https://faolex.fao.org/docs/pdf/gha202652.pdf",
+     "source": "faolex.fao.org",
+     "sha256": "31826ef5d0a7cc83ed21d7cafc474862ac6d08cb721d63525111678fc8a6e3e3",
+     "bytes": 245996,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act804.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number printed in words (eight hundred and fourth)",
+   "text_checks": {
+    "title": true,
+    "number": false,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": ""
+  },
+  {
+   "id": "act1034",
+   "title": "Criminal Offences (Amendment) Act, 2020",
+   "number": "Act 1034",
+   "year": 2020,
+   "topic": "public_officers",
+   "assent": "2020-10-27",
+   "implements": [
+    {
+     "id": "art/284",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2d74a705-61fc-4adc-bcdc-ac51027636d6/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/act1034.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2d74a705-61fc-4adc-bcdc-ac51027636d6/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1795",
+     "sha256": "150c52ea39e39a0f589d5f2e58e3ccefdb5aeef77162c6d174b0176b740d86af",
+     "bytes": 212730,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/act1034.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Amends Act 29 to make corruption a felony. Editorial link."
+  },
+  {
+   "id": "nrcd261",
+   "title": "Commissions of Inquiry (Implementation of Findings) Act, 1974",
+   "number": "N.R.C.D. 261",
+   "year": 1974,
+   "topic": "commissions",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/280",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d8a80449-6c99-46df-9f98-8a9d0e34eeb2/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/nrcd261.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d8a80449-6c99-46df-9f98-8a9d0e34eeb2/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2418",
+     "sha256": "151cea0623e699bb3223f5015ba07fdcb4699bad28c7dca996d292b56d2d1e4e",
+     "bytes": 655766,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/nrcd261.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number, title and year matched by script in saved text",
+   "text_checks": {
+    "title": true,
+    "number": true,
+    "year": true
+   },
+   "also_in_core": true,
+   "notes": "Pre-1993 law. Its fit with art 280 needs a lawyer."
+  },
+  {
+   "id": "ci65",
+   "title": "Commissions of Inquiry (Practice and Procedure) Rules, 2010 (C.I. 65)",
+   "number": "C.I. 65",
+   "year": 2010,
+   "topic": "commissions",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/281",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/278",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/279",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/280",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/282",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/3d47ffa9-166b-47c4-8c5f-38fef12df7b0/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/ci65.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/3d47ffa9-166b-47c4-8c5f-38fef12df7b0/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2211",
+     "sha256": "31916367cc2a42e1983e48293ae440e8325aaa0448dc8f38d9da1f9363ebe127",
+     "bytes": 882555,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/ci65.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "OCR reads C.1. 65",
+   "text_checks": {
+    "title": true,
+    "number": false,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Constitutional instrument, not an Act. Art 281(2) requires these rules."
+  },
+  {
+   "id": "ci66",
+   "title": "Court of Appeal (Commissions of Inquiry) Appeals Rules, 2010 (C.I. 66)",
+   "number": "C.I. 66",
+   "year": 2010,
+   "topic": "commissions",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/280",
+     "relation": "implements",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/281",
+     "relation": "mandated",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a8b6d299-d79c-4a40-a385-4dd165db2db1/content",
+   "files": [
+    {
+     "path": "sources/statutes/other/ci66.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a8b6d299-d79c-4a40-a385-4dd165db2db1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2212",
+     "sha256": "3e260fce2f51c1f19a85ac84627554b2231ee92cd9fe213dcf1109016d1068f5",
+     "bytes": 212471,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/other/text/ci66.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "OCR reads C.1. 66",
+   "text_checks": {
+    "title": true,
+    "number": false,
+    "year": true
+   },
+   "also_in_core": false,
+   "notes": "Constitutional instrument, not an Act."
+  },
+  {
+   "id": "act453",
+   "title": "Forestry Commission Act, 1993",
+   "number": "Act 453",
+   "year": 1993,
+   "topic": "natural_resources",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "mandated",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedRepealed",
+   "repealed_by": "Act 571",
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "The first Forestry Commission Act under art 269. The list notes the repeal by Act 571."
+  },
+  {
+   "id": "act654",
+   "title": "Financial Administration Act, 2003",
+   "number": "Act 654",
+   "year": 2003,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/176",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/178",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 921",
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Repealed by Act 921 s.103(1)(a), read in the saved text."
+  },
+  {
+   "id": "act784",
+   "title": "Human Trafficking (Amendment) Act, 2009",
+   "number": "Act 784",
+   "year": 2009,
+   "topic": "rights",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/16",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 694 (search result)."
+  },
+  {
+   "id": "act791",
+   "title": "Ghana Revenue Authority Act, 2009",
+   "number": "Act 791",
+   "year": 2009,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/174",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 1096",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amended by Act 1096 (saved). The one non-barred copy found, on policyvault.africa, could not be reached."
+  },
+  {
+   "id": "act794",
+   "title": "Minerals and Mining (Amendment) Act, 2010",
+   "number": "Act 794",
+   "year": 2010,
+   "topic": "minerals",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/257",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 900",
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Repeal read in the saved text of Act 900."
+  },
+  {
+   "id": "act802",
+   "title": "Education (Amendment) Act, 2010",
+   "number": "Act 802",
+   "year": 2010,
+   "topic": "rights",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/25",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 778; annotated in the saved text of that Act."
+  },
+  {
+   "id": "act846",
+   "title": "Mental Health Act, 2012",
+   "number": "Act 846",
+   "year": 2012,
+   "topic": "rights",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/30",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Art 30 (rights of the sick), editorial link. WHO bars AI agents and the UNHCR archive sits behind a browser check, so no text was taken."
+  },
+  {
+   "id": "act848",
+   "title": "Immigration (Amendment) Act, 2012",
+   "number": "Act 848",
+   "year": 2012,
+   "topic": "citizenship",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/21",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 573 (search result)."
+  },
+  {
+   "id": "act914",
+   "title": "Public Procurement (Amendment) Act, 2016",
+   "number": "Act 914",
+   "year": 2016,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/284",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 663 (search result)."
+  },
+  {
+   "id": "act933",
+   "title": "Energy Commission (Amendment) Act, 2016",
+   "number": "Act 933",
+   "year": 2016,
+   "topic": "natural_resources",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/269",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 541; annotated in the saved text of that Act."
+  },
+  {
+   "id": "act586",
+   "title": "State Lands (Amendment) Act, 2000",
+   "number": "Act 586",
+   "year": 2000,
+   "topic": "lands",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/20",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament's 1993-2017 list, as read by the catalogue agent (catalogue.json); no text saved",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amended Act 125, since repealed by Act 1036."
+  },
+  {
+   "id": "act370",
+   "title": "Chieftaincy Act, 1971",
+   "number": "Act 370",
+   "year": 1971,
+   "topic": "chieftaincy",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/270",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "Act 759",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/handle/123456789/1771",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "named in the repeal section of the saved text of Act 759",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Pre-1993 law. The url is Act 759; no text of Act 370 was obtained."
+  },
+  {
+   "id": "act250",
+   "title": "Commissions of Enquiry Act, 1964",
+   "number": "Act 250",
+   "year": 1964,
+   "topic": "commissions",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/278",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/279",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "unknown",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/handle/123456789/4816",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "named only in the title of a commission report in the repository",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Pre-1993 law. No text or repeal was found. Whether it survives beside arts 278-283 needs a lawyer."
+  },
+  {
+   "id": "act1003",
+   "title": "Statistical Service Act, 2019",
+   "number": "Act 1003",
+   "year": 2019,
+   "topic": "finance",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/185",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/186",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://ghalii.org/akn/gh/act/2019/1003/eng@2019-09-27",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "search results only",
+   "text_checks": null,
+   "also_in_core": true,
+   "notes": "GhaLII and judy.legal bar AI agents; the Statistical Service page carried no text. Reported to repeal P.N.D.C.L. 135."
+  },
+  {
+   "id": "act1024",
+   "title": "Minerals Income Investment Fund (Amendment) Act, 2020",
+   "number": "Act 1024",
+   "year": 2020,
+   "topic": "minerals",
+   "assent": null,
+   "implements": [
+    {
+     "id": "art/175",
+     "relation": "implements",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": null,
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "search result recorded in catalogue.json",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Amends Act 978 by title."
+  },
+  {
+   "id": "valueformoney2026",
+   "title": "Value for Money Office Act, 2026",
+   "number": null,
+   "year": 2026,
+   "topic": "finance",
+   "assent": null,
+   "implements": [],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.ghanaweb.com/GhanaHomePage/business/President-Mahama-signs-Value-for-Money-Act-into-law-2034034",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "press report of assent",
+   "text_checks": null,
+   "also_in_core": false,
+   "notes": "Act number not found. No article link proposed because no text was read."
+  }
+ ],
+ "pending": [
+  {
+   "id": "conductOfPublicOfficersBill2026",
+   "title": "Conduct of Public Officers Bill, 2026",
+   "implements": [
+    "art/284",
+    "art/285",
+    "art/286",
+    "art/287"
+   ],
+   "status": "beforeParliament",
+   "effect": "Clause 56 would repeal Act 550 and the Public Officers Act, 1962 (Act 114).",
+   "files": [
+    {
+     "path": "sources/statutes/other/bill-conduct-of-public-officers-2026.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/b7e35238-bd1d-491f-b868-00410319d114/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4798",
+     "sha256": "1bc5d4716e2cb360d15b40c14e1a0973e1961134bc8c7bcc96fd7e0c7583bb88",
+     "bytes": 4674398,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/bill-conduct-of-public-officers-2026.txt"
+    },
+    {
+     "path": "sources/statutes/other/report-conduct-of-public-officers-2026.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/150bc50b-05c7-42bc-9f18-113b26a0a132/content",
+     "source": "Parliament of Ghana repository, handle 123456789/4839",
+     "sha256": "52439544eb90dcad1cd2db14c4b3252c2e7cc81811935758b1691e46e19ae072",
+     "bytes": 2109583,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/other/text/report-conduct-of-public-officers-2026.txt"
+    }
+   ],
+   "verified": true,
+   "notes": "Bill and committee report were read. No report of passage found as of 2026-12-27."
+  },
+  {
+   "id": "propertyRightsOfSpousesBill",
+   "title": "Property Rights of Spouses Bill",
+   "implements": [
+    "art/22"
+   ],
+   "status": "notPassed",
+   "effect": "Would meet the direction in art 22(2).",
+   "url": "https://www.citinewsroom.com/2026/05/fida-ghana-urges-urgent-passage-of-spouses-property-rights-bill/",
+   "files": [],
+   "verified": false,
+   "notes": "Search results only; latest dated item June 2026."
+  },
+  {
+   "id": "pfmAmendmentBill2026",
+   "title": "Public Financial Management (Amendment) Bill, 2026",
+   "implements": [
+    "art/178",
+    "art/179"
+   ],
+   "status": "reportedPassedAwaitingAssent",
+   "effect": "Amends Act 921.",
+   "url": "https://www.adomonline.com/major-bills-and-acts-passed-by-ghanas-parliament-in-2026/",
+   "files": [],
+   "verified": false,
+   "notes": "Press: passed 2026-12-18."
+  },
+  {
+   "id": "pppAmendmentBill2026",
+   "title": "Public Private Partnership (Amendment) Bill, 2026",
+   "implements": [
+    "art/181"
+   ],
+   "status": "reportedPassedAwaitingAssent",
+   "effect": "Amends Act 1039.",
+   "url": "https://www.adomonline.com/major-bills-and-acts-passed-by-ghanas-parliament-in-2026/",
+   "files": [],
+   "verified": false,
+   "notes": "Press: passed 2026-12-11."
+  },
+  {
+   "id": "bankOfGhanaAmendmentBill2025",
+   "title": "Bank of Ghana (Amendment) Bill, 2025",
+   "implements": [
+    "art/183"
+   ],
+   "status": "reportedPassedAssentUnknown",
+   "effect": "Amends Act 612.",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/business/Parliament-passes-Bank-of-Ghana-Amendment-Bill-2025-2014417",
+   "files": [],
+   "verified": false,
+   "notes": "Press: passed 2025-12-18. No assent date or Act number found."
+  },
+  {
+   "id": "dataProtectionBill2025",
+   "title": "Data Protection Bill, 2025",
+   "implements": [
+    "art/18"
+   ],
+   "status": "draft",
+   "effect": "Would repeal Act 843.",
+   "url": "https://moc.gov.gh/wp-content/uploads/2023/03/DATA-PROTECTION-BILL.pdf",
+   "files": [],
+   "verified": false,
+   "notes": "Search results only."
+  },
+  {
+   "id": "mineralsAndMiningBill2026",
+   "title": "Minerals and Mining Bill, 2026",
+   "implements": [
+    "art/257",
+    "art/268"
+   ],
+   "status": "notPassed",
+   "effect": "Would revise the mining law.",
+   "url": "https://www.miningweekly.com/article/ghana-to-replace-draft-mining-bill-with-revised-version-sources-say-2026-10-09",
+   "files": [],
+   "verified": false,
+   "notes": "Search results only; an October 2026 report says a revised draft was expected."
+  }
+ ]
+}

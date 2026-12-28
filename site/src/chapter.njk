@@ -1,0 +1,13 @@
+---
+layout: base.njk
+pagination: { data: model.chapters, size: 1, alias: chapter }
+permalink: "/chapter/{{ chapter.num }}/"
+eleventyComputed:
+  title: "Chapter {{ chapter.num }}: {{ chapter.title }}"
+---
+<h1><span class="num">{{ chapter.num }}</span> {{ chapter.title }}</h1>
+<ul class="contents">
+  {% for a in chapter.articles %}
+  <li><a href="{{ a.url }}" aria-label="{{ a.accessibleName }}"><span class="cell{% if a.entrenched %} hard{% endif %}{% if a.amendments.length %} was-changed{% endif %}{% if a.liveBills.length %} has-bill{% endif %}">{{ a.num }}</span> {{ a.title }}</a></li>
+  {% endfor %}
+</ul>

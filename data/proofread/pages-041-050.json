@@ -1,0 +1,890 @@
+{
+ "pdfPages": [
+  41,
+  50
+ ],
+ "pages": [
+  {
+   "pdfPage": 41,
+   "side": "left",
+   "printedPage": 51,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/68",
+    "art/69"
+   ]
+  },
+  {
+   "pdfPage": 41,
+   "side": "right",
+   "printedPage": 52,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/69"
+   ]
+  },
+  {
+   "pdfPage": 42,
+   "side": "left",
+   "printedPage": 53,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/69",
+    "art/70"
+   ]
+  },
+  {
+   "pdfPage": 42,
+   "side": "right",
+   "printedPage": 54,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/70",
+    "art/71"
+   ]
+  },
+  {
+   "pdfPage": 43,
+   "side": "left",
+   "printedPage": 55,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/71",
+    "art/72",
+    "art/73",
+    "art/74"
+   ]
+  },
+  {
+   "pdfPage": 43,
+   "side": "right",
+   "printedPage": 56,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/75",
+    "art/76",
+    "art/77",
+    "art/78"
+   ]
+  },
+  {
+   "pdfPage": 44,
+   "side": "left",
+   "printedPage": 57,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/78",
+    "art/79",
+    "art/80",
+    "art/81",
+    "art/82"
+   ]
+  },
+  {
+   "pdfPage": 44,
+   "side": "right",
+   "printedPage": 58,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/82",
+    "art/83"
+   ]
+  },
+  {
+   "pdfPage": 45,
+   "side": "left",
+   "printedPage": 59,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/83",
+    "art/84",
+    "art/85",
+    "art/86"
+   ]
+  },
+  {
+   "pdfPage": 45,
+   "side": "right",
+   "printedPage": 60,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/86",
+    "art/87"
+   ]
+  },
+  {
+   "pdfPage": 46,
+   "side": "left",
+   "printedPage": 61,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/88"
+   ]
+  },
+  {
+   "pdfPage": 46,
+   "side": "right",
+   "printedPage": 62,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/89"
+   ]
+  },
+  {
+   "pdfPage": 47,
+   "side": "left",
+   "printedPage": 63,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/89",
+    "art/90",
+    "art/91"
+   ]
+  },
+  {
+   "pdfPage": 47,
+   "side": "right",
+   "printedPage": 64,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/91",
+    "art/92"
+   ]
+  },
+  {
+   "pdfPage": 48,
+   "side": "left",
+   "printedPage": 65,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/92"
+   ]
+  },
+  {
+   "pdfPage": 48,
+   "side": "right",
+   "printedPage": 66,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/93",
+    "art/94"
+   ]
+  },
+  {
+   "pdfPage": 49,
+   "side": "left",
+   "printedPage": 67,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/94"
+   ]
+  },
+  {
+   "pdfPage": 49,
+   "side": "right",
+   "printedPage": 68,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/94",
+    "art/95"
+   ]
+  },
+  {
+   "pdfPage": 50,
+   "side": "left",
+   "printedPage": 69,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/95",
+    "art/96",
+    "art/97"
+   ]
+  },
+  {
+   "pdfPage": 50,
+   "side": "right",
+   "printedPage": 70,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/97",
+    "art/98",
+    "art/99"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/68",
+   "path": "(9)",
+   "ours": "to the President and the facilities available to him shall not be varied to his",
+   "scan": "to the President and the facilities available in him shall not be varied to his",
+   "change": {
+    "ours": "to",
+    "scan": "in"
+   },
+   "pdfPage": 41,
+   "printedPage": 51,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "to the President and the facilities available in him shall not be varied to his"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/69",
+   "path": "(3)",
+   "ours": "of the President be investigated for the purposes of his removal from office.",
+   "scan": "of the President be investigated for the purpose of his removal from office.",
+   "change": {
+    "ours": "purposes",
+    "scan": "purpose"
+   },
+   "pdfPage": 41,
+   "printedPage": 52,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "of the President be investigated for the purpose of his removal from office."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/69",
+   "path": "(5)",
+   "ours": "(5) Where a notice under clause (2) of this",
+   "scan": "(5) Wbere a notice under clause (2) of this",
+   "change": {
+    "ours": "Where",
+    "scan": "Wbere"
+   },
+   "pdfPage": 41,
+   "printedPage": 52,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(5) Wbere a notice under clause (2) of this"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/71",
+   "path": "(1)",
+   "ours": "and allowances payable, and the facilities and privileges available, to-",
+   "scan": "and allowances payable, and the facilities, and privileges available, t -",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 42,
+   "printedPage": 54,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "and allowances payable, and the facilities, and privileges available, t -"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/71",
+   "path": "(1)",
+   "ours": "and the facilities and privileges available, to-",
+   "scan": "the facilities, and privileges available, t -",
+   "change": {
+    "ours": "to",
+    "scan": "t"
+   },
+   "pdfPage": 42,
+   "printedPage": 54,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "the facilities, and privileges available, t -"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/71",
+   "path": "(1)(b)",
+   "ours": "(b) the Chief Justice and the other Justices of the Superior Court of",
+   "scan": "(b) the Chief Justice and other Justices of the Superior Court of",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 42,
+   "printedPage": 54,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) the Chief Justice and other Justices of the Superior Court of"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/71",
+   "path": "(1)(d)(i)",
+   "ours": "(i) a National Council for Higher Education howsoever described",
+   "scan": "(i) National Council for Higher Education howsoever described",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 42,
+   "printedPage": 54,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(i) National Council for Higher Education howsoever described"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/74",
+   "path": "heading",
+   "ours": "DIPLOMATIC REPRESENTATION",
+   "scan": "DIPLOMATIC REPRESENTATIONS",
+   "change": {
+    "ours": "DIPLOMATIC REPRESENTATION",
+    "scan": "DIPLOMATIC REPRESENTATIONS"
+   },
+   "pdfPage": 43,
+   "printedPage": 55,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "DIPLOMATIC REPRESENTATIONS"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/72",
+   "path": "(2)",
+   "ours": "case or elsewhere as may be necessary, shall be submitted to the President.",
+   "scan": "case or elsewhere as may be necessary shall be submitted to the President.",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 43,
+   "printedPage": 55,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "case or elsewhere as may be necessary shall be submitted to the President."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/72",
+   "path": "(3)",
+   "ours": "penalty, sentence or forfeiture by a court-martial or other military tribunal.",
+   "scan": "penalty, sentence or forfeiture by a court-marital or other military tribunal.",
+   "change": {
+    "ours": "court-martial",
+    "scan": "court-marital"
+   },
+   "pdfPage": 43,
+   "printedPage": 55,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "penalty, sentence or forfeiture by a court-marital or other military tribunal."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as the scan"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/79",
+   "path": "(2)",
+   "ours": "is qualified to be elected as a member of Parliament.",
+   "scan": "is qualified to be elected as a Member of Parliament.",
+   "change": {
+    "ours": "member",
+    "scan": "Member"
+   },
+   "pdfPage": 44,
+   "printedPage": 57,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "is qualified to be elected as a Member of Parliament."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/82",
+   "path": "(1)",
+   "ours": "by the votes of not less than two-thirds of all the members of Parliament,",
+   "scan": "by the votes of not less than two-third of all the members of Parliament,",
+   "change": {
+    "ours": "two-thirds",
+    "scan": "two-third"
+   },
+   "pdfPage": 44,
+   "printedPage": 57,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "by the votes of not less than two-third of all the members of Parliament,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/82",
+   "path": "(1)",
+   "ours": "of censure on a Minister of State.",
+   "scan": "of censure on a Minister of State",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 44,
+   "printedPage": 57,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "of censure on a Minister of State"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/82",
+   "path": "(2)(b)",
+   "ours": "by not less than one-third of all the members of Parliament;",
+   "scan": "by not less than one-third of all members of Parliament;",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 44,
+   "printedPage": 57,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "by not less than one-third of all members of Parliament;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/83",
+   "path": "(1)(b)",
+   "ours": "(b) the Vice-President;",
+   "scan": "(b) the Vice-President",
+   "change": {
+    "ours": ";",
+    "scan": ""
+   },
+   "pdfPage": 44,
+   "printedPage": 58,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) the Vice-President"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/83",
+   "path": "(1)(j)",
+   "ours": "(j) the Commissioner of Customs, Excise and Preventive Service; and",
+   "scan": "(j) the Commissioner of Customs, Exercise and Preventive Services; and",
+   "change": {
+    "ours": "Excise",
+    "scan": "Exercise"
+   },
+   "pdfPage": 44,
+   "printedPage": 58,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(j) the Commissioner of Customs, Exercise and Preventive Services; and"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "Title of an office: \"Customs, Exercise\"."
+  },
+  {
+   "id": "art/83",
+   "path": "(1)(j)",
+   "ours": "Commissioner of Customs, Excise and Preventive Service; and",
+   "scan": "Commissioner of Customs, Exercise and Preventive Services; and",
+   "change": {
+    "ours": "Service",
+    "scan": "Services"
+   },
+   "pdfPage": 44,
+   "printedPage": 58,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Commissioner of Customs, Exercise and Preventive Services; and"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/84",
+   "path": "(b)",
+   "ours": "effectively in matters relating to national security;",
+   "scan": "effectively in matters relating to national security.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 45,
+   "printedPage": 59,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "effectively in matters relating to national security."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/86",
+   "path": "(3)",
+   "ours": "Commission shall be responsible to the President.",
+   "scan": "Commission shall be responsible to the President",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 45,
+   "printedPage": 60,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Commission shall be responsible to the President"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "art/87",
+   "path": "(2)",
+   "ours": ", at the request of the President or Parliament, or on its own",
+   "scan": ", at the request of the President, or Parliament, or on its own",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 45,
+   "printedPage": 60,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": ", at the request of the President, or Parliament, or on its own"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/89",
+   "path": "(2)(a)(i)",
+   "ours": "previously held the office of Chief Justice;",
+   "scan": "previously held the office of Chief Justice.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 46,
+   "printedPage": 62,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "previously held the office of Chief Justice."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/90",
+   "path": "(5)",
+   "ours": "bill, shall be transmitted by the chairman to the President within fifteen days after",
+   "scan": "bill, shall be transmitted by the Chairman to the President within fifteen days after",
+   "change": {
+    "ours": "chairman",
+    "scan": "Chairman"
+   },
+   "pdfPage": 47,
+   "printedPage": 63,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "bill, shall be transmitted by the Chairman to the President within fifteen days after"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/91",
+   "path": "(1)",
+   "ours": "(1) The Council of State shall consider and advise",
+   "scan": "(1) the Council of State shall consider and advise",
+   "change": {
+    "ours": "The",
+    "scan": "the"
+   },
+   "pdfPage": 47,
+   "printedPage": 63,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) the Council of State shall consider and advise"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/92",
+   "path": "(1)",
+   "ours": "(1) The Council of State shall meet for the",
+   "scan": "(1) the Council of State shall meet for the",
+   "change": {
+    "ours": "The",
+    "scan": "the"
+   },
+   "pdfPage": 47,
+   "printedPage": 64,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) the Council of State shall meet for the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/92",
+   "path": "(9)",
+   "ours": "in the Council of State relating to that contract, declare his interest or the",
+   "scan": "in the Council of State relating to the contract, declare his interest or the",
+   "change": {
+    "ours": "that",
+    "scan": "the"
+   },
+   "pdfPage": 48,
+   "printedPage": 65,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "in the Council of State relating to the contract, declare his interest or the"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/94",
+   "path": "(1)",
+   "ours": "be qualified to be a member of Parliament unless-",
+   "scan": "be qualified to be a member of parliament unless -",
+   "change": {
+    "ours": "Parliament",
+    "scan": "parliament"
+   },
+   "pdfPage": 48,
+   "printedPage": 66,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "be qualified to be a member of parliament unless -"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/94",
+   "path": "(2)(d)",
+   "ours": "by the report of a commission or a committee of inquiry to be incompetent to",
+   "scan": "by the report of a commission or committee of inquiry to be incompetent to",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 49,
+   "printedPage": 67,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "by the report of a commission or committee of inquiry to be incompetent to"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/94",
+   "path": "(3)(b)",
+   "ours": "the Fire Service, the Customs, Excise and Preventive Service, the Immigration Service",
+   "scan": "the Fire Service, the Customs, Exercise and Preventive Service, the Immigration Service",
+   "change": {
+    "ours": "Excise",
+    "scan": "Exercise"
+   },
+   "pdfPage": 49,
+   "printedPage": 67,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Service, the Customs, Exercise and Preventive Service,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "Title of an office: \"Customs, Exercise\"."
+  },
+  {
+   "id": "art/98",
+   "path": "(2)",
+   "ours": "unless permitted to do so by the Speaker acting on the recommendations of a committee",
+   "scan": "unless permitted to do so by the speaker acting on the recommendations of a committee",
+   "change": {
+    "ours": "Speaker",
+    "scan": "speaker"
+   },
+   "pdfPage": 50,
+   "printedPage": 70,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "unless permitted to do so by the speaker acting on the recommendations of a committee"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

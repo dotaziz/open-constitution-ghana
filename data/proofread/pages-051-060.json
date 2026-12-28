@@ -1,0 +1,860 @@
+{
+ "pdfPages": [
+  51,
+  60
+ ],
+ "pages": [
+  {
+   "pdfPage": 51,
+   "side": "left",
+   "printedPage": 71,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/99",
+    "art/100",
+    "art/101",
+    "art/102",
+    "art/103"
+   ]
+  },
+  {
+   "pdfPage": 51,
+   "side": "right",
+   "printedPage": 72,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/103",
+    "art/104",
+    "art/105",
+    "art/106"
+   ]
+  },
+  {
+   "pdfPage": 52,
+   "side": "left",
+   "printedPage": 73,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/106"
+   ]
+  },
+  {
+   "pdfPage": 52,
+   "side": "right",
+   "printedPage": 74,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/106",
+    "art/107"
+   ]
+  },
+  {
+   "pdfPage": 53,
+   "side": "left",
+   "printedPage": 75,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/108",
+    "art/109",
+    "art/110"
+   ]
+  },
+  {
+   "pdfPage": 53,
+   "side": "right",
+   "printedPage": 76,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/110",
+    "art/111",
+    "art/112"
+   ]
+  },
+  {
+   "pdfPage": 54,
+   "side": "left",
+   "printedPage": 77,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/112",
+    "art/113",
+    "art/114"
+   ]
+  },
+  {
+   "pdfPage": 54,
+   "side": "right",
+   "printedPage": 78,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/115",
+    "art/116"
+   ]
+  },
+  {
+   "pdfPage": 55,
+   "side": "left",
+   "printedPage": 79,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/116",
+    "art/117",
+    "art/118",
+    "art/119",
+    "art/120",
+    "art/121"
+   ]
+  },
+  {
+   "pdfPage": 55,
+   "side": "right",
+   "printedPage": 80,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/121",
+    "art/122"
+   ]
+  },
+  {
+   "pdfPage": 56,
+   "side": "left",
+   "printedPage": 81,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/122",
+    "art/123",
+    "art/124"
+   ]
+  },
+  {
+   "pdfPage": 56,
+   "side": "right",
+   "printedPage": 82,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/125",
+    "art/126"
+   ]
+  },
+  {
+   "pdfPage": 57,
+   "side": "left",
+   "printedPage": 83,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/126",
+    "art/127"
+   ]
+  },
+  {
+   "pdfPage": 57,
+   "side": "right",
+   "printedPage": 84,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/127",
+    "art/128",
+    "art/129"
+   ]
+  },
+  {
+   "pdfPage": 58,
+   "side": "left",
+   "printedPage": 85,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/129",
+    "art/130",
+    "art/131"
+   ]
+  },
+  {
+   "pdfPage": 58,
+   "side": "right",
+   "printedPage": 86,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/131",
+    "art/132",
+    "art/133",
+    "art/134"
+   ]
+  },
+  {
+   "pdfPage": 59,
+   "side": "left",
+   "printedPage": 87,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/135",
+    "art/136"
+   ]
+  },
+  {
+   "pdfPage": 59,
+   "side": "right",
+   "printedPage": 88,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/136",
+    "art/137",
+    "art/138"
+   ]
+  },
+  {
+   "pdfPage": 60,
+   "side": "left",
+   "printedPage": 89,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/139",
+    "art/140"
+   ]
+  },
+  {
+   "pdfPage": 60,
+   "side": "right",
+   "printedPage": 90,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/140",
+    "art/141",
+    "art/142"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/100",
+   "path": "(1)",
+   "ours": "oath of allegiance and the oath of a member of Parliament set out in the",
+   "scan": "oath of allegiance and the oath of member of Parliament set out in the",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 51,
+   "printedPage": 71,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "oath of allegiance and the oath of member of Parliament set out in the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/100",
+   "path": "(1)",
+   "ours": "Parliament set out in the Second Schedule to this Constitution.",
+   "scan": "Parliament set out in the Second Schedule of this Constitution.",
+   "change": {
+    "ours": "to",
+    "scan": "of"
+   },
+   "pdfPage": 51,
+   "printedPage": 71,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Parliament set out in the Second Schedule of this Constitution."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/101",
+   "path": "",
+   "ours": "at all sittings and in his absence a Deputy Speaker shall preside.",
+   "scan": "at all sittings and in his absence the Deputy Speaker shall preside.",
+   "change": {
+    "ours": "a",
+    "scan": "the"
+   },
+   "pdfPage": 51,
+   "printedPage": 71,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "at all sittings and in his absence the Deputy Speaker shall preside."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "There are two Deputy Speakers (article 96); \"a\" and \"the\" differ on who presides."
+  },
+  {
+   "id": "art/106",
+   "path": "(2)",
+   "ours": "bill, other than such a bill as is referred to in paragraph (a)",
+   "scan": "bill, other than such a bill! as is referred to in paragraph (a)",
+   "change": {
+    "ours": "",
+    "scan": "!"
+   },
+   "pdfPage": 52,
+   "printedPage": 73,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "bill, other than such a bill! as is referred to in paragraph (a)"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/106",
+   "path": "(4)",
+   "ours": "inquiries in relation to it as the committee considers expedient or necessary.",
+   "scan": "inquiries in relation to it as the Committee considers expedient or necessary.",
+   "change": {
+    "ours": "committee",
+    "scan": "Committee"
+   },
+   "pdfPage": 52,
+   "printedPage": 73,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "inquiries in relation to it as the Committee considers expedient or necessary."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/106",
+   "path": "(9)",
+   "ours": ", under clause (8) of this article.",
+   "scan": ", under clause (8) of this article",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 52,
+   "printedPage": 74,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": ", under clause (8) of this article"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/107",
+   "path": "(b)",
+   "ours": "operates retrospectively to impose any limitations on, or to adversely affect the personal rights",
+   "scan": "operates retrospectively to impose any limitations on or to adversely affect the personal rights",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 52,
+   "printedPage": 74,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "operates retrospectively to impose any limitations on or to adversely affect the personal rights"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/107",
+   "path": "(b)",
+   "ours": "the case of a law enacted under articles 178 to 182 of this Constitution.",
+   "scan": "the case of a law enacted under article 178 to 182 of this Constitution.",
+   "change": {
+    "ours": "articles",
+    "scan": "article"
+   },
+   "pdfPage": 52,
+   "printedPage": 74,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "the case of a law enacted under article 178 to 182 of this Constitution."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/108",
+   "path": "(a)(ii)",
+   "ours": "the imposition of a charge on the Consolidated Fund or other public funds of Ghana",
+   "scan": "the imposition of a charge on the Consolidate Fund or other public funds of Ghana",
+   "change": {
+    "ours": "Consolidated",
+    "scan": "Consolidate"
+   },
+   "pdfPage": 53,
+   "printedPage": 75,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "the imposition of a charge on the Consolidate Fund or other public funds of Ghana"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/112",
+   "path": "(5)",
+   "ours": "(5) Whenever a vacancy occurs in Parliament, the Clerk of Parliament shall notify the Electoral Commission in writing within seven days after becoming aware that the vacancy has occurred; and a by-election shall be held within thirty days after the vacancy occurred except that where the vacancy occurred through the death of a member, the by-election shall be held within sixty days after the occurrence of the vacancy.",
+   "scan": "(5) Whenever a vacancy occurs in Parliament, the Clerk to Parliament shall notify the Electoral Commission in writing within seven days after the vacancy occurred, and a by-election shall be held within thirty days after the vacancy occurred",
+   "pdfPage": 53,
+   "printedPage": 76,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(5) Whenever a vacancy occurs in Parliament, the Clerk to Parliament shall notify the Electoral Commission in writing within seven days after the vacancy occurred, and a by-election shall be held within thirty days after the vacancy occurred",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 3. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/112",
+   "path": "(3)",
+   "ours": "other provision of this article, fifteen percent of members of Parliament may request a",
+   "scan": "other provision of this article, fifteen per cent of members of Parliament may request a",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 53,
+   "printedPage": 76,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "other provision of this article, fifteen per cent of members of Parliament may request a"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/114",
+   "path": "",
+   "ours": "A person who has served as a member of Parliament for any period of time shall, on his death or on his ceasing to be a member of Parliament in any circumstance, other than where he becomes disqualified as a member of Parliament, or where he vacates his office under article 97 (1) (c) or (d), be eligible for the payment to his personal representatives or to him of such gratuity proportionate to his period of service as shall be determined by the President, acting in consultation with the Committee referred to in article 71 of this Constitution.",
+   "scan": "(1) A person who has served as a member of Parliament for a period of not less than four years shall be eligible, on ceasing to be a member or on his death, for the payment of such gratuity to him or his personal representatives, as the case may be, as shall be determined by the President, acting in consultation with the committee referred to in article 71 of this Constitution. (2) For the purpose of clause (1) of this article, the period of four years specified in that clause shall be interpreted to mean four continuous years, and accordingly, any period when the member is out of office as a member, otherwise than by dissolution of Parliament, shall not be taken into account.",
+   "pdfPage": 54,
+   "printedPage": 77,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) A person who has served as a member of Parliament for a period of not less than four years shall be eligible, on ceasing to be a member or on his death, for the payment of such gratuity to him or his personal representatives, as the case may be, as shall be determined by the President, acting in consultation with the committee referred to in article 71 of this Constitution. (2) For the purpose of clause (1) of this article, the period of four years specified in that clause shall be interpreted to mean four continuous years, and accordingly, any period when the member is out of office as a member, otherwise than by dissolution of Parliament, shall not be taken into account.",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 4. The scan prints the 1992 wording. The entry covers the whole article."
+  },
+  {
+   "id": "art/116",
+   "path": "(3)",
+   "ours": "shall, within seven days after that report, render an apology at the bar",
+   "scan": "shall, within seven days after that period, render an apology at the bar",
+   "change": {
+    "ours": "report",
+    "scan": "period"
+   },
+   "pdfPage": 54,
+   "printedPage": 78,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "shall, within seven days after that period, render an apology at the bar"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "It changes what the seven days run from: the committee's report, or \"that period\", the nearest being the thirty days in clause (2)."
+  },
+  {
+   "id": "art/117",
+   "path": "",
+   "ours": "in relation to, the Speaker or a member or the Clerk to Parliament while",
+   "scan": "in relation to, the Speaker or member or the Clerk to Parliament while",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 55,
+   "printedPage": 79,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "in relation to, the Speaker or member or the Clerk to Parliament while"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/121",
+   "path": "(3)",
+   "ours": "(3) Where there is a doubt as to the",
+   "scan": "(3) where there is a doubt as to the",
+   "change": {
+    "ours": "Where",
+    "scan": "where"
+   },
+   "pdfPage": 55,
+   "printedPage": 80,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(3) where there is a doubt as to the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/126",
+   "path": "heading",
+   "ours": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY",
+   "scan": "COMPOSITION AND MODE OR EXERCISE OF POWER OF JUDICIARY",
+   "change": {
+    "ours": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY",
+    "scan": "COMPOSITION AND MODE OR EXERCISE OF POWER OF JUDICIARY"
+   },
+   "pdfPage": 56,
+   "printedPage": 82,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "COMPOSITION AND MODE OR EXERCISE OF POWER OF JUDICIARY"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/125",
+   "path": "(1)",
+   "ours": "independent and subject only to this Constitution.",
+   "scan": "independent and subject only to this Constitution,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 56,
+   "printedPage": 82,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "independent and subject only to this Constitution,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/126",
+   "path": "(1)(a)",
+   "ours": "(a) the Superior Courts of Judicature comprising—",
+   "scan": "(a) The Superior Courts of Judicature comprising -",
+   "change": {
+    "ours": "the",
+    "scan": "The"
+   },
+   "pdfPage": 56,
+   "printedPage": 82,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) The Superior Courts of Judicature comprising -"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/127",
+   "path": "(6)",
+   "ours": "Parliament, or charged on the Consolidated Fund by this Constitution for the Judiciary,",
+   "scan": "Parliament, or charged on the Consolidated fund by this Constitution for the Judiciary,",
+   "change": {
+    "ours": "Fund",
+    "scan": "fund"
+   },
+   "pdfPage": 57,
+   "printedPage": 83,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Parliament, or charged on the Consolidated fund by this Constitution for the Judiciary,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/128",
+   "path": "heading",
+   "ours": "COMPOSITION OF SUPREME COURT AND QUALIFICATIONS OF ITS JUSTICES",
+   "scan": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY",
+   "change": {
+    "ours": "COMPOSITION OF SUPREME COURT AND QUALIFICATIONS OF ITS JUSTICES",
+    "scan": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY"
+   },
+   "pdfPage": 57,
+   "printedPage": 84,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY"
+   },
+   "confidence": "high",
+   "note": "The print repeats the heading of article 126 over article 128, which is about the Supreme Court. The contents list (PDF page 10) does the same.",
+   "meaning": "misprintOnly"
+  },
+  {
+   "id": "art/129",
+   "path": "(2)",
+   "ours": "shall not be bound to follow the decisions of any other court.",
+   "scan": "shall not be bound to follow the decision of any other court.",
+   "change": {
+    "ours": "decisions",
+    "scan": "decision"
+   },
+   "pdfPage": 57,
+   "printedPage": 84,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "shall not be bound to follow the decision of any other court."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/130",
+   "path": "(2)",
+   "ours": "stay the proceedings and refer the question of law involved to the Supreme Court",
+   "scan": "stay the proceedings and refer the question, of law involved to the Supreme Court",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 58,
+   "printedPage": 85,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "stay the proceedings and refer the question, of law involved to the Supreme Court"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/131",
+   "path": "(4)",
+   "ours": "An appeal from a decision of the Judicial Committee of the National House of Chiefs shall",
+   "scan": "An appeal from a decision of the judicial committee of the National House of Chiefs shall",
+   "change": {
+    "ours": "Judicial Committee",
+    "scan": "judicial committee"
+   },
+   "pdfPage": 58,
+   "printedPage": 86,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "An appeal from a decision of the judicial committee of the National House of Chiefs shall"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/134",
+   "path": "(b)",
+   "ours": "(b) in civil matters, any order, direction",
+   "scan": "(b) In civil matters, any order, direction",
+   "change": {
+    "ours": "in",
+    "scan": "In"
+   },
+   "pdfPage": 58,
+   "printedPage": 86,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) In civil matters, any order, direction"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/136",
+   "path": "(3)",
+   "ours": "shall not be qualified for appointment as a Justice of the Court of Appeal unless",
+   "scan": "shall not be qualified for appointment as Justice of the Court of Appeal unless",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 59,
+   "printedPage": 87,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "shall not be qualified for appointment as Justice of the Court of Appeal unless"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/136",
+   "path": "(4)",
+   "ours": "such divisions of the Court of Appeal as he considers necessary to sit in",
+   "scan": "such divisions of the Court of Appeal, as he considers necessary to sit in",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 59,
+   "printedPage": 88,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "such divisions of the Court of Appeal, as he considers necessary to sit in"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/140",
+   "path": "(3)",
+   "ours": "the offence of high treason or treason, to convict any person for an offence",
+   "scan": "the offence of high treason or treason to convict any person for an offence",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 60,
+   "printedPage": 89,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the offence of high treason or treason to convict any person for an offence"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/141",
+   "path": "",
+   "ours": "securing the enforcement of its supervisory powers",
+   "scan": "securing the enforcement of its supervisory powers.",
+   "change": {
+    "ours": "",
+    "scan": "."
+   },
+   "pdfPage": 60,
+   "printedPage": 90,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "securing the enforcement of its supervisory powers."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

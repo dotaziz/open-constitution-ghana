@@ -1,0 +1,738 @@
+{
+ "schema_version": 1,
+ "as_of": "2026-12-27",
+ "summary": {
+  "enacted_amending_acts": 1,
+  "finding": "One Act amending the 1992 Constitution was found: the Constitution of the Republic of Ghana (Amendment) Act, 1996 (Act 527). No source consulted shows any other enacted amendment. A second amendment Bill (2025, dual citizenship) had completed its consideration stage but had not had its third reading when Parliament rose on 18 December 2026, so it is not law.",
+  "completeness_verified": false,
+  "completeness_basis": "No official complete list (Gazette index or Parliament's register of Acts) could be consulted. The count of one rests on the sources listed under completeness_evidence."
+ },
+ "conventions": {
+  "ids_and_paths": "As in docs/PLAN.md. A change with path null replaces the whole article. In art/166 the opening words of clause (1) have path \"(1)\", as in data/constitution.json.",
+  "unit_text": "Verbatim words between the Act's quotation marks, whitespace collapsed, without the quotation marks and without punctuation printed after the closing mark. Several inserted passages therefore end with no full stop; consolidated copies add one.",
+  "base_witness": "wipo_scan, read from the page images (its embedded OCR text is unreliable). Differences in the other copies are listed per unit under variants.",
+  "old_text": "Pre-amendment text read from the Constitution booklet that follows the Act in the same scan, which prints the 1992 text without the amendments."
+ },
+ "witnesses": {
+  "wipo_scan": {
+   "file": "sources/amendments/act527_wipo_gh014en.pdf",
+   "description": "Scanned print of Act 527 (pdf pp.1-3) bound in front of a print of the 1992 Constitution. 110 pdf pages, two booklet pages each. Printer not identified on the Act pages. Handwritten annotations by a previous owner appear on some pages (for example at article 211(a))."
+  },
+  "icla_print": {
+   "file": "sources/constitution/icla_ghana_constitution.pdf",
+   "description": "Retyped copy of Act 527 with marginal notes and the imprint \"GOVERNMENT PRINTER, ASSEMBLY PRESS, ACCRA. A70 I 130019/98\", followed by the unamended 1992 text."
+  },
+  "constitutionnet_retyped": {
+   "file": "sources/amendments/act527_constitutionnet.pdf",
+   "description": "Retyped copy of Act 527 followed by the unamended 1992 text. Lists in article 8(2) are lettered \"a.\" to \"g.\"; several capitalisation slips."
+  },
+  "judy_preview": {
+   "file": "sources/amendments/act527_judy.html",
+   "description": "Public preview only; gives the dates and the start of section 1."
+  },
+  "osp_consolidated": {
+   "file": "sources/constitution/osp_ghana_constitution.pdf",
+   "description": "Consolidated text with each Act 527 change bracketed and footnoted to its section."
+  }
+ },
+ "acts": [
+  {
+   "id": "act527",
+   "number": "Act 527",
+   "short_title": "Constitution of the Republic of Ghana (Amendment) Act, 1996",
+   "long_title": "AN ACT to amend the Constitution of the Republic of Ghana.",
+   "date_of_assent": "1996-12-16",
+   "date_of_gazette_notification": "1996-12-31",
+   "commencement": {
+    "date": "1996-12-31",
+    "basis": "The Act has no commencement section. Article 106(11) of the Constitution says a bill does not come into force unless it has been published in the Gazette, and the Act prints \"Date of Gazette notification: 31 December, 1996\". judy.legal also states \"Commenced on 31 December 1996\".",
+    "tier": "T3 for the two dates as printed; the inference that commencement equals the Gazette date is T4"
+   },
+   "procedure": {
+    "entrenched_provisions_touched": [],
+    "note": "None of articles 8, 9, 112, 114, 166, 199, 201, 206 and 211 is in the article 290(1) list (which names 162(1)-(5), 200 and 210 but not 166, 201, 206 or 211), so the Act fell under article 291. Read off the article 290(1) text; no record of the 1996 parliamentary votes or of the Speaker's certificate was consulted."
+   },
+   "verified": true,
+   "verification_note": "Existence, dates and the substance of all nine sections agree across wipo_scan, icla_print, constitutionnet_retyped and the OSP footnotes. The Gazette print itself was not obtained, so wording is settled only up to the variants recorded.",
+   "tier": "T3",
+   "sections": [
+    {
+     "section": "1",
+     "heading": "Article 8 of the Constitution substituted",
+     "enacting_words": "Article 8 of the Constitution is repealed and the following inserted -",
+     "changes": [
+      {
+       "target": "art/8",
+       "path": null,
+       "scope": "whole article",
+       "operation": "substitute",
+       "old": {
+        "heading": "DUAL CITIZENSHIP",
+        "source": "wipo_scan pdf p.19 (Constitution pp.7-8)",
+        "units": [
+         {
+          "path": "(1)",
+          "text": "Subject to this article, a citizen of Ghana shall cease forthwith to be a citizen of Ghana if, on attaining the age of twenty-one years, he, by a voluntary act, other than marriage, acquires or retains the citizenship of a country other than Ghana.",
+          "variants": [
+           {
+            "witness": "icla_print body / constitutionnet_retyped body",
+            "reading": "\"Shall cease\" and \"acquired or retains\" (retyping errors; the 2025 Bill memorandum quotes \"acquires or retains\")"
+           }
+          ]
+         },
+         {
+          "path": "(2)",
+          "text": "A person who becomes a citizen of Ghana by registration and immediately after the day on which he becomes a citizen of Ghana is also a citizen of some other country, shall cease to be a citizen of Ghana unless he has renounced his citizenship of that other country, taken an oath of allegiance specified in the Second Schedule to this Constitution and made and registered such declaration of his intentions concerning residence as may be prescribed by law, or unless he has obtained an extension of time for taking those steps and the extended period has not expired.",
+          "variants": [
+           {
+            "witness": "icla_print body / constitutionnet_retyped body",
+            "reading": "\"taken the oath of allegiance\""
+           }
+          ]
+         },
+         {
+          "path": "(3)",
+          "text": "A Ghanaian citizen who loses his Ghanaian citizenship as a result of the acquisition or possession of the citizenship of a country other than Ghana shall, on the renunciation of his citizenship of that other country, become a citizen of Ghana."
+         },
+         {
+          "path": "(4)",
+          "text": "Where the law of a country, other than Ghana, requires a person who marries a citizen of that country to renounce the citizenship of his own country by virtue of that marriage, a citizen of Ghana who is deprived of his citizenship of Ghana by virtue of that marriage shall, on the dissolution of that marriage, if he thereby loses his citizenship acquired by that marriage, become a citizen of Ghana."
+         }
+        ]
+       },
+       "new": {
+        "heading": "Dual citizenship",
+        "heading_variants": [
+         {
+          "witness": "constitutionnet_retyped",
+          "reading": "Dual citizen"
+         },
+         {
+          "witness": "judy_preview",
+          "reading": "Dual citizen"
+         }
+        ],
+        "source": "wipo_scan pdf pp.1-2 (Act pp.1-2)",
+        "units": [
+         {
+          "path": "(1)",
+          "text": "A citizen of Ghana may hold the citizenship of any other country in addition to his citizenship of Ghana",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "ends with a full stop: \"... citizenship of Ghana.\""
+           }
+          ]
+         },
+         {
+          "path": "(2)",
+          "text": "Without prejudice to article 94 (2) (a) of the Constitution, no citizen of Ghana shall qualify to be appointed as a holder of any office specified in this clause if he holds the citizenship of any other country in addition to his citizenship of Ghana -"
+         },
+         {
+          "path": "(2)(a)",
+          "text": "Ambassador or High Commissioner;"
+         },
+         {
+          "path": "(2)(b)",
+          "text": "Secretary to the Cabinet;"
+         },
+         {
+          "path": "(2)(c)",
+          "text": "Chief of Defence Staff or any Service Chief;"
+         },
+         {
+          "path": "(2)(d)",
+          "text": "Inspector-General of Police;"
+         },
+         {
+          "path": "(2)(e)",
+          "text": "Commissioner, Customs, Excise and Preventive Service;"
+         },
+         {
+          "path": "(2)(f)",
+          "text": "Director of Immigration Service; and"
+         },
+         {
+          "path": "(2)(g)",
+          "text": "any office specified by an Act of Parliament.",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "\"any office specified by an Act of Parliament. .\" (doubled stop)"
+           }
+          ]
+         },
+         {
+          "path": "(3)",
+          "text": "Where the law of a country requires a person who marries a citizen of that country to renounce the citizenship of his own Country by virtue of that marriage, a citizen of Ghana who is deprived of his citizenship of Ghana by virtue of that marriage shall, on the dissolution of that marriage, become a citizen of Ghana",
+          "variants": [
+           {
+            "witness": "wipo_scan",
+            "reading": "clause is numbered \"3.\" not \"(3)\"; \"his own Country\" capitalised"
+           },
+           {
+            "witness": "icla_print",
+            "reading": "numbered \"(3)\"; \"his own country\""
+           }
+          ]
+         }
+        ],
+        "transcription_note": "Act p.1 of the scan is low resolution: semicolons and colons at the ends of (2)(a)-(e) cannot be told apart on the image. They are given as semicolons, which is what icla_print has."
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "2",
+     "heading": "Article 9 of the Constitution amended.",
+     "enacting_words": "Article 9 of the Constitution is amended by the repeal of clause (5) thereof and the insertion of the following-",
+     "changes": [
+      {
+       "target": "art/9",
+       "path": "(5)",
+       "scope": "clause",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.19 (Constitution p.8)",
+        "units": [
+         {
+          "path": "(5)",
+          "text": "Parliament may make provision for the renunciation by any person of his citizenship of Ghana."
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.2 (Act p.2)",
+        "units": [
+         {
+          "path": "(5)",
+          "text": "Parliament may make provision by Act of Parliament for-"
+         },
+         {
+          "path": "(5)(a)",
+          "text": "the renunciation by any person of his citizenship of Ghana;"
+         },
+         {
+          "path": "(5)(b)",
+          "text": "the circumstances in which a person may acquire citizenship of Ghana or cease to be a citizen of Ghana"
+         }
+        ]
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "3",
+     "heading": "Article 112 of the Constitution amended.",
+     "enacting_words": "Article 112 of the Constitution is amended by the repeal of clause (5) and the insertion of the following-",
+     "changes": [
+      {
+       "target": "art/112",
+       "path": "(5)",
+       "scope": "clause",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.53 (Constitution p.76)",
+        "units": [
+         {
+          "path": "(5)",
+          "text": "Whenever a vacancy occurs in Parliament, the Clerk to Parliament shall notify the Electoral Commission in writing within seven days after the vacancy occurred, and a by-election shall be held within thirty days after the vacancy occurred",
+          "variants": [
+           {
+            "witness": "wipo_scan",
+            "reading": "no full stop is visible after \"occurred\" at the foot of the page"
+           },
+           {
+            "witness": "icla_print body / constitutionnet_retyped body",
+            "reading": "\"Electoral commission\"; ends with a full stop"
+           }
+          ]
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.2 (Act p.2)",
+        "units": [
+         {
+          "path": "(5)",
+          "text": "Whenever a vacancy occurs in Parliament, the Clerk of Parliament shall notify the Electoral Commission in writing within seven days after becoming aware that the vacancy has occurred; and a by-election shall be held within thirty days after the vacancy occurred except that where the vacancy occurred through the death of a member, the by-election shall be held within sixty days after the occurrence of the vacancy",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "\"the death of member\" (article dropped)"
+           }
+          ]
+         }
+        ]
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "4",
+     "heading": "Article 114 of the Constitution amended.",
+     "enacting_words": "Article 114 of the Constitution is repealed and the following inserted -",
+     "changes": [
+      {
+       "target": "art/114",
+       "path": null,
+       "scope": "whole article",
+       "operation": "substitute",
+       "old": {
+        "heading": "GRATUITIES FOR MEMBERS OF PARLIAMENT",
+        "source": "wipo_scan pdf p.54 (Constitution p.77)",
+        "units": [
+         {
+          "path": "(1)",
+          "text": "A person who has served as a member of Parliament for a period of not less than four years shall be eligible, on ceasing to be a member or on his death, for the payment of such gratuity to him or his personal representatives, as the case may be, as shall be determined by the President, acting in consultation with the committee referred to in article 71 of this Constitution.",
+          "variants": [
+           {
+            "witness": "icla_print body / constitutionnet_retyped body",
+            "reading": "\"the Committee referred to\""
+           }
+          ]
+         },
+         {
+          "path": "(2)",
+          "text": "For the purpose of clause (1) of this article, the period of four years specified in that clause shall be interpreted to mean four continuous years, and accordingly, any period when the member is out of office as a member, otherwise than by dissolution of Parliament, shall not be taken into account."
+         }
+        ]
+       },
+       "new": {
+        "heading": "Gratuities for members of Parliament",
+        "source": "wipo_scan pdf p.2 (Act p.3)",
+        "units": [
+         {
+          "path": "",
+          "text": "A person who has served as a member of Parliament for any period of time shall, on his death or on ceasing to be a member of Parliament in any circumstance, other than where he becomes disqualified as a member of Parliament or where he vacates his office under article 97 (1) (c) or (d), be eligible for the payment to his personal representatives or to him of such gratuity proportionate to his period of service as shall be determined by the President, acting in consultation with the Committee referred to in article 71 of this Constitution.",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "\"on his ceasing to be a member\" and \"as a member of Parliament, or where he vacates\" (extra \"his\", extra comma). Every consolidated copy follows this reading."
+           },
+           {
+            "witness": "constitutionnet_retyped",
+            "reading": "\"on ceasing to be member of Parliament\""
+           }
+          ]
+         }
+        ],
+        "note": "The two prints differ in wording here. Without the Gazette it is not settled which is the enacted text."
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "5",
+     "heading": "Article 166 of the Constitution amended.",
+     "heading_variants": [
+      {
+       "witness": "icla_print",
+       "reading": "marginal note reads \"Article 116 of the Constitution amended.\" although the section text says Article 166"
+      }
+     ],
+     "enacting_words": "Article 166 of the Constitution is amended as follows-",
+     "changes": [
+      {
+       "subsection": "(a)",
+       "enacting_words": "by the insertion after sub-paragraph (viii) of paragraph (a) of clause (1) of the following-",
+       "target": "art/166",
+       "path": "(1)(a)",
+       "scope": "three new sub-paragraphs after (1)(a)(viii)",
+       "operation": "insert",
+       "old": null,
+       "new": {
+        "source": "wipo_scan pdf p.2 (Act p.3)",
+        "units": [
+         {
+          "path": "(1)(a)(ix)",
+          "text": "the National Council on Women and Development;",
+          "variants": [
+           {
+            "witness": "constitutionnet_retyped",
+            "reading": "\"development\""
+           }
+          ]
+         },
+         {
+          "path": "(1)(a)(x)",
+          "text": "the Trade Unions Congress;",
+          "variants": [
+           {
+            "witness": "constitutionnet_retyped",
+            "reading": "\"the Trade Union Congress\""
+           }
+          ]
+         },
+         {
+          "path": "(1)(a)(xi)",
+          "text": "the Association of Private Broadcasters"
+         }
+        ]
+       },
+       "note": "The Act does not move the \"; and\" at the end of (1)(a)(vii) or supply end punctuation for (viii) and (xi)."
+      },
+      {
+       "subsection": "(b)",
+       "enacting_words": "by the substitution for \"fifteen\" in clause (1) of \"eighteen\";",
+       "target": "art/166",
+       "path": "(1)",
+       "scope": "one word in the opening words of clause (1)",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.66 (Constitution p.102)",
+        "words": "fifteen",
+        "units": [
+         {
+          "path": "(1)",
+          "text": "There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution, a National Media Commission which shall consist of fifteen members as follows -"
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.2 (Act p.3)",
+        "words": "eighteen",
+        "units": [
+         {
+          "path": "(1)",
+          "text": "There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution, a National Media Commission which shall consist of eighteen members as follows -"
+         }
+        ],
+        "note": "Only the word \"eighteen\" is enacted text; the unit shows the opening words of clause (1) with the substitution applied."
+       },
+       "old_text_still_present": [
+        "(1)"
+       ]
+      },
+      {
+       "subsection": "(c)",
+       "enacting_words": "by the insertion after clause 2 of the following-",
+       "target": "art/166",
+       "path": "(3)",
+       "scope": "new clause",
+       "operation": "insert",
+       "old": null,
+       "new": {
+        "source": "wipo_scan pdf p.2 (Act p.3)",
+        "units": [
+         {
+          "path": "(3)",
+          "text": "A person who is a founding member of a political party, is a leader or a member of its executive or holds any office in a political party shall not be qualified to be a member of the Commission"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "section": "6",
+     "heading": "Article 199 of the Constitution amended.",
+     "enacting_words": "Article 199 of the Constitution is amended by the insertion after clause (3) of the following-",
+     "changes": [
+      {
+       "target": "art/199",
+       "path": "(4)",
+       "scope": "new clause",
+       "operation": "insert",
+       "old": null,
+       "new": {
+        "source": "wipo_scan pdf pp.2-3 (Act pp.3-4)",
+        "units": [
+         {
+          "path": "(4)",
+          "text": "Notwithstanding clause (1) of this article, a public officer who has retired from the public service after attaining the age of sixty years may, where the exigencies of the service require, be engaged for a limited period of not more than two years at a time but not exceeding five years in all and upon such other terms and conditions as the appointing authority shall determine",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "\"may where the exigencies\" (no comma after \"may\")"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "section": "7",
+     "heading": "Article 201 of the Constitution amended.",
+     "enacting_words": "Article 201 of the Constitution is amended by the repeal of paragraph (a) and the insertion of the following paragraph-",
+     "changes": [
+      {
+       "target": "art/201",
+       "path": "(a)",
+       "scope": "paragraph",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.75 (Constitution p.120)",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "the Vice-President, who shall be chairman;"
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.3 (Act p.4)",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "a chairman who shall be appointed by the President acting in consultation with the Council of State",
+          "variants": [
+           {
+            "witness": "constitutionnet_retyped",
+            "reading": "\"the president\", \"Council of state\""
+           }
+          ]
+         }
+        ]
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "8",
+     "heading": "Article 206 of the Constitution amended.",
+     "enacting_words": "Article 206 of the constitution is amended by the repeal of paragraph (a) and the insertion of the following paragraph-",
+     "changes": [
+      {
+       "target": "art/206",
+       "path": "(a)",
+       "scope": "paragraph",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.77",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "the Vice-President, who shall be chairman;"
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.3 (Act p.4)",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "a chairman who shall be appointed by the President acting in consultation with the Council of State;",
+          "variants": [
+           {
+            "witness": "wipo_scan",
+            "reading": "printed \"Council of State;.\" with no closing quotation mark"
+           },
+           {
+            "witness": "icla_print",
+            "reading": "\"Council of State\";\""
+           },
+           {
+            "witness": "constitutionnet_retyped",
+            "reading": "\"the president\", \"Council of state\""
+           }
+          ]
+         }
+        ]
+       },
+       "old_text_still_present": []
+      }
+     ]
+    },
+    {
+     "section": "9",
+     "heading": "Article 211 of the Constitution amended.",
+     "enacting_words": "Article 211 of the Constitution is amended by the repeal of paragraph (a) and the insertion of the following paragraph-",
+     "changes": [
+      {
+       "target": "art/211",
+       "path": "(a)",
+       "scope": "paragraph",
+       "operation": "substitute",
+       "old": {
+        "source": "wipo_scan pdf p.79 (Constitution p.127)",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "the Vice-President, who shall be chairman;"
+         }
+        ]
+       },
+       "new": {
+        "source": "wipo_scan pdf p.3 (Act p.4)",
+        "units": [
+         {
+          "path": "(a)",
+          "text": "a chairman who shall be the President or his nominee",
+          "variants": [
+           {
+            "witness": "icla_print",
+            "reading": "\"a chairman who' shall be the President or his nominee\" (stray apostrophe)"
+           }
+          ]
+         }
+        ]
+       },
+       "old_text_still_present": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "not_enacted": [
+  {
+   "title": "Constitution of the Republic of Ghana (Amendment) Bill, 2025",
+   "status_as_of": "2026-12-26",
+   "status": "Not passed. Consideration stage completed 14 December 2026; third reading moved and the question deferred on 15 December 2026; Parliament rose on 18 December 2026 without the vote. The press gives lack of a two-thirds majority as the reason.",
+   "would_change": [
+    {
+     "target": "art/8",
+     "path": "(2)",
+     "operation": "delete",
+     "bill_words": "Article 8 of the Constitution is amended by the repeal of clause (2).",
+     "caveat": "As gazetted. Clause 1 was rewritten at the consideration stage on 14 December 2026; the new wording is in data/bills/index.json under amended_text."
+    },
+    {
+     "target": "art/94",
+     "path": "(2)(a)",
+     "operation": "delete",
+     "bill_words": "Article 94 of the Constitution is amended by the repeal of paragraph (a) of clause (2)."
+    }
+   ],
+   "gazette_notifications_printed_on_bill": [
+    "2025-09-10",
+    "2025-12-11"
+   ],
+   "conflicting_report": "GBC (15 December 2026) reported that the Bill had passed its third reading on 14 December. 3News corrected the same claim on 16 December (it came from a since-deleted Facebook post by a sponsor), and reports of 17 and 26 December, the latter quoting the Speaker, say the secret-ballot vote is still to be taken.",
+   "sources": [
+    "sources/amendments/bill2025_parliament_epanel.pdf",
+    "sources/amendments/status_3news_2026-12-15.html",
+    "sources/amendments/status_3news_2026-12-17_deferred.html",
+    "sources/amendments/status_3news_2026-12-17_adjourned.html",
+    "sources/amendments/status_3news_2026-12-26.html",
+    "sources/amendments/status_gbc_2026-12-15.html"
+   ],
+   "verified": true,
+   "verification_note": "Checked against Parliament's Votes and Proceedings of 14 and 15 December and the Order Paper of 18 December 2026, saved in sources/bills/parliament_records/."
+  }
+ ],
+ "completeness_evidence": [
+  {
+   "source": "sources/amendments/wipolex_details_9414.html",
+   "says": "WIPO Lex: the 1992 Constitution \"was last amended in 1996 by the Constitution of the Republic of Ghana (Amendment) Act, 1996\"."
+  },
+  {
+   "source": "sources/constitution/osp_ghana_constitution.pdf",
+   "says": "Endnote: \"This document has been amended by The Constitution of the Republic of Ghana (Amendment) Act, 1996, December 16, 1996\"; no other amending Act is cited. PDF created 2009."
+  },
+  {
+   "source": "sources/amendments/bill2025_parliament_epanel.pdf",
+   "says": "Memorandum to the 2025 Bill describes current article 8 as \"Section 1 of Act 527\" and cites no later amending Act."
+  },
+  {
+   "source": "sources/amendments/iss_2022-04-28.html",
+   "says": "ISS Today, 28 April 2022: two attempts in the preceding decade (2010-2016 review; 2018-2019 Bills on articles 55(3) and 243(1)) failed, the 2019 referendum was called off and the Bills withdrawn."
+  },
+  {
+   "source": "sources/review/government_position_paper_2026-07.pdf",
+   "says": "Speaks of Constitution (Amendment) (No. 1) and (No. 2) Bills still to be prepared; cites no amendment enacted after 1996."
+  }
+ ],
+ "sources_unreachable": [
+  {
+   "url": "https://www.refworld.org/legal/legislation/natlegbod/1993/en/102652",
+   "result": "HTTP 403"
+  },
+  {
+   "url": "https://citizenshiprightsafrica.org/ghana-constitution-amendment-act-1996/",
+   "result": "bot-check page only"
+  },
+  {
+   "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Parliament-passes-Bill-to-allow-dual-citizens-to-become-MPs-Ministers-2066111",
+   "result": "bot-check page only"
+  },
+  {
+   "url": "https://www.judy.legal/legislation/akn/gh/act/1996/527",
+   "result": "text cut off by login wall"
+  },
+  {
+   "url": "https://repository.parliament.gh/ (search for amendment Acts)",
+   "result": "search query redirected to the home page; no list of Acts obtained"
+  }
+ ],
+ "downloads": [
+  {
+   "file": "sources/amendments/act527_wipo_gh014en.pdf",
+   "url": "https://www.wipo.int/wipolex/edocs/lexdocs/laws/en/gh/gh014en.pdf",
+   "retrieved": "2026-12-27",
+   "sha256": "e588f3eb1dcf3a08a16623c844766e94794cb5ed8decf6697c4257bd53e6e47f",
+   "note": "Fetched through the time-limited wipolex-res.wipo.int link on the WIPO Lex details page; the plain URL redirects to that page for scripted clients."
+  },
+  {
+   "file": "sources/amendments/wipolex_details_9414.html",
+   "url": "https://www.wipo.int/wipolex/en/legislation/details/9414",
+   "retrieved": "2026-12-27",
+   "sha256": "e508300a8d48b4ef18e05cc446b83e59b09db6e355ae7cb1dfa4b426593b34fe"
+  },
+  {
+   "file": "sources/amendments/act527_constitutionnet.pdf",
+   "url": "http://constitutionnet.org/sites/default/files/Constitution_of_the_Republic_of_Ghana.pdf",
+   "retrieved": "2026-12-27",
+   "sha256": "1439f465e558b25be15210e6bb80b4369092f7cf1726d46b46de49f3c80f922f",
+   "note": "Linked from https://constitutionnet.org/vl/item/constitution-republic-ghana-amendment-act-1996"
+  },
+  {
+   "file": "sources/amendments/act527_judy.html",
+   "url": "https://lite.judy.legal/amp/legislation/akn/gh/act/1996/527",
+   "retrieved": null,
+   "sha256": "3967c2ffbb330029929fcdf44d31830ecf38bc7bb7e2dfd7982ffed34369849b",
+   "note": "Placed in the tree before this task; retrieval date not known to this task. Login wall cuts the text off inside section 1."
+  },
+  {
+   "file": "sources/amendments/bill2025_parliament_epanel.pdf",
+   "url": "https://www.parliament.gh/epanel/docs/bills/CONSTITUTION%20OF%20THE%20REPUBLIC%20OF%20GHANA%20%28AMENDMENT%29%20BILL%2C%202025.pdf",
+   "retrieved": "2026-12-27",
+   "sha256": "0d831a5f2bdb32531e7dffd5d45ec1d4f9be7d225d2da73837bed50d8e765c9c",
+   "note": "Differs by hash from sources/bills/constitution_amendment_bill_2025.pdf, which belongs to another task."
+  },
+  {
+   "file": "sources/amendments/status_3news_2026-12-15.html",
+   "url": "https://3news.com/news/politics/dual-citizenship-bill-passed-mps-ministers",
+   "retrieved": "2026-12-27",
+   "sha256": "3301b6ab4759f6cd8d16861161e2dccd36eabd3f172515bf3b1349ac402da7ec"
+  },
+  {
+   "file": "sources/amendments/status_3news_2026-12-17_deferred.html",
+   "url": "https://3news.com/news/politics/dual-citizenship-bill-vote-deferred",
+   "retrieved": "2026-12-27",
+   "sha256": "002f817599944eea1e5c4af3cd508c0bd920caa1f1efc4c79d619414aaa9a66b"
+  },
+  {
+   "file": "sources/amendments/status_3news_2026-12-17_adjourned.html",
+   "url": "https://3news.com/news/politics/dual-citizenship-bill-parliament-adjourns-friday",
+   "retrieved": "2026-12-27",
+   "sha256": "08c66ea074b36445a32013966d07fff1cca90a4f046fef0c10c2644287010a89"
+  },
+  {
+   "file": "sources/amendments/status_3news_2026-12-26.html",
+   "url": "https://3news.com/news/politics/bagbin-dual-citizenship-bill-secret-ballot-left",
+   "retrieved": "2026-12-27",
+   "sha256": "2802cfe2bb3a5460996929858ba9691a66f41373709aed9331957de30e6effe0"
+  },
+  {
+   "file": "sources/amendments/status_gbc_2026-12-15.html",
+   "url": "https://www.gbcghanaonline.com/general/parliament-passes-bill-2/2026/",
+   "retrieved": "2026-12-27",
+   "sha256": "7117fd2e5c0b79829141fc427f60f677806a63ff6a49b42bbdfa6d5b2acb9add"
+  },
+  {
+   "file": "sources/amendments/iss_2022-04-28.html",
+   "url": "https://issafrica.org/iss-today/amending-ghanas-constitution-can-protect-its-democratic-gains",
+   "retrieved": "2026-12-27",
+   "sha256": "bc05ea6f299cefc1d8b5c8ad6c0b80be90166536b18267e9300716dafb76d284"
+  }
+ ]
+}

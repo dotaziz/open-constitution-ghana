@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Bills to change the Constitution
+permalink: /bills/
+---
+<h1>Bills to change the Constitution</h1>
+{% for group in [[true, "Live"], [false, "Did not become law"]] %}
+<section><h2>{{ group[1] }}</h2>
+<ul class="bills">{% for bill in model.bills %}{% if bill.live == group[0] %}
+<li><a href="/bills/{{ bill.slug }}/">{{ bill.title }}</a><p>{{ billTopics[bill.id] or 'The subject is not published yet.' }}</p><span class="status">{{ bill.statusLabel }}{% if not bill.status.verified %} (not confirmed){% endif %}</span></li>
+{% endif %}{% endfor %}</ul></section>
+{% endfor %}
+<section><h2>What we have not found</h2><ul>{% for gap in model.billGaps %}<li>{{ gap }}</li>{% endfor %}</ul></section>

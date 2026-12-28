@@ -1,0 +1,1062 @@
+{
+ "pdfPages": [
+  91,
+  100
+ ],
+ "pages": [
+  {
+   "pdfPage": 91,
+   "side": "left",
+   "printedPage": 151,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/272",
+    "art/273"
+   ]
+  },
+  {
+   "pdfPage": 91,
+   "side": "right",
+   "printedPage": 152,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/273",
+    "art/274"
+   ]
+  },
+  {
+   "pdfPage": 92,
+   "side": "left",
+   "printedPage": 153,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/274",
+    "art/275",
+    "art/276",
+    "art/277"
+   ]
+  },
+  {
+   "pdfPage": 92,
+   "side": "right",
+   "printedPage": 154,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/278"
+   ]
+  },
+  {
+   "pdfPage": 93,
+   "side": "left",
+   "printedPage": 155,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/279",
+    "art/280"
+   ]
+  },
+  {
+   "pdfPage": 93,
+   "side": "right",
+   "printedPage": 156,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/280",
+    "art/281",
+    "art/282",
+    "art/283"
+   ]
+  },
+  {
+   "pdfPage": 94,
+   "side": "left",
+   "printedPage": 157,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/284",
+    "art/285",
+    "art/286"
+   ]
+  },
+  {
+   "pdfPage": 94,
+   "side": "right",
+   "printedPage": 158,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/286",
+    "art/287"
+   ]
+  },
+  {
+   "pdfPage": 95,
+   "side": "left",
+   "printedPage": 159,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/287",
+    "art/288"
+   ]
+  },
+  {
+   "pdfPage": 95,
+   "side": "right",
+   "printedPage": 160,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/289",
+    "art/290"
+   ]
+  },
+  {
+   "pdfPage": 96,
+   "side": "left",
+   "printedPage": 161,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/290",
+    "art/291"
+   ]
+  },
+  {
+   "pdfPage": 96,
+   "side": "right",
+   "printedPage": 162,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/291",
+    "art/292"
+   ]
+  },
+  {
+   "pdfPage": 97,
+   "side": "left",
+   "printedPage": 163,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/293"
+   ]
+  },
+  {
+   "pdfPage": 97,
+   "side": "right",
+   "printedPage": 164,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/293",
+    "art/294"
+   ]
+  },
+  {
+   "pdfPage": 98,
+   "side": "left",
+   "printedPage": 165,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/294",
+    "art/295"
+   ]
+  },
+  {
+   "pdfPage": 98,
+   "side": "right",
+   "printedPage": 166,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/295"
+   ]
+  },
+  {
+   "pdfPage": 99,
+   "side": "left",
+   "printedPage": 167,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/295"
+   ]
+  },
+  {
+   "pdfPage": 99,
+   "side": "right",
+   "printedPage": 168,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/295",
+    "art/296"
+   ]
+  },
+  {
+   "pdfPage": 100,
+   "side": "left",
+   "printedPage": 169,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/296",
+    "art/297"
+   ]
+  },
+  {
+   "pdfPage": 100,
+   "side": "right",
+   "printedPage": 170,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/297",
+    "art/298",
+    "art/299"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/272",
+   "path": "",
+   "ours": "272. The National House of Chiefs shall-",
+   "scan": "272. The National House Chiefs shall -",
+   "change": {
+    "ours": "of",
+    "scan": ""
+   },
+   "pdfPage": 91,
+   "printedPage": 151,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "272. The National House Chiefs shall -"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/272",
+   "path": "(c)",
+   "ours": "undertake an evaluation of traditional customs and usages with a view to eliminating those customs",
+   "scan": "undertake an evaluation of traditional customs and usage with a view to eliminating those customs",
+   "change": {
+    "ours": "usages",
+    "scan": "usage"
+   },
+   "pdfPage": 91,
+   "printedPage": 151,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "undertake an evaluation of traditional customs and usage with a view to eliminating those customs"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/273",
+   "path": "(1)",
+   "ours": "Chiefs shall have appellate jurisdiction in any cause or matter affecting chieftaincy which has been",
+   "scan": "Chiefs shall have appellate jurisdiction in any case or matter affecting chieftaincy which has been",
+   "change": {
+    "ours": "cause",
+    "scan": "case"
+   },
+   "pdfPage": 91,
+   "printedPage": 151,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Chiefs shall have appellate jurisdiction in any case or matter affecting chieftaincy which has been"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"case or matter\" against \"cause or matter\", which other articles use as a set phrase."
+  },
+  {
+   "id": "art/274",
+   "path": "(3)(a)",
+   "ours": "by or under an Act of Parliament;",
+   "scan": "by or under an Act of Parliament",
+   "change": {
+    "ours": ";",
+    "scan": ""
+   },
+   "pdfPage": 91,
+   "printedPage": 152,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "by or under an Act of Parliament"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/278",
+   "path": "(1)(c)",
+   "ours": "(c) Parliament, by a resolution requests that a commission of inquiry",
+   "scan": "(c) Parliament, by resolution requests that a commission of inquiry",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 92,
+   "printedPage": 154,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(c) Parliament, by resolution requests that a commission of inquiry"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/281",
+   "path": "(1)",
+   "ours": "of inquiry shall be held in public.",
+   "scan": "of inquiry shall be held in public",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 93,
+   "printedPage": 156,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "of inquiry shall be held in public"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/286",
+   "path": "(1)(a)",
+   "ours": "office, as the case may be,",
+   "scan": "office, as the case may be;",
+   "change": {
+    "ours": ",",
+    "scan": ";"
+   },
+   "pdfPage": 94,
+   "printedPage": 157,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "office, as the case may be;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/286",
+   "path": "(5)(d)",
+   "ours": "(d) Minister of State or Deputy Minister;",
+   "scan": "(d) Minister of State of Deputy Minister;",
+   "change": {
+    "ours": "or",
+    "scan": "of"
+   },
+   "pdfPage": 94,
+   "printedPage": 158,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(d) Minister of State of Deputy Minister;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "\"Minister of State of Deputy Minister\" would run two offices together; \"or\" is the evident sense."
+  },
+  {
+   "id": "art/286",
+   "path": "(5)(g)",
+   "ours": "(g) Secretary to the Cabinet;",
+   "scan": "(g) Secretary of the Cabinet;",
+   "change": {
+    "ours": "to",
+    "scan": "of"
+   },
+   "pdfPage": 94,
+   "printedPage": 158,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(g) Secretary of the Cabinet;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "Title of an office: \"Secretary of the Cabinet\" against \"Secretary to the Cabinet\"."
+  },
+  {
+   "id": "art/286",
+   "path": "(5)(i)",
+   "ours": "(i) chairman, managing director, general manager",
+   "scan": "(g) chairman, managing director, general manager",
+   "change": {
+    "ours": "(i)",
+    "scan": "(g)"
+   },
+   "pdfPage": 94,
+   "printedPage": 158,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(g) chairman, managing director, general manager"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "The print repeats the marker (g), and no (i) is printed. The next item is (j)."
+  },
+  {
+   "id": "art/286",
+   "path": "(6)",
+   "ours": "and subject to the conditions provided in clauses (1) to (3) of this article.",
+   "scan": "and subject to the conditions provided in clause (1) to (3) of this article.",
+   "change": {
+    "ours": "clauses",
+    "scan": "clause"
+   },
+   "pdfPage": 94,
+   "printedPage": 158,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "and subject to the conditions provided in clause (1) to (3) of this article."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/290",
+   "path": "(1)(f)",
+   "ours": "(f) The Executive: Chapter 8;",
+   "scan": "(f) The Executive: chapter 8;",
+   "change": {
+    "ours": "Chapter",
+    "scan": "chapter"
+   },
+   "pdfPage": 95,
+   "printedPage": 160,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(f) The Executive: chapter 8;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/290",
+   "path": "(1)(r)",
+   "ours": "(r) Amendment of the Constitution: Chapter 25; and",
+   "scan": "(r) Amendment of the Constitution: chapter 25; and",
+   "change": {
+    "ours": "Chapter",
+    "scan": "chapter"
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(r) Amendment of the Constitution: chapter 25; and"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/290",
+   "path": "(4)",
+   "ours": "held throughout Ghana and at least forty percent of the persons entitled to vote,",
+   "scan": "held throughout Ghana and at least forty per cent of persons entitled to vote, voted",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "held throughout Ghana and at least forty per cent of persons entitled to vote, voted"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/290",
+   "path": "(4)",
+   "ours": "Ghana and at least forty percent of the persons entitled to vote, voted at",
+   "scan": "and at least forty per cent of persons entitled to vote, voted at",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "and at least forty per cent of persons entitled to vote, voted at"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/290",
+   "path": "(4)",
+   "ours": "at the referendum and at least seventy-five percent of the persons who voted cast their",
+   "scan": "at the referendum and at least seventy-five per cent of the persons who voted cast their",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "at the referendum and at least seventy-five per cent of the persons who voted cast their"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/290",
+   "path": "(5)",
+   "ours": "the bill is approved at the referendum, Parliament shall pass it.",
+   "scan": "the bill is approved at the referendum Parliament shall pass it.",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the bill is approved at the referendum Parliament shall pass it."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/291",
+   "path": "(1)(b)",
+   "ours": "days have passed after the second publication.",
+   "scan": "days have passed after the second publication,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "days have passed after the second publication,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/291",
+   "path": "(2)",
+   "ours": "first reading of the bill in Parliament, refer it to the Council of State",
+   "scan": "first reading of the bill in Parliament; refer it to the Council of State",
+   "change": {
+    "ours": ",",
+    "scan": ";"
+   },
+   "pdfPage": 96,
+   "printedPage": 161,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "first reading of the bill in Parliament; refer it to the Council of State"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/291",
+   "path": "(3)",
+   "ours": "was approved at the second and third readings of it in Parliament by the votes",
+   "scan": "was approved at the second and third reading of it in Parliament by the votes",
+   "change": {
+    "ours": "readings",
+    "scan": "reading"
+   },
+   "pdfPage": 96,
+   "printedPage": 162,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "was approved at the second and third reading of it in Parliament by the votes"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/291",
+   "path": "(3)",
+   "ours": "Parliament by the votes of at least two thirds of all the members of Parliament.",
+   "scan": "Parliament by the votes of at least two-thirds of all the members of Parliament.",
+   "change": {
+    "ours": "two thirds",
+    "scan": "two-thirds"
+   },
+   "pdfPage": 96,
+   "printedPage": 162,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Parliament by the votes of at least two-thirds of all the members of Parliament."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/292",
+   "path": "",
+   "ours": "been passed in accordance with this Constitution, shall be assented to by the President",
+   "scan": "been passed in accordance with this Constitution shall be assented to by the President",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 96,
+   "printedPage": 162,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "been passed in accordance with this Constitution shall be assented to by the President"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/293",
+   "path": "(7)",
+   "ours": ", the law relating to indemnity and contribution shall be enforceable-",
+   "scan": ", the law relating to indemnity and contributions shall be enforceable -",
+   "change": {
+    "ours": "contribution",
+    "scan": "contributions"
+   },
+   "pdfPage": 97,
+   "printedPage": 164,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": ", the law relating to indemnity and contributions shall be enforceable -"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/293",
+   "path": "(7)+tail",
+   "ours": "as if the Government were a private person of full age and",
+   "scan": "as if the Government where a private person of full age and",
+   "change": {
+    "ours": "were",
+    "scan": "where"
+   },
+   "pdfPage": 97,
+   "printedPage": 164,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "as if the Government where a private person of full age and"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/294",
+   "path": "(2)",
+   "ours": "Parliament shall, by or under an Act of Parliament, regulate the grant of",
+   "scan": "Parliament shall, by or under an act of Parliament, regulate the grant of",
+   "change": {
+    "ours": "Act",
+    "scan": "act"
+   },
+   "pdfPage": 97,
+   "printedPage": 164,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Parliament shall, by or under an act of Parliament, regulate the grant of"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Act of Parliament]",
+   "ours": "\"Act of Parliament\" means an Act enacted by Parliament",
+   "scan": "\"Act of parliament\" means an act enacted by parliament",
+   "change": {
+    "ours": "Parliament",
+    "scan": "parliament"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "\"Act of parliament\" means an act enacted by parliament"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Act of Parliament]",
+   "ours": "\"Act of Parliament\" means an Act enacted by Parliament and includes an Ordinance",
+   "scan": "\"Act of parliament\" means an act enacted by parliament and includes an ordinance",
+   "change": {
+    "ours": "Act",
+    "scan": "act"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "\"Act of parliament\" means an act enacted by parliament and includes an ordinance"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Act of Parliament]",
+   "ours": "Parliament\" means an Act enacted by Parliament and includes an Ordinance;",
+   "scan": "parliament \" means an act enacted by parliament and includes an ordinance;",
+   "change": {
+    "ours": "Parliament",
+    "scan": "parliament"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "parliament \" means an act enacted by parliament and includes an ordinance;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Act of Parliament]",
+   "ours": "Act enacted by Parliament and includes an Ordinance;",
+   "scan": "act enacted by parliament and includes an ordinance;",
+   "change": {
+    "ours": "Ordinance",
+    "scan": "ordinance"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "act enacted by parliament and includes an ordinance;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[chief]",
+   "ours": "\"chief\" has the meaning assigned to it",
+   "scan": "\"Chief\" has the meaning assigned to it",
+   "change": {
+    "ours": "chief",
+    "scan": "Chief"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "\"Chief\" has the meaning assigned to it"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Civil Service]",
+   "ours": "includes service in both central and local governments;",
+   "scan": "includes service in both central and local govermnents;",
+   "change": {
+    "ours": "governments",
+    "scan": "govermnents"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "includes service in both central and local govermnents;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[court]",
+   "ours": "\"court\" means a court of competent jurisdiction",
+   "scan": "\"Court\" means a court of competent jurisdiction",
+   "change": {
+    "ours": "court",
+    "scan": "Court"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "\"Court\" means a court of competent jurisdiction"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[Decree]",
+   "ours": "Council, the National Redemption Council, the Supreme Military Council or the Armed Forces",
+   "scan": "Council, the National Redemption Council, Supreme Military Council or the Armed Forces",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Council, the National Redemption Council, Supreme Military Council or the Armed Forces"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[government]",
+   "ours": "\"government\" means any authority by which the",
+   "scan": "\"govermnent\" means any authority by which the",
+   "change": {
+    "ours": "government",
+    "scan": "govermnent"
+   },
+   "pdfPage": 98,
+   "printedPage": 165,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "\"govermnent\" means any authority by which the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/295",
+   "path": "(1)[stool land]",
+   "ours": "of the subjects of that Stool or the members of that community or company;",
+   "scan": "of the subjects of that Stool or members of that community or company;",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 99,
+   "printedPage": 167,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "of the subjects of that Stool or members of that community or company;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/297",
+   "path": "(e)",
+   "ours": "male persons include female persons and corporations.",
+   "scan": "male persons include female persons and corporations;",
+   "change": {
+    "ours": ".",
+    "scan": ";"
+   },
+   "pdfPage": 100,
+   "printedPage": 169,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "male persons include female persons and corporations;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

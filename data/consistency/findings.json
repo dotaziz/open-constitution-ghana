@@ -1,0 +1,2793 @@
+{
+ "meta": {
+  "description": "Consistency findings on the Constitution of Ghana, 1992, as held in data/constitution.json, after independent verification. Each finding was first reported by one of five sweeps (numbers, definitions, powers, overrides, time) and then checked by a second reviewer who tried to refute it. Four entries, whose ids in mergedFrom start with review-, were reported by a later review instead of a sweep.",
+  "generated": "2026-12-28",
+  "source": "data/constitution.json",
+  "notLegalAdvice": "This is an unofficial text and not legal advice. No copy proven to be the official Gazette print was found, so a statement about wording is a statement about our corpus.",
+  "principle": "A short list of solid findings beats a long list of weak ones. Nothing here is called a contradiction: the sweeps and the review found no pair of provisions that ordinary reading does not reconcile, which is a statement about what was searched and not about the whole text (see limits). A finding that ordinary interpretation resolves is refuted, not softened, and refuted findings are kept with the reason.",
+  "lists": {
+   "findings": "Findings that survived verification, in their corrected wording. weight main: a real lack of fit, gap or ambiguity. weight minor: an accurate note on wording, naming or dates with no fault claimed, or a point of low priority.",
+   "refuted": "Findings withdrawn after verification, with the reason. They must not be published as findings. residualNote, where present, is the most that may be said.",
+   "positiveResults": "Things the sweeps checked and found in order.",
+   "caseLeads": "Court decisions mentioned by a reviewer but not read in a reliable copy and not in data/cases. All carry verified false and must not be cited as authority."
+  },
+  "fields": {
+   "mergedFrom": "Ids of the reports this entry comes from. Two reports of the same point are merged into one entry.",
+   "verdict": "confirmed, weakened or refuted, from the verifier. Where merged reports got different verdicts, verdicts lists each and the stricter one is used. A finding with no verdict would be labelled unverified; there is none.",
+   "statement": "The final statement. It is the verifier's corrected statement where one was given, with the cautions the verifier asked for.",
+   "kind": "lackOfFit, gap, ambiguity, textSilent, structuralNote, wordingDifference, namingVariant, draftingSlip, dateNote or historicalNote. originalKind is the label before verification.",
+   "tier": "The tier of the central textual or arithmetical claim. tierNote says which part of the statement has which tier. Any statement about legal effect is T4 whatever the tier field says.",
+   "exactRule": "True if the central claim itself is proved, which is the same as tier T1. A finding can name Lean theorems and have exactRule false: they then cover only a side point or restate a definition.",
+   "needsLawyer": "True if a question in the statement needs a Ghanaian lawyer. lawyerQuestion states it. For merged reports it is true if any verifier said so.",
+   "provisions": "Each entry is a quotation: quote is an exact substring of the unit path of provision id in data/constitution.json, and start is the offset of its first character. whole means the quote is the whole unit. tests/test_consistency.py checks every one, and GhConst/Logic/Consistency.lean proves that each stands in the Lean corpus.",
+   "checks": "Mechanical claims in the statement that tests/test_consistency.py recomputes over the whole corpus."
+  },
+  "tiers": {
+   "T1": "Proved in Lean, and the statement matches the claim",
+   "T2": "Mechanical check over the data",
+   "T3": "Official or judicial record",
+   "T4": "Interpretation; needs a Ghanaian lawyer"
+  },
+  "limits": [
+   "The sweeps read the provisions their patterns found; none read the whole Constitution line by line, so the absence of a finding is not proof of consistency.",
+   "No case law was searched systematically. Courts may already have settled a point listed here.",
+   "Statutes were used only where a copy is saved under sources/statutes, and those copies are unofficial.",
+   "A Lean theorem about a model shows what follows from our reading of the quoted clauses. It does not show that the reading is the law.",
+   "Dates are counted with calendar months ending on the same day number of the later month. A lawyer may count a day differently."
+  ],
+  "sweeps": [
+   {
+    "key": "numbers",
+    "file": "data/consistency/numbers.json",
+    "swept": "All 1,857 units by script: 786 number occurrences in 506 units, 348 of them cross-reference numbers. Every provision with a number other than 'one' or a cross-reference was read in full. Ordinals and words such as majority and quorum were not tested.",
+    "reported": 12,
+    "droppedBeforeReporting": "about 20",
+    "dropped": [
+     "quorum of one-third (article 102) against half present for votes (article 104(1))",
+     "referendum thresholds in articles 5, 49 and 290",
+     "emergency periods in article 31",
+     "censure periods in article 82",
+     "judges' ages and pensions",
+     "pension age in First Schedule section 13 against article 199",
+     "ten-year disqualifications in articles 2(5), 94(5) and 62(c)",
+     "District Chief Executive approval and removal majorities (article 243)",
+     "audit periods (articles 184 and 187)",
+     "Gazette notice periods (articles 106 and 291)",
+     "extension of Parliament's life in war (articles 113 and 66)",
+     "gap between Parliaments (articles 112(4) and 57(3))",
+     "urgent bills against the Council of State's 72 hours (articles 106(13) and 90(3))",
+     "death of a candidate (article 50(4)) in a presidential race",
+     "adoption age (article 6(4)) against child under 18 (article 28(5))",
+     "'the Deputy Speaker' in article 286(5)(c)"
+    ]
+   },
+   {
+    "key": "definitions",
+    "file": "data/consistency/definitions.json",
+    "swept": "All 1,857 units by script for defining words and quoted terms, every capitalised multi-word name and every use of oath or affirmation; the hits, articles 295 and 297 and all 12 oaths were read. 71 entries for 64 terms. The list is not proven complete.",
+    "reported": 8,
+    "droppedBeforeReporting": "about 15",
+    "dropped": [
+     "'court' defined in articles 161 and 295",
+     "'chief' limited to its Chapter in article 277",
+     "'high crime', 'high treason' and 'treason' pointers",
+     "'Law' (PNDC Laws) never defined",
+     "article 190(4) and corporations set up before 1993",
+     "'session', 'meeting' and 'sitting'",
+     "'salaries' in article 71(3)",
+     "'criminal offence' in article 19(21)",
+     "'Superior Court' singular and plural",
+     "'commission of inquiry' including a committee",
+     "'lawyer' undefined",
+     "Fire Service and Health Service name variants",
+     "the Vice-President and the Cabinet oath",
+     "oath rule for article 60(8)",
+     "revenue bodies named in articles 94(3)(b) and 190(1)(a)"
+    ]
+   },
+   {
+    "key": "powers",
+    "file": "data/consistency/powers.json",
+    "swept": "Every unit matching 'appoint' (164) and full reads of about 70 articles on offices and bodies; a 43-row table of who appoints, removes, chairs and acts. First Schedule transitional offices, Houses of Chiefs and commissions of inquiry were not swept, and statutes were not read.",
+    "reported": 6,
+    "droppedBeforeReporting": 6,
+    "dropped": [
+     "no fourth person in the line of succession",
+     "bodies in membership lists that may no longer exist",
+     "Regional Tribunal panel removal on the advice of two bodies",
+     "article 285 against the Governor chairing the Bank (express exception in article 183(4)(b))",
+     "removal of elected Council of State members",
+     "'under article 70' cross-appointments"
+    ]
+   },
+   {
+    "key": "overrides",
+    "file": "data/consistency/overrides.json",
+    "swept": "All 1,857 units for 'notwithstanding', 'subject to', 'except as (otherwise) provided', 'without prejudice' and 'nothing in': 207 occurrences in 193 units, each with role, scope and targets. Implied overrides with none of the five phrases are not covered.",
+    "reported": 3,
+    "droppedBeforeReporting": "about 22",
+    "dropped": [
+     "article 31(10) emergency Acts departing from articles 12 to 30 (a stated exception; policy)",
+     "articles 130(1) and 140(1) jurisdiction boundary",
+     "articles 46 and 225 yielding to other law",
+     "article 136(1)(b) subject to clauses (2) and (3)",
+     "surplus 'notwithstanding' in articles 31(2) and 32(4)",
+     "article 9(2) and article 7",
+     "article 276(2) override of article 94(3)(c)",
+     "ordinary special-over-general pairs"
+    ]
+   },
+   {
+    "key": "time",
+    "file": "data/consistency/status_proposals.json",
+    "swept": "All 37 First Schedule sections, the 12 Second Schedule forms, every article unit matching time or transition wording (about 120 hits in 60 articles) and all 11 changes made by Act 527. 61 status proposals (25 spent, 29 in force, 7 unclear), all T4 and not applied.",
+    "reported": 5,
+    "droppedBeforeReporting": 9,
+    "dropped": [
+     "article 94(2)(a) against article 8(1) after Act 527 (deliberate; pending Bill)",
+     "the President chairing the council that advises him (articles 211(a) and 214(1))",
+     "article 8(2) 'of the Constitution'",
+     "section 22(2) 'under section 9'",
+     "section 13 and the Social Security Law, 1991",
+     "section 5 'are transferred'",
+     "'National Council for Higher Education howsoever described'",
+     "whether Regional Tribunals function",
+     "performance of articles 22(2) and 38(2)"
+    ]
+   }
+  ],
+  "sourceSha256": "372cfe29c0e8ba05800493f200d20ecd671d3f069371627a094688d2e8100264",
+  "counts": {
+   "reported": 38,
+   "reportedByReview": 4,
+   "afterMerging": 35,
+   "surviving": 27,
+   "main": 8,
+   "minor": 19,
+   "refuted": 8,
+   "unverified": 0,
+   "confirmed": 13,
+   "weakened": 14,
+   "needsLawyer": 18,
+   "modelledInLean": 16,
+   "claimProvedInLean": 10,
+   "positiveResults": 5,
+   "quotes": 171
+  }
+ },
+ "findings": [
+  {
+   "id": "by-election-clock",
+   "mergedFrom": [
+    "numbers-by-election-clock"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "The Clerk's notice period runs from awareness of a vacancy, but the by-election period runs from the vacancy itself",
+   "kind": "lackOfFit",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "The core stands and is mechanical. One sentence of the first draft was wrong (that Act 527 changed only the notice period) and is corrected here.",
+   "statement": "The Clerk's seven days start when the Clerk becomes aware of the vacancy. The thirty days for the by-election (sixty after a death) start when the vacancy occurs. If the Clerk learns of a vacancy on day 24 or later, notice can be given in time and still reach the Electoral Commission after the thirty days have ended (day 54 or later for a vacancy through death). Before Act 527 both periods ran from the occurrence (text recorded from the scan and the ICLA copy), so a notice given in time always came before the thirty days ended. Act 527 section 3 moved the start of the notice period to the Clerk's awareness and added the sixty-day period for a vacancy through death; it left the by-election period running from the occurrence. Article 99 (the High Court decides whether a seat is vacant) is the related provision for disputed vacancies. The date arithmetic is exact. How often it matters is a separate question, and no by-election is said to have been unlawful.",
+   "tier": "T1",
+   "tierNote": "T1 for the day arithmetic (thresholds 24 and 54, and the pre-1996 rule). T2 for the quotations and the Act 527 record in data/amendments/enacted.json. The text of Act 527 comes from the copy bound in front of the scan, not from the Gazette.",
+   "exactRule": true,
+   "lean": [
+    "ByElection.late_awareness_outruns_poll",
+    "ByElection.early_awareness_is_safe",
+    "ByElection.before_act527_notice_never_outran"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "Vacancies are normally public at once, so the two starting points nearly always coincide. The two duties fall on different bodies, and a court could treat the by-election period as directory or as running from the determination of a disputed vacancy. Lateness in rare cases is not a conflict between the two duties.",
+   "provisions": [
+    {
+     "id": "art/112",
+     "path": "(5)",
+     "quote": "within seven days after becoming aware that the vacancy has occurred; and a by-election shall be held within thirty days after the vacancy occurred",
+     "start": 114
+    },
+    {
+     "id": "art/112",
+     "path": "(5)",
+     "quote": "the by-election shall be held within sixty days after the occurrence of the vacancy",
+     "start": 332
+    }
+   ],
+   "related": {
+    "amendments": [
+     "Act 527 section 3 (data/amendments/enacted.json)"
+    ],
+    "government": [
+     "2026 position paper, section 3.3.3"
+    ]
+   }
+  },
+  {
+   "id": "election-windows",
+   "mergedFrom": [
+    "numbers-election-windows"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "If both terms end on the same day, the presidential and parliamentary election periods share no day",
+   "kind": "lackOfFit",
+   "originalKind": "gap",
+   "verdict": "confirmed",
+   "verdictNote": "The verifier repeated the date arithmetic for 1997 to 2033 and asked for three cautions, which are now in the statement.",
+   "statement": "The presidential election must be held not later than one month before the President's term ends. The parliamentary election must be held within thirty days before Parliament's term ends. If both terms end on 7 January, the last presidential day is 7 December and the first parliamentary day is 8 December. If both end on 6 January, the days are 6 and 7 December. The month before January has 31 days, so a period of one month reaches one day further back than a period of thirty days and the two periods do not meet. A poll on 7 December satisfies both rules if the President's term is taken to end on 7 January and Parliament's on 6 January. In general a common day exists only if Parliament's term ends before the President's, or if the days are counted in some other way. Three cautions. The 7 January start of both terms is practice; the Constitution does not fix it. The Constitution has no rule for counting days or months (article 295 has none), so how a court would count is a question for a lawyer. Nothing here says that any past election was unlawful, and the Constitution does not require one election day. The record treats this as a known lack of fit: a 2016 bill tried to replace the thirty-day rule in article 112(4), the 2025 review recommended a single day (paragraph 2.6 of its summary), and the Government accepted an amendment to article 112(4), saying the two elections 'are in practice already held on the same day'.",
+   "tier": "T1",
+   "tierNote": "T1 for the date arithmetic under the stated way of counting (a month back is the same day number of the month before; thirty days back is thirty days), for every election year from 1996 to 2032. T2 for the quotations and the bill record. T4 for how days and months are to be counted and for when each term ends.",
+   "exactRule": true,
+   "lean": [
+    "ElectionWindows.same_end_no_common_day",
+    "ElectionWindows.common_day_iff",
+    "ElectionWindows.cycles_1996_to_2032",
+    "ElectionWindows.seventh_december_needs_different_ends"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "How are 'one month before' and 'within thirty days before' counted, and on which day does each four-year term end?",
+   "bestCounterargument": "Nothing requires the two elections to be on the same day, and each rule can be obeyed on its own. A purposive count may allow a common day, and a one-day difference in counting is not a constitutional defect. The two terms are also worded differently ('beginning from the date' and 'from the date'); the verifier doubted that this helps, because the natural reading of those words gives the opposite of the combination that produces a common day.",
+   "provisions": [
+    {
+     "id": "art/63",
+     "path": "(2)(a)",
+     "quote": "not earlier than four months nor later than one month before his term of office expires",
+     "start": 32
+    },
+    {
+     "id": "art/112",
+     "path": "(4)",
+     "quote": "shall be held within thirty days before the expiration of the period specified in clause (1) of that article",
+     "start": 103
+    },
+    {
+     "id": "art/66",
+     "path": "(1)",
+     "quote": "for a term of four years beginning from the date on which he is sworn in as President",
+     "start": 88
+    },
+    {
+     "id": "art/113",
+     "path": "(1)",
+     "quote": "Parliament shall continue for four years from the date of its first sitting and shall then stand dissolved",
+     "start": 39
+    }
+   ],
+   "related": {
+    "bills": [
+     "data/bills/ops/2016-election-date.json"
+    ],
+    "review": [
+     "2025 review summary, paragraph 2.6"
+    ],
+    "government": [
+     "2026 position paper, section 3.2.1"
+    ]
+   }
+  },
+  {
+   "id": "council-of-state-bill-clock",
+   "mergedFrom": [
+    "numbers-council-of-state-bill-clock"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "The Council of State's thirty days on a bill run from the third reading, not from the President's request",
+   "kind": "lackOfFit",
+   "originalKind": "gap",
+   "verdict": "confirmed",
+   "verdictNote": "Arithmetic and quotations confirmed. The verifier found nothing in article 106 that limits the time between third reading and presentation, and asked that the text stay descriptive and not say which provision is at fault. The review added the direct referral in the closing words of article 106(7), which the first version left out.",
+   "statement": "Article 90(3) gives the Council of State thirty days from the third reading to finish considering a bill. After a bill is presented, the President has seven days to respond. Article 106(7) lets him refer the bill to the Council of State within those seven days instead, which leaves the Council at least twenty-three of its thirty days if the bill was presented on the day of its third reading. On the slowest route the text allows, he refuses assent and has fourteen more days to tell the Speaker that he has referred the bill to the Council under article 90. If the bill is presented on the day of its third reading and he takes that route and uses both periods in full, nine of the Council's thirty days remain. Article 106 sets no time for presenting a bill after its third reading, so if presentation comes ten or more days after the third reading, the thirty days end before the last day for a referral on that route. Advice on appointments under article 91(2) runs from receipt of the request, as do the thirty-day periods in articles 290(2) and 291(2). This describes a lack of fit between article 106(8)(b) and article 90(3); it does not say which of them is at fault. Article 90(3) may be a deliberate outer limit. Nothing makes late advice void and the Council's comments do not bind, so the practical weight is low.",
+   "tier": "T1",
+   "tierNote": "T1 for the arithmetic (nine days left on the slowest route, twenty-three by direct referral on the seventh day, none on the slowest route from a delay of nine days, referral after the limit from ten). T2 for the quotations. T4 for whether the fixed starting point is deliberate and what follows from late advice.",
+   "exactRule": true,
+   "lean": [
+    "BillClock.nine_days_left",
+    "BillClock.days_left_shrink_with_delay",
+    "BillClock.referral_after_limit",
+    "BillClock.direct_referral_leaves_twenty_three"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Is the starting point in article 90(3) a deliberate outer limit, and does anything follow if the Council comments after the thirty days?",
+   "bestCounterargument": "The fixed starting point may be deliberate, so that a referral cannot be used to delay a bill. The President can avoid the delay by referring the bill within seven days of presentation, as the closing words of article 106(7) allow. He can also ask the Council to consider a bill as soon as it is published in the Gazette under article 90(1), and nothing says that late advice is void.",
+   "provisions": [
+    {
+     "id": "art/90",
+     "path": "(3)",
+     "quote": "shall be completed within thirty days after the third reading in Parliament of that bill",
+     "start": 57
+    },
+    {
+     "id": "art/106",
+     "path": "(7)",
+     "quote": "within seven days after the presentation, to the Speaker that he assents to the bill or that he refuses to assent to the bill, unless the bill has been referred by the President to the Council of State under article 90 of this Constitution.",
+     "start": 93
+    },
+    {
+     "id": "art/106",
+     "path": "(8)",
+     "quote": "within fourteen days after the refusal",
+     "start": 59
+    },
+    {
+     "id": "art/106",
+     "path": "(8)(b)",
+     "quote": "he has referred the bill to the Council of State for consideration and comment under article 90",
+     "start": 24
+    },
+    {
+     "id": "art/91",
+     "path": "(2)",
+     "quote": "not later than thirty days after the receipt of the request",
+     "start": 68
+    }
+   ]
+  },
+  {
+   "id": "two-candidate-tie",
+   "mergedFrom": [
+    "numbers-two-candidate-tie"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "No clause of article 63 covers a first presidential poll with exactly two candidates that ends in a tie",
+   "kind": "gap",
+   "originalKind": "gap",
+   "verdict": "confirmed",
+   "verdictNote": "The verifier read clauses (3) to (8) in full and found the same structure, with no tie rule, in the saved unofficial copy of PNDCL 285 section 4.",
+   "statement": "With two candidates on equal votes, each has exactly fifty per cent, so neither is elected under clause (3). Clause (4) needs more than two candidates. Clause (6) needs three or more. Clause (8) covers a tie only after a second election held under clause (4). No clause orders another poll after a first-round tie between exactly two candidates. In the model this is the only result of a poll with two or more candidates for which article 63 names no next step. The case of a single candidate is outside the model; see sole-presidential-candidate. This is a note on completeness. An exact tie among millions of votes is practically impossible, and nothing here suggests a risk to any actual election. What a court would do is a question for a lawyer; applying clause (8) by analogy would itself accept that the text does not reach the case.",
+   "tier": "T1",
+   "tierNote": "T1 for the case analysis in the model of clauses (3), (4), (6) and (8). T2 for the quotations. The model is our reading of the four clauses. T4 for what a court would do.",
+   "exactRule": true,
+   "lean": [
+    "Tie.two_candidate_tie_has_no_rule",
+    "Tie.first_poll_two_candidates",
+    "Tie.three_or_more_always_covered",
+    "Tie.later_polls_always_covered"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Would a court apply article 63(8) by analogy, or treat the office as vacant and apply article 63(2)(b)?",
+   "bestCounterargument": "An exact tie among millions of votes is practically impossible. A court would probably apply clause (8) by analogy, and article 63(2)(b) requires an election within three months once the office becomes vacant.",
+   "provisions": [
+    {
+     "id": "art/63",
+     "path": "(3)",
+     "quote": "more than fifty per cent of the total number of valid votes cast at the election",
+     "start": 130
+    },
+    {
+     "id": "art/63",
+     "path": "(4)",
+     "quote": "Where at a presidential election there are more than two candidates",
+     "start": 0
+    },
+    {
+     "id": "art/63",
+     "path": "(6)",
+     "quote": "three or more candidates obtain the two highest numbers of votes",
+     "start": 33
+    },
+    {
+     "id": "art/63",
+     "path": "(8)",
+     "quote": "If after a second presidential election held under clause (4) of this article the two candidates obtained an equal number of votes",
+     "start": 0
+    }
+   ],
+   "related": {
+    "findings": [
+     "sole-presidential-candidate"
+    ]
+   }
+  },
+  {
+   "id": "vice-president-vacancy",
+   "mergedFrom": [
+    "powers-vice-president-vacancy"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "weight": "main",
+   "title": "No express rule for filling the office of Vice-President unless the Vice-President has become President",
+   "kind": "gap",
+   "originalKind": "gap",
+   "verdict": "confirmed",
+   "verdictNote": "The verifier re-ran the search and added article 298, corrected the counterargument on the Vice-President's duties, and noted that article 60(11) speaks of both officers being 'unable to perform'.",
+   "statement": "The Constitution has no express rule for filling the office of Vice-President between elections when the Vice-President dies, resigns or is removed while the President remains in office. Article 60(10) covers only a Vice-President who has become President under clause (6). Article 60(14) shows that removal of a Vice-President while the President stays was foreseen. The Vice-President is mentioned in 13 units of article 60 and in 11 units elsewhere, and none of them fills a vacancy between elections. Article 298 is the most important answer: where no provision, express or by necessary implication, deals with a matter, Parliament shall provide for it by Act, so the gap can probably be closed without an amendment. Whether a President may nominate with Parliament's approval by analogy, or whether Parliament must first legislate under article 298, is a question for a lawyer.",
+   "tier": "T2",
+   "tierNote": "T2 for the textual absence: the search over every unit that mentions the Vice-President is repeated in tests/test_consistency.py, and the units found were read. The Lean model only records which causes of vacancy article 60(10) reaches; it does not prove that no other unit fills the office. T4 for the legal effect. No filling rule was found in a keyword search of the saved statute texts, which is not a full legal search.",
+   "exactRule": false,
+   "lean": [
+    "VicePresident.only_succession_is_covered",
+    "VicePresident.three_causes_uncovered"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "May a sitting President nominate a new Vice-President with Parliament's approval by analogy with article 60(10), or must Parliament first legislate under article 298?",
+   "bestCounterargument": "Government does not stop: article 60(11) to (13) passes the President's functions to the Speaker when neither the President nor the Vice-President can act, and reading that to cover a vacant Vice-Presidency is sensible though not express. A court could read article 60(10) purposively, and Parliament can legislate under article 298.",
+   "provisions": [
+    {
+     "id": "art/60",
+     "path": "(10)",
+     "quote": "The Vice-President shall, upon assuming office as President under clause (6) of this article, nominate a person to the office of Vice-President subject to approval by Parliament.",
+     "start": 0
+    },
+    {
+     "id": "art/60",
+     "path": "(14)",
+     "quote": "The provisions of article 69 of this Constitution shall apply to the removal from office of the Vice-President.",
+     "start": 0
+    },
+    {
+     "id": "art/60",
+     "path": "(6)",
+     "quote": "Whenever the President dies, resigns or is removed from office, the Vice-President shall assume office as President",
+     "start": 0
+    },
+    {
+     "id": "art/298",
+     "path": "",
+     "quote": "Parliament shall, by an Act of Parliament, not being inconsistent with any provision of this Constitution, provide for that matter to be dealt with",
+     "start": 264
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnitCount",
+     "phrase": "Vice-President",
+     "inProvision": "art/60",
+     "units": 13
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Vice-President",
+     "excludeProvision": "art/60",
+     "units": [
+      [
+       "art/2",
+       "(4)"
+      ],
+      [
+       "art/57",
+       "(2)"
+      ],
+      [
+       "art/63",
+       "(1)(d)"
+      ],
+      [
+       "art/71",
+       "(2)"
+      ],
+      [
+       "art/76",
+       "(1)"
+      ],
+      [
+       "art/77",
+       "(1)"
+      ],
+      [
+       "art/83",
+       "(1)(b)"
+      ],
+      [
+       "art/83",
+       "(2)"
+      ],
+      [
+       "art/111",
+       ""
+      ],
+      [
+       "art/286",
+       "(5)(b)"
+      ],
+      [
+       "sch2/oath-of-the-vice-president",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "former-president-three-years",
+   "mergedFrom": [
+    "numbers-former-president-three-years"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "It is unclear whether the three years for suing or prosecuting a former President extend or restrict the normal time",
+   "kind": "ambiguity",
+   "originalKind": "ambiguity",
+   "verdict": "confirmed",
+   "verdictNote": "Both readings are open on the words. The verifier asked that the 2025 review and the Government's answer be reported without saying that the two bodies disagree on the reading.",
+   "statement": "The clause can be read as a safeguard: claims that ran out of time while the President was immune may still be brought for three years. It can also be read as a cut-off: after three years no proceedings may be brought, even for a crime with no limitation period or a civil claim whose ordinary period has not ended. The text does not say which applies after the three years. The record shows the question is live. The 2025 review (paragraph 1.6) recommended that civil proceedings be allowed at any time subject to limitation statutes and criminal proceedings within four years, which presupposes that the present three years operate as a limit. The Government did not accept this (position paper, section 3.1.8), saying that article 57(6) 'does not confer permanent immunity', without addressing the three years. Neither document states in terms which reading it adopts. No saved case construes the clause.",
+   "tier": "T4",
+   "tierNote": "T2 for the quotations and the record of the review and the position paper. The ambiguity itself is a matter of interpretation.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "After the three years, may proceedings still be brought where the ordinary limitation period has not ended or the offence has none?",
+   "bestCounterargument": "The purpose is plain from 'notwithstanding any period of limitation': the clause makes up for time lost to immunity under article 57(5). It is permissive ('may be instituted') and does not say that later proceedings are barred. The closing words, which except proceedings already barred before the person took office, support the reading that the clause extends time. An immunity from prosecution would need clear words.",
+   "provisions": [
+    {
+     "id": "art/57",
+     "path": "(6)",
+     "quote": "Civil or criminal proceedings may be instituted against a person within three years after his ceasing to be President",
+     "start": 0
+    },
+    {
+     "id": "art/57",
+     "path": "(6)",
+     "quote": "notwithstanding any period of limitation",
+     "start": 237
+    },
+    {
+     "id": "art/57",
+     "path": "(6)",
+     "quote": "except where the proceedings had been legally barred before he assumed the office of President",
+     "start": 278
+    }
+   ],
+   "related": {
+    "review": [
+     "crc-005 (2025 review summary, paragraph 1.6)"
+    ],
+    "government": [
+     "2026 position paper, section 3.1.8"
+    ]
+   }
+  },
+  {
+   "id": "recall-before-election",
+   "mergedFrom": [
+    "review-recall-before-election"
+   ],
+   "dimensions": [
+    "time"
+   ],
+   "weight": "main",
+   "title": "Article 113(3) lets a dissolved Parliament be recalled before the general election, but an election held in time comes before the dissolution",
+   "kind": "lackOfFit",
+   "originalKind": "lackOfFit",
+   "verdict": "confirmed",
+   "verdictNote": "Reported by the review of this stage, not by one of the five sweeps, and then checked against the corpus and tested for a reading that resolves it. Every unit that mentions dissolution was read: article 113(1) is the only event that dissolves a Parliament other than one that has been recalled. An extension under article 113(2) moves the end of the term and the election period together, so it does not open an interval. A second, separate check on 28 December 2026 confirmed it (data/proofread/findings-check.json).",
+   "statement": "Article 112(4) requires the general election within thirty days before Parliament's four years end. Article 113(1) dissolves Parliament when they end. Article 113(3) lets the President recall Parliament \"after a dissolution of Parliament but before the holding of a general election\", and article 113(4) has the recalled Parliament dissolve again \"on the date appointed for the general election\". If the election is held in time, it comes before the dissolution, so no day falls in the interval that clause (3) describes. The clause can apply only where the election is late or has not been validly held. This is a lack of fit, not a clash: every provision can be obeyed. It does not say that the clause has no purpose. Article 50(4) can postpone the poll in one constituency by twenty-one days after a candidate's death, which may carry that poll past the dissolution; we do not read that as the general election itself.",
+   "tier": "T1",
+   "tierNote": "T1 for the day logic: no day is on or after the dissolution and before an election held in time, and such days exist exactly when the election comes after the dissolution. T2 for the quotations and for the search for other dissolutions. T4 for the purpose of the clause. The election is modelled as a single day.",
+   "exactRule": true,
+   "lean": [
+    "Recall.no_day_if_election_in_time",
+    "Recall.days_exist_iff_election_late"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Is article 113(3) meant for an election that war or emergency has delayed past the end of Parliament's term, and does it also cover the days between dissolution and the first meeting of the new Parliament?",
+   "bestCounterargument": "Clause (3) is an emergency provision, limited to war or a state of public emergency. Those are the conditions in which an election is most likely not to be held on time, and then the clause has work to do.",
+   "provisions": [
+    {
+     "id": "art/112",
+     "path": "(4)",
+     "quote": "a general election of members of Parliament shall be held within thirty days before the expiration of the period specified in clause (1) of that article",
+     "start": 59
+    },
+    {
+     "id": "art/113",
+     "path": "(1)",
+     "quote": "Parliament shall continue for four years from the date of its first sitting and shall then stand dissolved",
+     "start": 39
+    },
+    {
+     "id": "art/113",
+     "path": "(3)",
+     "quote": "after a dissolution of Parliament but before the holding of a general election",
+     "start": 7
+    },
+    {
+     "id": "art/113",
+     "path": "(4)",
+     "quote": "again stand dissolved on the date appointed for the general election",
+     "start": 228
+    }
+   ],
+   "related": {
+    "findings": [
+     "speaker-tenure-dissolution",
+     "election-windows"
+    ]
+   }
+  },
+  {
+   "id": "sole-presidential-candidate",
+   "mergedFrom": [
+    "review-sole-presidential-candidate"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "main",
+   "title": "It is unclear whether a sole presidential candidate is declared elected without a poll",
+   "kind": "ambiguity",
+   "originalKind": "ambiguity",
+   "verdict": "confirmed",
+   "verdictNote": "Reported by the review of this stage, not by one of the five sweeps, and then checked against the corpus and tested for a reading that resolves it. No provision of the corpus says whether article 50 covers a presidential election. A second, separate check on 28 December 2026 confirmed it (data/proofread/findings-check.json).",
+   "statement": "Article 50(1)(b) says that if only one candidate is nominated for a public election \"there shall be no election and that candidate shall be declared elected\", and article 50(3) says the same after the ten extra days for nominations. Article 63(3) says that nobody is elected President \"unless at the presidential election\" he has more than fifty per cent of the valid votes cast. The Constitution does not define \"public election\", and it does not say which rule applies when only one person stands for President. Article 50(1) opens \"Subject to the provisions of this Constitution\", which points to article 63(3); article 50(3) has no such words. The saved unofficial copy of the Presidential Elections Law, 1992 (PNDCL 285), section 4(1), repeats the majority rule and has no rule for a sole candidate. That Law was amended by Act 520, whose text was not obtained.",
+   "tier": "T4",
+   "tierNote": "T2 for the quotations and for the absence of a definition of 'public election' in the corpus. Which rule applies is T4.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Where only one person is nominated for President, is that person declared elected under article 50(1)(b) or (3), or must a poll be held under article 63(3)?",
+   "bestCounterargument": "Article 63 is the special rule for the President and article 50(1) is expressly subject to it, so a poll would be needed. On the other side, article 45 gives the Electoral Commission 'all public elections', which must include the presidential one, and article 63(3) can be read as applying only where a poll is held. Article 60(4) also speaks of a President elected in accordance with the provisions of article 63.",
+   "provisions": [
+    {
+     "id": "art/50",
+     "path": "(1)",
+     "quote": "Subject to the provisions of this Constitution, where at the close of nominations and on the day before a public election-",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/50",
+     "path": "(1)(b)",
+     "quote": "only one candidate is nominated, there shall be no election and that candidate shall be declared elected.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/50",
+     "path": "(3)",
+     "quote": "Where at the close of nominations under clause (2) of this article only one candidate stands nominated, there shall be no election and that candidate shall be declared elected.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/63",
+     "path": "(3)",
+     "quote": "unless at the presidential election the number of votes cast in his favour is more than fifty per cent of the total number of valid votes cast at the election",
+     "start": 52
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "\"public election",
+     "units": []
+    }
+   ],
+   "related": {
+    "findings": [
+     "two-candidate-tie",
+     "sole-candidate-ten-days"
+    ],
+    "statutes": [
+     "PNDCL 285 section 4 (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "electoral-commission-ordinary-members",
+   "mergedFrom": [
+    "powers-ec-removal-by-inference"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "weight": "minor",
+   "title": "No term of office or removal rule is stated for the four ordinary members of the Electoral Commission",
+   "kind": "textSilent",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "The part about the Chairman and Deputy Chairmen did not stand: they are understood to be covered by article 146 through article 44(2) and (3), and the Government's 2026 paper says so at 3.3.1. The point about article 44(6) was dropped, because articles 70(2) and 297(b) let the President appoint again. What remains concerns the four other members. The review moved it from the main findings to the notes, because the first version compared the Commission only with bodies that have a rule.",
+   "statement": "The Constitution sets no term of office, grounds for removal or removal procedure for the four ordinary members of the Electoral Commission. Article 44(5) deals only with their allowances, and the Electoral Commission Act, 1993 (Act 451), section 5, as saved, adds nothing. This is common: data/consistency/powers.json records no removal rule for the National Media Commission, the National Development Planning Commission, the Judicial Council, the Police Council, the Prisons Service Council, the Armed Forces Council and the Statistical Service Board, among others. The National Media Commission is the closest comparison, because article 172 protects its independence in the way article 46 protects the Electoral Commission. Some other bodies do have a rule: article 235(2) gives the other members of the National Commission for Civic Education terms approved by Parliament, and article 194(6) applies article 146 to members of the Public Services Commission. The ordinary answer is article 297(a), under which the power to appoint includes the power to remove, with articles 70(2) and 297(b) for refilling a seat. What is left is a question, not a fault: how removal under article 297(a) fits with article 46.",
+   "tier": "T4",
+   "tierNote": "T2 for the quotations, for the fact that article 44 mentions the other four members only in clause (5), and for the comparison with the table in powers.json. The absence of a rule elsewhere rests on reading articles 43 to 46 and Act 451, not on an exhaustive search. T4 for the consequence.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Can an ordinary member of the Electoral Commission be removed under article 297(a), and how does that fit with article 46?",
+   "bestCounterargument": "Article 297(a) lets the appointing authority remove, and articles 70(2) and 297(b) let the appointing power be used again whenever a seat falls vacant, so no seat is left unfillable. Part-time members paid by allowance may have been left to ordinary law on purpose.",
+   "provisions": [
+    {
+     "id": "art/44",
+     "path": "(5)",
+     "quote": "The other four members of the Commission shall be paid such allowances as Parliament may determine.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/46",
+     "path": "",
+     "quote": "the Electoral Commission, shall not be subject to the direction or control of any person or authority",
+     "start": 138
+    },
+    {
+     "id": "art/172",
+     "path": "",
+     "quote": "the National Media Commission shall not be subject to the direction or control of any person or authority in the performance of its functions",
+     "start": 111
+    },
+    {
+     "id": "art/194",
+     "path": "(6)",
+     "quote": "The provisions of article 146 of this Constitution relating to the removal from office of a Justice of the Superior Court of Judicature, shall apply-",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/235",
+     "path": "(2)",
+     "quote": "The other members of the Commission shall hold office on such terms and conditions as may be approved by Parliament.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/297",
+     "path": "(a)",
+     "quote": "the power to appoint a person to hold or to act in an office in the public service shall include the power to confirm appointments, to exercise disciplinary control over persons holding or acting in any such office and to remove the persons from office",
+     "start": 0
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "other four members",
+     "units": [
+      [
+       "art/44",
+       "(5)"
+      ]
+     ]
+    }
+   ],
+   "related": {
+    "review": [
+     "crc-041"
+    ],
+    "government": [
+     "2026 position paper, section 3.3.1"
+    ],
+    "statutes": [
+     "Act 451 section 5 (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "media-limit-not-entrenched",
+   "mergedFrom": [
+    "overrides-164-limit-on-entrenched-162-is-not-entrenched"
+   ],
+   "dimensions": [
+    "overrides"
+   ],
+   "weight": "minor",
+   "title": "Article 162(1) to (5) is entrenched, but article 164, which makes it subject to certain laws, is not on the entrenched list",
+   "kind": "structuralNote",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "The core fact is right. 'Gap' was the wrong label, since the list is specific down to clause level and the omission may be a choice. The claim that this is the only such place was narrowed, and the amendment route was restated in full.",
+   "statement": "Observation, not a fault. Article 290(1)(i) entrenches article 162 clauses (1) to (5). Article 164, which makes article 162 subject to laws reasonably required for national security, public order, public morality and the protection of others, is not on the entrenched list. On the face of the text, an amendment to article 164 follows article 291 (two Gazette publications at least three months apart, Council of State advice, and two thirds of all members of Parliament at the second and third readings) and not a referendum. In the override map it is the only non-entrenched article that names an entrenched article and limits it; some First Schedule sections override the whole Constitution in general words. The omission may be deliberate. Whether widening article 164 would indirectly alter article 162, and so need a referendum because of article 289(2), is an open question for a Ghanaian lawyer. Freedom of the press also has separate entrenched protection in article 21(1)(a). The 2025 review proposed tightening the limits in article 164 (paragraph 2.33), and the Government did not accept the remaining Chapter 12 proposals.",
+   "tier": "T1",
+   "tierNote": "T1 for the route in the amendment model: amending article 164 goes by article 291 under every reading, and amending any of article 162 clauses (1) to (5) goes by article 290. The model's list is tied to the corpus text of article 290(1). T2 for the override map. T4 for the legal consequence.",
+   "exactRule": true,
+   "lean": [
+    "MediaLimit.article_164_goes_by_291",
+    "MediaLimit.article_162_clauses_1_to_5_go_by_290",
+    "MediaLimit.article_162_clause_6_goes_by_291"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Would an amendment that widens article 164 be an indirect alteration of article 162(1) to (5) under article 289(2), and so need a referendum?",
+   "bestCounterargument": "The choice looks deliberate: the drafters picked clauses (1) to (5) and left out 162(6), 163 and 164. Article 289(2) forbids altering the Constitution 'directly or indirectly' except under Chapter 25, so a court could hold that widening article 164 needs the article 290 referendum. Entrenched guarantees that yield to rules outside the list are not unusual; the override map lists seven. Two thirds of all members is itself a high bar.",
+   "provisions": [
+    {
+     "id": "art/162",
+     "path": "(1)",
+     "quote": "Freedom and independence of the media are hereby guaranteed.",
+     "start": 0
+    },
+    {
+     "id": "art/164",
+     "path": "",
+     "quote": "The provisions of articles 162 and 163 of this Constitution are subject to laws that are reasonably required in the interest of national security, public order, public morality and for the purpose of protecting the reputations, rights and freedoms of other persons.",
+     "start": 0
+    },
+    {
+     "id": "art/290",
+     "path": "(1)(i)",
+     "quote": "Freedom and Independence of the Media: article 162, clauses (1) to (5);",
+     "start": 0
+    },
+    {
+     "id": "art/291",
+     "path": "(3)",
+     "quote": "by the votes of at least two thirds of all the members of Parliament",
+     "start": 165
+    },
+    {
+     "id": "art/289",
+     "path": "(2)",
+     "quote": "This Constitution shall not be amended by an Act of Parliament or altered whether directly or indirectly unless-",
+     "start": 0
+    }
+   ],
+   "checks": [
+    {
+     "type": "absentInProvision",
+     "phrase": "164",
+     "provision": "art/290"
+    }
+   ],
+   "related": {
+    "review": [
+     "crc-053 (2025 review summary, paragraph 2.33)"
+    ],
+    "data": [
+     "data/consistency/overrides.json, check nonEntrenchedLimitsEntrenched"
+    ]
+   }
+  },
+  {
+   "id": "oath-recites-election",
+   "mergedFrom": [
+    "definitions-oath-recites-election"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "The oath forms say \"having been elected\", but some people who must take them were not elected to that office",
+   "kind": "wordingDifference",
+   "originalKind": "draftingSlip",
+   "verdict": "confirmed",
+   "verdictNote": "The verifier read article 60 and all twelve forms. The saved text of the Oaths Act, 1972 (NRCD 6), First Schedule, prints the same recitals, so this is not a slip in our copy. The mismatch is a mechanical text check; only its effect is a matter of interpretation.",
+   "statement": "The Second Schedule has one form for the office of President and one for Vice-President. Both open with a statement that the person was elected to that office, and neither offers alternative wording in brackets, although the Judicial Oath and the Oath of Minister of State do. Article 60 sends three groups to these forms who were not elected to the office: a Vice-President who succeeds as President (clauses (6) and (9)), a Speaker performing the President's functions (clauses (11) and (12)), and a Vice-President nominated by the new President and approved by Parliament (clauses (5) and (10)). The mismatch is in the text. Ordinary interpretation removes any legal problem, because a form is adapted so that the article which requires it can work. We do not suggest that any oath taken was invalid.",
+   "tier": "T2",
+   "tierNote": "T2 for the wording of the forms and of article 60. T4 for any legal effect, and none is suggested.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": false,
+   "bestCounterargument": "The opening words are a recital, not part of the promise. The duty in article 60 is to take the oath, and its substance (faithfulness, defence of the Constitution) fits any holder. A form in a Schedule is read with necessary changes, and a Vice-President who succeeds was elected on the presidential ticket.",
+   "provisions": [
+    {
+     "id": "art/60",
+     "path": "(9)",
+     "quote": "take and subscribe the oath set out in the Second Schedule to this Constitution in relation to the office of President",
+     "start": 120
+    },
+    {
+     "id": "art/60",
+     "path": "(12)",
+     "quote": "take and subscribe the oath set out in relation to the office of President",
+     "start": 114
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "quote": "having been elected to the high office of President of the Republic of Ghana",
+     "start": 89
+    },
+    {
+     "id": "art/60",
+     "path": "(10)",
+     "quote": "nominate a person to the office of Vice-President subject to approval by Parliament",
+     "start": 94
+    },
+    {
+     "id": "art/60",
+     "path": "(5)",
+     "quote": "take and subscribe the oath of allegiance and the Vice-Presidential oath set out in the Second Schedule",
+     "start": 88
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "quote": "having been elected to the office of Vice-President of the Republic of Ghana",
+     "start": 93
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "having been elected",
+     "units": [
+      [
+       "sch2/presidential-oath",
+       ""
+      ],
+      [
+       "sch2/oath-of-the-vice-president",
+       ""
+      ],
+      [
+       "sch2/oath-of-a-member-of-parliament",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chief-justice-removal-prima-facie",
+   "mergedFrom": [
+    "powers-cj-removal-no-screening"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "weight": "minor",
+   "title": "Article 146(6) writes no prima facie step for a petition against the Chief Justice, unlike article 146(3) and (4) for other Justices",
+   "kind": "textSilent",
+   "originalKind": "ambiguity",
+   "verdict": "weakened",
+   "verdictNote": "The textual observation is right, but it was presented as an open ambiguity. The verifier read a copy of a 2006 Supreme Court judgment on an unofficial host which implies the step into clause (6). That judgment is not in data/cases and has not been checked against the law report, so it is recorded as a lead.",
+   "statement": "Article 146(6) does not mention a prima facie step for a petition against the Chief Justice, although article 146(3) and (4) require one for other Justices. The words 'prima facie' appear in clauses (3) and (4) of article 146 and nowhere else in it. The Supreme Court is reported to have filled the omission in 2006 (Agyei Twum v Attorney-General), holding that the President, in consultation with the Council of State, must first determine whether there is a prima facie case. If that is confirmed, the law is settled and only the printed wording is incomplete, so that a reader of the text alone would be misled. The judgment was read only in a copy on an unofficial host and must be checked against the law report before it is cited.",
+   "tier": "T2",
+   "tierNote": "T2 for the text of article 146. The case would be T3 once the judgment is read in the report and added to data/cases; until then it is unverified.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Confirm the holding, the vote and the citation of Agyei Twum v Attorney-General (2006) against the law report.",
+   "bestCounterargument": "The consultation with the Council of State in clause (6) can itself be read as the filter. If the Supreme Court has implied the step, nothing remains but a gap in the printed words.",
+   "provisions": [
+    {
+     "id": "art/146",
+     "path": "(3)",
+     "quote": "he shall refer the petition to the Chief Justice, who shall determine whether there is a prima facie case",
+     "start": 174
+    },
+    {
+     "id": "art/146",
+     "path": "(4)",
+     "quote": "Where the Chief Justice decides that there is a prima facie case, he shall set up a committee",
+     "start": 0
+    },
+    {
+     "id": "art/146",
+     "path": "(6)",
+     "quote": "Where the petition is for the removal of the Chief Justice, the President shall, acting in consultation with the Council of State, appoint a committee",
+     "start": 0
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "prima facie",
+     "inProvision": "art/146",
+     "units": [
+      [
+       "art/146",
+       "(3)"
+      ],
+      [
+       "art/146",
+       "(4)"
+      ]
+     ]
+    }
+   ],
+   "related": {
+    "review": [
+     "crc-135"
+    ]
+   },
+   "caseLeads": [
+    "agyei-twum-v-ag-2006"
+   ]
+  },
+  {
+   "id": "constituency-review-interval",
+   "mergedFrom": [
+    "numbers-constituency-review-interval"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "minor",
+   "title": "Article 47(5) sets a minimum gap between constituency reviews and no latest date except after a census",
+   "kind": "ambiguity",
+   "originalKind": "draftingSlip",
+   "verdict": "weakened",
+   "verdictNote": "The first draft called this a drafting slip and assumed the drafters meant a deadline. A minimum interval is a coherent rule against too frequent boundary changes, so the label was changed to an open question of reading.",
+   "statement": "Article 47(5) requires reviews 'at intervals of not less than seven years', or within twelve months after census figures are published, 'whichever is earlier'. 'Not less than seven years' is a minimum gap between reviews and sets no latest date, so the only fixed deadline in the clause comes from a census. The likely reading is that reviews may not be more frequent than every seven years unless census figures come first. Whether a review also becomes due once seven years have passed is a question of interpretation. This is not shown to be a drafting error. No saved case construes the clause, and the 2025 review proposal on article 47 concerns criteria, not this wording.",
+   "tier": "T4",
+   "tierNote": "T2 for the quotation. The rest is interpretation, so the finding is not modelled in Lean.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Does a review become due once seven years have passed without a census?",
+   "bestCounterargument": "The clause can be read as a rule against too frequent reviews, with a census opening an earlier review: the Commission waits seven years unless a census comes first. On that reading nothing is wrong with the clause.",
+   "provisions": [
+    {
+     "id": "art/47",
+     "path": "(5)",
+     "quote": "at intervals of not less than seven years, or within twelve months after the publication of the enumeration figures after the holding of a census of the population of Ghana, whichever is earlier",
+     "start": 80
+    }
+   ],
+   "related": {
+    "review": [
+     "crc-018 (criteria, not this wording)"
+    ]
+   }
+  },
+  {
+   "id": "sole-candidate-ten-days",
+   "mergedFrom": [
+    "numbers-sole-candidate-ten-days"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "minor",
+   "title": "Article 50(2) gives ten more days for nominations without saying when they start or what happens to polling day",
+   "kind": "gap",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "The first title stated one reading as fact. Ordinary interpretation removes most of the difficulty: either the ten days run from the close of nominations, or postponement follows by necessary implication and articles 51 and 297(c) give the Electoral Commission the means.",
+   "statement": "Article 50(2) gives ten more days for nominations where only one candidate stands 'at the close of the nominations and on the day before the election'. It does not say when the ten days start or what happens to polling day, while clause (4) expressly postpones the poll by twenty-one days after a late death. If the ten days are counted from the day before the election, they end after polling day and a postponement has to be implied; articles 51 and 297(c) give the Electoral Commission the power to arrange it. If they are counted from the close of nominations, no postponement may be needed. In the saved unofficial copy of PNDCL 284, section 11(2) repeats the wording; section 11(3), as substituted by Act 471 of 1994, adds that the ten days must have expired; neither provides for a postponement. Low priority.",
+   "tier": "T4",
+   "tierNote": "T1 for the conditional arithmetic only: counted from the day before the poll the ten days always end after polling day, and counted from the close of nominations they can end before it. T2 for the quotations. Which reading applies is T4.",
+   "exactRule": false,
+   "lean": [
+    "SoleCandidate.from_eve_ends_after_poll",
+    "SoleCandidate.from_close_can_end_before_poll"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "From which day do the ten days in article 50(2) run?",
+   "bestCounterargument": "Postponement is necessarily implied, because an election cannot be held while nominations are open, and the Electoral Commission can set the new date in its regulations. If the close of nominations and the day before the election are read as two separate tests, the period can start at the close of nominations, well before the poll.",
+   "provisions": [
+    {
+     "id": "art/50",
+     "path": "(2)",
+     "quote": "at the close of the nominations and on the day before the election, only one candidate stands nominated, a further period of ten days shall be allowed for nomination of other candidates",
+     "start": 85
+    },
+    {
+     "id": "art/50",
+     "path": "(3)",
+     "quote": "Where at the close of nominations under clause (2) of this article only one candidate stands nominated, there shall be no election",
+     "start": 0
+    },
+    {
+     "id": "art/50",
+     "path": "(4)",
+     "quote": "the election in that constituency or unit shall be postponed for twenty-one days",
+     "start": 235
+    }
+   ],
+   "related": {
+    "findings": [
+     "sole-presidential-candidate"
+    ],
+    "statutes": [
+     "PNDCL 284 section 11 (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "unpublished-inquiry-report",
+   "mergedFrom": [
+    "numbers-unpublished-inquiry-report"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "weight": "minor",
+   "title": "The ten years in article 94(5)(a) run from publication of an inquiry report, and article 280(4) allows a report to be withheld",
+   "kind": "gap",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "One narrow point is real. The rest was too strong: the harm depends on a withheld finding being used to disqualify someone, which a purposive reading with articles 23 and 296 would almost certainly not allow, and article 280(5) is a safeguard, not a second instance.",
+   "statement": "Article 94(5)(a) counts the ten years after which an inquiry finding stops disqualifying a person from 'the date of the publication of the report'. Article 280(4) allows the President not to publish a report, and article 94(2)(d) does not make publication a condition (article 94(4) requires a White Paper only for bodies that are not judicial or quasi-judicial). For a withheld report the ten-year period therefore has no stated starting date. Whether a withheld finding can disqualify at all is a question of interpretation, and the likely answer is no. Article 280(5) is not a second example: under it a finding that is never announced does not take effect as a judgment unless the Government issues the statement in paragraph (b). Low priority.",
+   "tier": "T4",
+   "tierNote": "T2 for the quotations. Everything about effect is interpretation.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Can a finding in a report withheld under article 280(4) disqualify a person under article 94(2)(d)?",
+   "bestCounterargument": "Article 94(2)(d) can be read as applying only to published findings, since nobody could rely on a secret one. Judicial review and a pardon remain available, and article 280(6) lets the courts allow another time for an appeal.",
+   "provisions": [
+    {
+     "id": "art/280",
+     "path": "(4)",
+     "quote": "Where the report of a commission of inquiry is not to be published",
+     "start": 0
+    },
+    {
+     "id": "art/280",
+     "path": "(5)(a)",
+     "quote": "six months have passed after the finding is made and announced to the public",
+     "start": 0
+    },
+    {
+     "id": "art/94",
+     "path": "(2)(d)",
+     "quote": "has been found by the report of a commission or a committee of inquiry to be incompetent to hold public office",
+     "start": 0
+    },
+    {
+     "id": "art/94",
+     "path": "(5)(a)",
+     "quote": "ten years or more have passed since the end of the sentence or the date of the publication of the report of the commission or committee of inquiry",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "oath-of-allegiance-note",
+   "mergedFrom": [
+    "definitions-oath-administering-officer"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "The note under the Oath of Allegiance leaves out two people the articles allow to hear that oath",
+   "kind": "wordingDifference",
+   "originalKind": "draftingSlip",
+   "verdict": "weakened",
+   "verdictNote": "The half about the Judicial Oath failed on an ordinary reading: its note is a compressed summary of the two classes in article 156(3) and does not let a superior court judge swear before the Chief Justice. The half about the Oath of Allegiance is real as a difference of text.",
+   "statement": "The note under the Oath of Allegiance in the Second Schedule is an incomplete summary of who may hear that oath. It lists the President, the Chief Justice or a person designated by the President. Article 100(1) has members of Parliament swear it before the Speaker, and article 156(3)(b) lets a Justice of a Superior Court or Regional Tribunal Chairman directed by the Chief Justice hear it from lower judicial officers. Neither appears in the note. The articles are specific and govern, so nothing turns on it. The note under the Judicial Oath matches article 156(3) when read with it, except that it says 'such other person' where the article limits the Chief Justice's choice to a Justice of a Superior Court or a Regional Tribunal Chairman. No legal effect is suggested.",
+   "tier": "T2",
+   "tierNote": "T2 for the difference between the lists. The Lean model shows the difference and that a designation by the President removes it; it encodes the lists by hand. No legal effect is claimed.",
+   "exactRule": false,
+   "lean": [
+    "OathNote.speaker_not_listed",
+    "OathNote.designation_reconciles"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "The articles deal with particular offices and the Schedule notes are general directions attached to forms, so the specific article governs and there is no real conflict. The President could also remove any doubt by designating the Speaker and the judges concerned.",
+   "provisions": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "[2]",
+     "quote": "To be sworn before the President, the Chief Justice or such other person as the President may designate.",
+     "start": 0
+    },
+    {
+     "id": "art/100",
+     "path": "(1)",
+     "quote": "take and subscribe before the Speaker and in the presence of the members of Parliament, the oath of allegiance and the oath of a member of Parliament",
+     "start": 68
+    },
+    {
+     "id": "art/156",
+     "path": "(3)",
+     "quote": "The oath of allegiance and the judicial oath required by this article shall be taken and subscribed-",
+     "start": 0
+    },
+    {
+     "id": "art/156",
+     "path": "(3)(a)",
+     "quote": "in the case of the Chief Justice or other Justice of a Superior Court, and a Chairman of a Regional Tribunal, before the President",
+     "start": 0
+    },
+    {
+     "id": "art/156",
+     "path": "(3)(b)",
+     "quote": "before the Chief Justice or before any other Justice of a Superior Court or Chairman of a Regional Tribunal as the Chief Justice may direct",
+     "start": 33
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "[2]",
+     "quote": "To be sworn before the President, the Chief Justice or such other person as the Chief Justice may designate.",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "public-officer-chapter-only",
+   "mergedFrom": [
+    "definitions-public-officer-chapter-only"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "\"Public officer\" is defined only for Chapter 24, but articles outside it use the term",
+   "kind": "ambiguity",
+   "originalKind": "ambiguity",
+   "verdict": "weakened",
+   "verdictNote": "The textual fact is right, but the missing definition is not what causes doubt. The example that article 199(1) would appear to reach elected office-holders was our own hypothetical and is resolved by context, so it was removed.",
+   "statement": "\"Public officer\" is defined only in article 288 and only for Chapter 24. The term is also used, without a definition, in 14 units of 10 articles outside that Chapter, including articles 199 (retiring age) and 218(a) (complaints to the Commission on Human Rights and Administrative Justice), and in First Schedule sections 2 and 8. Ordinary meaning (a person who holds a public office) fills the gap, and article 295(1) defines \"public office\" for the whole Constitution, but only by saying what it includes. So the question in each article is how wide \"public office\" is in that context, not whether a definition exists. The reach of article 199 has reportedly been litigated; that is a lead from search results and the judgment has not been read.",
+   "tier": "T2",
+   "tierNote": "T2 for the textual fact, which tests/test_consistency.py recounts. T4 for anything about reach.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "How wide is \"public office\" in articles 199 and 218, and what did the Supreme Court decide on the retiring age of the Special Prosecutor?",
+   "bestCounterargument": "The ordinary meaning of \"public officer\" is a person who holds a public office, and article 295 describes that term. Limiting the definition to Chapter 24 looks deliberate, because the Code of Conduct is meant to reach politicians while article 199 speaks of retiring \"from the public service\" and so concerns career staff. Courts settle this kind of question from context.",
+   "provisions": [
+    {
+     "id": "art/288",
+     "path": "",
+     "quote": "In this Chapter, unless the context otherwise requires, \"public officer\" means a person who holds a public office.",
+     "start": 0
+    },
+    {
+     "id": "art/199",
+     "path": "(1)",
+     "quote": "A public officer shall, except as otherwise provided in this Constitution, retire from the public service on attaining the age of sixty years.",
+     "start": 0
+    },
+    {
+     "id": "art/218",
+     "path": "(a)",
+     "quote": "unfair treatment of any person by a public officer in the exercise of his official duties",
+     "start": 118
+    },
+    {
+     "id": "art/295",
+     "path": "(1)[public office]",
+     "quote": "\"public office\" includes an office the emoluments attached to which are paid directly from the Consolidated Fund",
+     "start": 0
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "public officer",
+     "caseInsensitive": true,
+     "excludeChapter": 24,
+     "excludeUnits": [
+      [
+       "art/290",
+       "(1)(q)"
+      ]
+     ],
+     "units": [
+      [
+       "art/94",
+       "(2)(d)"
+      ],
+      [
+       "art/121",
+       "(2)"
+      ],
+      [
+       "art/155",
+       "(3)"
+      ],
+      [
+       "art/193",
+       "(1)"
+      ],
+      [
+       "art/195",
+       "(2)"
+      ],
+      [
+       "art/199",
+       "(1)"
+      ],
+      [
+       "art/199",
+       "(2)"
+      ],
+      [
+       "art/199",
+       "(4)"
+      ],
+      [
+       "art/218",
+       "(a)"
+      ],
+      [
+       "art/263",
+       ""
+      ],
+      [
+       "art/295",
+       "(2)(b)"
+      ],
+      [
+       "art/295",
+       "(4)"
+      ],
+      [
+       "art/295",
+       "(6)"
+      ],
+      [
+       "art/297",
+       "(h)"
+      ],
+      [
+       "sch1/2",
+       "(2)"
+      ],
+      [
+       "sch1/8",
+       "(4)"
+      ]
+     ],
+     "note": "Article 290(1)(q) is left out because it only prints the title of Chapter 24."
+    }
+   ],
+   "caseLeads": [
+    "ayine-v-ag-2020"
+   ]
+  },
+  {
+   "id": "civil-service-local-government",
+   "mergedFrom": [
+    "definitions-civil-service-local-government"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "The general definition of \"Civil Service\" includes local government without the time limit in article 190(2)",
+   "kind": "wordingDifference",
+   "originalKind": "ambiguity",
+   "verdict": "weakened",
+   "verdictNote": "The text difference and the statute facts check out. 'Open to argument' overstated it: reading article 295 as freezing local government staff into the Civil Service would leave the words 'until provision is otherwise made by Parliament' with nothing to do.",
+   "statement": "Article 295(1) says \"Civil Service\" includes service in both central and local governments. Article 190(2) says the same thing but only \"until provision is otherwise made by Parliament\". Parliament has made other provision: the Local Government Service Act, 2003 (Act 656), section 35, removed local government from the Civil Service Act, and the Service now stands under the Local Governance Act, 2016 (Act 936), section 49. The general definition does not carry the time limit, so its words no longer match the position article 190(2) allowed Parliament to create. The natural reading is that article 190(2) governs, because article 295 applies only unless the context otherwise requires and the other reading would empty the power in article 190(2). No saved case considers whether Local Government Service staff are members of \"the Civil Service\" for article 94(3)(b); that consequence is untested, not a doubt created by the text.",
+   "tier": "T2",
+   "tierNote": "T2 for the text difference and for the statutes as saved (unofficial copies). T4 for the consequence under article 94(3)(b).",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Are Local Government Service staff members of \"the Civil Service\" for article 94(3)(b)?",
+   "bestCounterargument": "Article 295(1) applies only \"unless the context otherwise requires\", and article 190(2) is the specific provision on what the Civil Service contains. Once Parliament has made other provision, article 190(2) governs and the general definition gives way.",
+   "provisions": [
+    {
+     "id": "art/190",
+     "path": "(2)",
+     "quote": "The Civil Service shall, until provision is otherwise made by Parliament, comprise service in both central and local government.",
+     "start": 0
+    },
+    {
+     "id": "art/295",
+     "path": "(1)[Civil Service]",
+     "quote": "\"Civil Service\" includes service in both central and local governments",
+     "start": 0
+    },
+    {
+     "id": "art/94",
+     "path": "(3)(b)",
+     "quote": "the Civil Service",
+     "start": 115
+    }
+   ],
+   "related": {
+    "statutes": [
+     "Act 656 section 35 (saved copy)",
+     "Act 936 section 49 (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "paramount-chief-wording",
+   "mergedFrom": [
+    "definitions-paramount-chief"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "The definition of \"paramount chief\" lacks words that the definition of \"chief\" has",
+   "kind": "wordingDifference",
+   "originalKind": "draftingSlip",
+   "verdict": "weakened",
+   "verdictNote": "Two of three points did not stand. Defining the term by using it is the drafters' consistent technique (article 277 does the same for \"chief\"), and the missing comma differs between copies, so it is a transcription question and not a finding.",
+   "statement": "The definition of \"paramount chief\" in article 295(1) says \"nominated elected and installed\". It does not have the words \"or selected\" or \"enstooled, enskinned\" that article 277 uses for \"chief\". Every copy we hold agrees on that. The Chieftaincy Act, 2008 (Act 759), section 76, defines the same term with \"nominated, elected or selected and installed\". No legal effect is suggested: a paramount chief is also a chief under article 277, and both definitions leave status to customary law. The comma after \"nominated\" differs between copies (Constitute has it; the scan, OSP and ICLA do not), so it is a transcription question until the Gazette print is seen.",
+   "tier": "T2",
+   "tierNote": "T2 for the wording in the corpus and in the saved copy of Act 759. No legal effect is claimed.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": false,
+   "bestCounterargument": "Customary law decides which stools and skins are paramount, and the definition deliberately points to it. A paramount chief is also a chief under article 277, so the two definitions are read together, and nobody would seriously argue that a selected paramount chief is excluded.",
+   "provisions": [
+    {
+     "id": "art/295",
+     "path": "(1)[paramount chief]",
+     "quote": "\"paramount chief\" means a person who has been nominated elected and installed as a paramount chief in accordance with customary law and usage",
+     "start": 0
+    },
+    {
+     "id": "art/277",
+     "path": "",
+     "quote": "has been validly nominated, elected or selected and enstooled, enskinned or installed as a chief or queenmother",
+     "start": 133
+    },
+    {
+     "id": "art/271",
+     "path": "(2)",
+     "quote": "five paramount chiefs from the region",
+     "start": 90
+    }
+   ],
+   "checks": [
+    {
+     "type": "absentInUnit",
+     "phrases": [
+      "selected",
+      "enstooled",
+      "enskinned"
+     ],
+     "unit": [
+      "art/295",
+      "(1)[paramount chief]"
+     ]
+    }
+   ],
+   "related": {
+    "statutes": [
+     "Act 759 section 76 (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "clerk-of-parliament",
+   "mergedFrom": [
+    "definitions-clerk-of-parliament"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "Article 112(5) says \"Clerk of Parliament\"; the office is \"Clerk to Parliament\" everywhere else",
+   "kind": "namingVariant",
+   "originalKind": "draftingSlip",
+   "verdict": "confirmed",
+   "verdictNote": "Every occurrence was checked. The entry claims no legal effect and none arises: there is one office.",
+   "statement": "Article 124(3) creates the office of Clerk to Parliament. \"Clerk to Parliament\" appears in five units (articles 95(2)(b), 117, 124(2)(c), 124(3) and First Schedule section 2(2)); article 112(5) alone has \"Clerk of Parliament\". The scan of the original 1992 text had \"Clerk to Parliament\" in article 112(5), and the word changed when section 3 of Act 527 replaced that clause. This is a naming variant with no apparent effect on the law. The text of Act 527 comes from the copy bound in front of the scan, not from the Gazette, so \"of\" is the Act as we have it, not a proven Gazette reading.",
+   "tier": "T2",
+   "tierNote": "T2 for the count of every occurrence, repeated in tests/test_consistency.py. Lean proves that both names stand in the corpus at the cited units and differ.",
+   "exactRule": false,
+   "lean": [
+    "Names.clerk_two_names"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "There is only one such office, so nobody could be misled. The difference is purely one of wording and would not support any legal argument.",
+   "provisions": [
+    {
+     "id": "art/112",
+     "path": "(5)",
+     "quote": "the Clerk of Parliament shall notify the Electoral Commission",
+     "start": 41
+    },
+    {
+     "id": "art/124",
+     "path": "(3)",
+     "quote": "There shall be a Clerk to Parliament who shall be the head of the Parliamentary Service.",
+     "start": 0
+    },
+    {
+     "id": "art/112",
+     "path": "(5)",
+     "quote": "Clerk of Parliament",
+     "start": 45
+    },
+    {
+     "id": "art/124",
+     "path": "(3)",
+     "quote": "Clerk to Parliament",
+     "start": 17
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "Clerk of Parliament",
+     "units": [
+      [
+       "art/112",
+       "(5)"
+      ]
+     ]
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Clerk to Parliament",
+     "units": [
+      [
+       "art/95",
+       "(2)(b)"
+      ],
+      [
+       "art/117",
+       ""
+      ],
+      [
+       "art/124",
+       "(2)(c)"
+      ],
+      [
+       "art/124",
+       "(3)"
+      ],
+      [
+       "sch1/2",
+       "(2)"
+      ]
+     ]
+    }
+   ],
+   "related": {
+    "amendments": [
+     "Act 527 section 3 (data/amendments/enacted.json)"
+    ]
+   }
+  },
+  {
+   "id": "chraj-name",
+   "mergedFrom": [
+    "definitions-chraj-name"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "weight": "minor",
+   "title": "The human rights commission and its Commissioner are each named in two ways",
+   "kind": "namingVariant",
+   "originalKind": "draftingSlip",
+   "verdict": "confirmed",
+   "verdictNote": "Every occurrence in the corpus was checked, and the OSP copy and the scan have the same variants. The verifier counted twelve places for \"Commissioner for\"; the count in the test finds eleven units with the singular and one with the plural, in article 216(b).",
+   "statement": "Article 216 creates a Commission \"on\" Human Rights and Administrative Justice headed by a Commissioner \"for\" Human Rights and Administrative Justice. \"Commission on\" appears in articles 216 and 290(1)(m); \"Commission for\" appears only in section 11 of the First Schedule. \"Commissioner for\" appears in eleven units, and \"Deputy Commissioners for\" in article 216(b); \"Commissioner of\" appears once, in article 287(1), in the same sentence that also says \"Commissioner for\". There is no apparent effect on the law.",
+   "tier": "T2",
+   "tierNote": "T2 for the count of every occurrence, repeated in tests/test_consistency.py. Lean proves that the four names stand in the corpus at the cited units and differ.",
+   "exactRule": false,
+   "lean": [
+    "Names.chraj_four_names"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "The body and the office are unmistakable in each place, and section 11 of the First Schedule was a temporary provision for the change-over from the Ombudsman. This is a matter of style, not of law.",
+   "provisions": [
+    {
+     "id": "art/216",
+     "path": "",
+     "quote": "a Commission on Human Rights and Administrative Justice",
+     "start": 145
+    },
+    {
+     "id": "sch1/11",
+     "path": "",
+     "quote": "the Office of the Commission for Human Rights and Administrative Justice",
+     "start": 283
+    },
+    {
+     "id": "art/216",
+     "path": "(a)",
+     "quote": "a Commissioner for Human Rights and Administrative Justice",
+     "start": 0
+    },
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "quote": "in the case of the Commissioner of Human Rights and Administrative Justice",
+     "start": 188
+    },
+    {
+     "id": "art/216",
+     "path": "",
+     "quote": "Commission on Human Rights and Administrative Justice",
+     "start": 147
+    },
+    {
+     "id": "sch1/11",
+     "path": "",
+     "quote": "Commission for Human Rights and Administrative Justice",
+     "start": 301
+    },
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "quote": "Commissioner for Human Rights and Administrative Justice",
+     "start": 126
+    },
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "quote": "Commissioner of Human Rights and Administrative Justice",
+     "start": 207
+    }
+   ],
+   "checks": [
+    {
+     "type": "phraseUnits",
+     "phrase": "Commission on Human Rights",
+     "units": [
+      [
+       "art/216",
+       ""
+      ],
+      [
+       "art/290",
+       "(1)(m)"
+      ]
+     ]
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Commission for Human Rights",
+     "units": [
+      [
+       "sch1/11",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Commissioner of Human Rights",
+     "units": [
+      [
+       "art/287",
+       "(1)"
+      ]
+     ]
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Commissioner for Human Rights",
+     "units": [
+      [
+       "art/70",
+       "(1)(a)"
+      ],
+      [
+       "art/71",
+       "(1)(c)"
+      ],
+      [
+       "art/216",
+       "(a)"
+      ],
+      [
+       "art/221",
+       ""
+      ],
+      [
+       "art/286",
+       "(3)(c)"
+      ],
+      [
+       "art/286",
+       "(5)(e)"
+      ],
+      [
+       "art/287",
+       "(1)"
+      ],
+      [
+       "art/287",
+       "(2)"
+      ],
+      [
+       "sch1/9",
+       "(a)"
+      ],
+      [
+       "sch1/11",
+       ""
+      ],
+      [
+       "sch1/35",
+       "(2)"
+      ]
+     ]
+    },
+    {
+     "type": "phraseUnits",
+     "phrase": "Commissioners for Human Rights",
+     "units": [
+      [
+       "art/216",
+       "(b)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speaker-tenure-dissolution",
+   "mergedFrom": [
+    "powers-speaker-tenure-dissolution"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "weight": "minor",
+   "title": "The Constitution does not say whether the Speaker's office ends at dissolution or when the successor is elected",
+   "kind": "textSilent",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "As a gap it is very thin, because the answer follows by necessary implication from articles 95(1), 100(2), 103(2) and 113(1). The verifier suggested leaving it out of the headline findings and asked that 'third in line' be reworded: under article 60(8) and (11) the Speaker is next after the Vice-President.",
+   "statement": "Minor drafting note, not a substantive gap. Article 95(2) lists four ways the Speaker vacates office, in paragraphs (a) to (d), and dissolution is not one of them. The Constitution implies through articles 95(1), 100(2), 103(2) and 113(1) that each new Parliament elects its own Speaker, but it does not say whether the outgoing Speaker's office ends at dissolution or when the successor is elected. Articles 96(2) and (3) point to the first answer: article 96(3) applies the same list to the Deputy Speakers, and article 96(2) treats a Deputy Speaker's office as becoming vacant \"by reason of a dissolution of Parliament\", so the list is not complete on this point. This would matter only if the Speaker's functions under article 60(11), or a recall of Parliament under article 113(3), arose in that interval. No dispute is known.",
+   "tier": "T2",
+   "tierNote": "T1 for the fact that article 95(2) has exactly the paragraphs (a) to (d) in the corpus. T2 for the absence of the word dissolution in article 95. T4 for the exact moment the office ends.",
+   "exactRule": false,
+   "lean": [
+    "Speaker.article_95_2_has_four_grounds"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "Article 96(2) and (3) treat a Deputy Speaker's office as ending at dissolution although article 95(2), which governs it, does not list dissolution. That suggests the same for the Speaker. The Speaker is elected 'by the members of Parliament' and a Parliament ends at dissolution, so the office is naturally tied to the Parliament that filled it. Articles 96(2), 100(2) and 103(2) show the drafters assumed a fresh election at the start of each Parliament, and practice since 1993 has followed that without dispute.",
+   "provisions": [
+    {
+     "id": "art/95",
+     "path": "(2)",
+     "quote": "The Speaker shall vacate his office-",
+     "start": 0
+    },
+    {
+     "id": "art/95",
+     "path": "(2)(d)",
+     "quote": "if he is removed from office by a resolution of Parliament",
+     "start": 0
+    },
+    {
+     "id": "art/96",
+     "path": "(2)",
+     "quote": "if the office becomes vacant otherwise than by reason of a dissolution of Parliament",
+     "start": 145
+    },
+    {
+     "id": "art/96",
+     "path": "(3)",
+     "quote": "The provisions of clause (2) of article 95 of this Constitution shall apply in the case of a Deputy Speaker.",
+     "start": 0
+    },
+    {
+     "id": "art/100",
+     "path": "(2)",
+     "quote": "A member of Parliament may, before taking the oaths referred to in clause (1) of this article, take part in the election of the Speaker.",
+     "start": 0
+    }
+   ],
+   "checks": [
+    {
+     "type": "paths",
+     "provision": "art/95",
+     "prefix": "(2)(",
+     "paths": [
+      "(2)(a)",
+      "(2)(b)",
+      "(2)(c)",
+      "(2)(d)"
+     ]
+    },
+    {
+     "type": "absentInProvision",
+     "phrase": "dissol",
+     "provision": "art/95",
+     "caseInsensitive": true
+    }
+   ]
+  },
+  {
+   "id": "national-public-tribunal-part-heard",
+   "mergedFrom": [
+    "time-02"
+   ],
+   "dimensions": [
+    "time"
+   ],
+   "weight": "minor",
+   "title": "Section 7 of the First Schedule has no express transfer rule for a part-heard National Public Tribunal case left unfinished when the Tribunal ended",
+   "kind": "historicalNote",
+   "originalKind": "gap",
+   "verdict": "weakened",
+   "verdictNote": "The textual point survives. Two parts were too strong: what is missing is an express transfer rule, not a court with power, and the comparison with the Courts Act misled, because section 115(4) to (11) came from Act 620 of 2002.",
+   "statement": "Section 7 of the First Schedule has no express transfer rule for a case that was part heard before the National Public Tribunal when the Constitution came into force and still unfinished when the Tribunal ended, at the latest six months later. Subsection (1) lets such a case be continued before the Tribunal, subsection (3) ends the Tribunal, and subsection (4) transfers only the other pending cases. The general jurisdiction of the courts (articles 125(5) and 140(1)) probably filled the space, though whether part-heard evidence could be carried over is open. This is a historical drafting omission in a spent provision; no affected case is known.",
+   "tier": "T1",
+   "tierNote": "T1 for the case analysis in the model of subsections (1), (3) and (4): the part-heard unfinished case is the only one of the four kinds with no forum named by the section. T2 for the quotations. The model is our reading of the three subsections. T4 for what the courts could do under their general jurisdiction.",
+   "exactRule": true,
+   "lean": [
+    "Tribunal.part_heard_unfinished_has_no_forum",
+    "Tribunal.only_that_case_is_uncovered"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Was any case caught, and could part-heard evidence be carried over to another court?",
+   "bestCounterargument": "The Chief Justice's administrative power over the courts, the High Court's general jurisdiction and Parliament's duty under section 6 of the Schedule were enough to rehouse any such case, and a court would read subsection (4) purposively to cover it. It may never have arisen, and it cannot arise again.",
+   "provisions": [
+    {
+     "id": "sch1/7",
+     "path": "(1)",
+     "quote": "All cases partly heard before any of the following Public Tribunals immediately before the coming into force of this Constitution, may be continued and completed before that public tribunal-",
+     "start": 0
+    },
+    {
+     "id": "sch1/7",
+     "path": "(1)(a)",
+     "quote": "the National Public Tribunal;",
+     "start": 0
+    },
+    {
+     "id": "sch1/7",
+     "path": "(3)",
+     "quote": "The National Public Tribunal shall cease to exist upon completion of the partly heard cases referred to in subsection (1) of this section, or within six months after the coming into force of this Constitution, whichever is earlier.",
+     "start": 0
+    },
+    {
+     "id": "sch1/7",
+     "path": "(4)",
+     "quote": "All cases other than those referred to in subsection (1) of this section pending before the National Public Tribunal",
+     "start": 0
+    }
+   ],
+   "related": {
+    "statutes": [
+     "Act 459 section 115(2) and (3) (saved copies)"
+    ]
+   }
+  },
+  {
+   "id": "media-commission-list-and",
+   "mergedFrom": [
+    "time-04"
+   ],
+   "dimensions": [
+    "time"
+   ],
+   "weight": "minor",
+   "title": "Act 527 added three bodies to article 166(1)(a) after the item that ends in 'and'",
+   "kind": "draftingSlip",
+   "originalKind": "draftingSlip",
+   "verdict": "confirmed",
+   "verdictNote": "Checked against the page image of Act 527 and the saved copies. A true slip with no effect on meaning, to be shown at the lowest severity.",
+   "statement": "Act 527 added sub-paragraphs (ix) to (xi) to article 166(1)(a) without moving the '; and' that ends sub-paragraph (vii), so the 'and' is no longer before the last item. This is a cosmetic slip only: membership still adds up to eighteen (eleven bodies with one representative each, two, two and three) and the meaning is not affected. The Gazette print has not been checked, and the full stop after (xi) in the corpus comes from consolidated copies; the Act as printed supplies none.",
+   "tier": "T1",
+   "tierNote": "T1 for the corpus facts: sub-paragraph (vii) ends in '; and', it is the seventh of eleven, and the membership adds up to eighteen. T2 for the Act 527 record. The Gazette print has not been seen.",
+   "exactRule": true,
+   "lean": [
+    "MediaCommission.article_166_units",
+    "MediaCommission.and_stands_at_seventh_of_eleven",
+    "MediaCommission.membership_adds_up"
+   ],
+   "needsLawyer": false,
+   "bestCounterargument": "Punctuation and a misplaced 'and' in a list of nominating bodies change nothing; every item is plainly cumulative because the clause fixes the total at eighteen. No copy consulted is proven to be the Gazette print, so the exact punctuation is a transcription question.",
+   "provisions": [
+    {
+     "id": "art/166",
+     "path": "(1)(a)(vii)",
+     "quote": "the Ghana Advertising Association and the Institute of Public Relations of Ghana; and",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(a)(viii)",
+     "quote": "the Ghana National Association of Teachers;",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(a)(xi)",
+     "quote": "the Association of Private Broadcasters.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)",
+     "quote": "which shall consist of eighteen members as follows-",
+     "start": 173
+    }
+   ],
+   "checks": [
+    {
+     "type": "paths",
+     "provision": "art/166",
+     "prefix": "(1)(a)(",
+     "paths": [
+      "(1)(a)(i)",
+      "(1)(a)(ii)",
+      "(1)(a)(iii)",
+      "(1)(a)(iv)",
+      "(1)(a)(v)",
+      "(1)(a)(vi)",
+      "(1)(a)(vii)",
+      "(1)(a)(viii)",
+      "(1)(a)(ix)",
+      "(1)(a)(x)",
+      "(1)(a)(xi)"
+     ]
+    }
+   ],
+   "related": {
+    "amendments": [
+     "Act 527 section 5 (data/amendments/enacted.json)"
+    ]
+   }
+  },
+  {
+   "id": "leases-1969-ended",
+   "mergedFrom": [
+    "numbers-1969-leases-ended",
+    "time-03"
+   ],
+   "dimensions": [
+    "numbers",
+    "time"
+   ],
+   "weight": "minor",
+   "title": "The fifty-year terms counted from 22 August 1969 in article 266(3) and (5) ended in August 2019",
+   "kind": "dateNote",
+   "originalKind": "spentText",
+   "verdict": "confirmed",
+   "verdicts": [
+    {
+     "id": "numbers-1969-leases-ended",
+     "verdict": "confirmed",
+     "needsLawyer": false
+    },
+    {
+     "id": "time-03",
+     "verdict": "weakened",
+     "needsLawyer": true
+    }
+   ],
+   "verdictNote": "Two reviewers reported this. Both accept the arithmetic and neither calls it a fault. One draft said clause (5) was silent on the reversion and that a reader might think a deemed lease is still running; the first is answered by the Land Act, 2020 and the second was speculation, so both were removed.",
+   "statement": "Date note, not a fault. The fifty-year terms created by article 266(3) and (5) began on 22 August 1969 and ran out in August 2019 (a lawyer should confirm whether the last day was 21 or 22 August). Only the fifty-year terms are spent. The clauses still matter as a source of title: under clause (3) the freehold reversion is vested in the President in trust for the people of Ghana, and section 10(8) of the Land Act, 2020 (Act 1036) vests the reversion of the cut-down leases in the lessor. Any new lease to a non-citizen falls under clause (4). Whether any particular interest was renewed is a matter of fact outside this project.",
+   "tier": "T1",
+   "tierNote": "T1 for the date arithmetic. T2 for the quotations and the saved copy of Act 1036. Whether the last day was 21 or 22 August 2019 is T4.",
+   "exactRule": true,
+   "lean": [
+    "Leases.fifty_years_from_1969",
+    "Leases.term_over_from_22_august_2019"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Was the last day of the fifty-year term 21 or 22 August 2019?",
+   "bestCounterargument": "This is not a fault: the clauses did what they were meant to do and still explain who owns the reversion. New leases of up to fifty years are possible under clause (4), and land legislation deals with renewal and compensation.",
+   "provisions": [
+    {
+     "id": "art/266",
+     "path": "(3)",
+     "quote": "deemed to be a leasehold interest for a period of fifty years at a peppercorn rent commencing from the twenty-second day of August 1969",
+     "start": 180
+    },
+    {
+     "id": "art/266",
+     "path": "(5)",
+     "quote": "deemed to be an interest or right subsisting for a period of fifty years commencing from the twenty-second day of August 1969",
+     "start": 254
+    }
+   ],
+   "related": {
+    "statutes": [
+     "Act 1036 section 10(3) to (8) (saved copy)"
+    ]
+   }
+  },
+  {
+   "id": "start-up-deadlines-passed",
+   "mergedFrom": [
+    "numbers-first-deadlines-passed",
+    "time-05"
+   ],
+   "dimensions": [
+    "numbers",
+    "time"
+   ],
+   "weight": "minor",
+   "title": "The start-up time limits counted from 1993 have all passed",
+   "kind": "dateNote",
+   "originalKind": "spentText",
+   "verdict": "weakened",
+   "verdicts": [
+    {
+     "id": "numbers-first-deadlines-passed",
+     "verdict": "weakened",
+     "needsLawyer": false
+    },
+    {
+     "id": "time-05",
+     "verdict": "weakened",
+     "needsLawyer": true
+    }
+   ],
+   "verdictNote": "Two reviewers reported this. Both drafts were corrected: what is spent differs from provision to provision, the 'in force' label is a field in the project's data and not a fault in the Constitution, section 19 of the First Schedule sets no deadline, and article 286(1)(a) is still live through its second limb.",
+   "statement": "Reader's note, not a fault. These periods run from the coming into force of the Constitution, the first meeting of Parliament or the first President's assumption of office. The Constitution came into force on 7 January 1993 according to an editorial note in the saved Revised Edition print of PNDCL 326; the Gazette was not checked. Counting from that date, the limits ended on 14 January 1993 (First Schedule section 2(3)), 7 April 1993 (first limb of article 286(1)(a)), 7 July 1993 (sections 5, 6, 7(3) and 9) and 7 January 1994 (section 30). The date of Parliament's first meeting is not in the project data, but it fell in 1993, because the saved copies of Acts 449, 452 and 456 print assent on 6 July 1993. The six-month periods in articles 166, 216, 231 and 269 therefore ended in 1994 at the latest, and the two periods in article 38(2) by 1995 and 2005. What is spent differs. In articles 166, 216, 231 and 269 only the time limit has passed and the duty to have the bodies continues. Article 38(2) and sections 6 and 9 of the First Schedule were one-off duties. Sections 5 and 7(3) fixed the end of the Public Tribunals Board and the National Public Tribunal. Section 30 was a power that lapsed after twelve months. Article 286(1)(a) still applies to people taking office. Keeping such text is normal and things done under it remain valid. This note does not say whether each deadline was met; whether any duty under article 38(2) survives its dates is a question for a lawyer. The project's data marks every unit as in force, and any 'spent' label would be editorial with no legal effect. Removing words from articles 216, 231 and 286 would need a referendum, because they are entrenched.",
+   "tier": "T1",
+   "tierNote": "T1 for the date arithmetic, given 7 January 1993 as the commencement date and a first meeting of Parliament in 1993. Those two facts are T3 at best: they come from saved unofficial copies, not from the Gazette. T2 for the quotations. Whether a duty survives its date is T4.",
+   "exactRule": true,
+   "lean": [
+    "Deadlines.from_commencement",
+    "Deadlines.from_first_meeting_in_1993",
+    "Deadlines.all_before_2006",
+    "Deadlines.tidying_routes"
+   ],
+   "needsLawyer": true,
+   "lawyerQuestion": "Does any duty under article 38(2) survive the passing of its dates?",
+   "bestCounterargument": "Expired time limits in founding provisions are normal and harmless. They still record that the bodies were mandatory from the start, the passing of a deadline does not end the duty, and several of these provisions still support the validity of things done in 1993.",
+   "provisions": [
+    {
+     "id": "art/38",
+     "path": "(2)",
+     "quote": "within two years after Parliament first meets after the coming into force of this Constitution, draw up a programme for implementation within the following ten years",
+     "start": 22
+    },
+    {
+     "id": "art/166",
+     "path": "(1)",
+     "quote": "within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 48
+    },
+    {
+     "id": "art/216",
+     "path": "",
+     "quote": "within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 48
+    },
+    {
+     "id": "art/231",
+     "path": "",
+     "quote": "within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 48
+    },
+    {
+     "id": "art/269",
+     "path": "(1)",
+     "quote": "within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 131
+    },
+    {
+     "id": "art/286",
+     "path": "(1)(a)",
+     "quote": "within three months after the coming into force of this Constitution or before taking office, as the case may be,",
+     "start": 0
+    },
+    {
+     "id": "sch1/1",
+     "path": "(2)",
+     "quote": "shall assume office as President on the date of the coming into force of this Constitution",
+     "start": 60
+    },
+    {
+     "id": "sch1/2",
+     "path": "(3)",
+     "quote": "not later than seven days after the coming into force of this Constitution",
+     "start": 191
+    },
+    {
+     "id": "sch1/5",
+     "path": "",
+     "quote": "within six months after the coming into force of this Constitution",
+     "start": 48
+    },
+    {
+     "id": "sch1/6",
+     "path": "",
+     "quote": "within six months after the coming into force of this Constitution",
+     "start": 18
+    },
+    {
+     "id": "sch1/7",
+     "path": "(3)",
+     "quote": "within six months after the coming into force of this Constitution, whichever is earlier",
+     "start": 142
+    },
+    {
+     "id": "sch1/9",
+     "path": "",
+     "quote": "within six months after the assumption of office of the President",
+     "start": 62
+    },
+    {
+     "id": "sch1/30",
+     "path": "",
+     "quote": "within twelve months after assuming office as President",
+     "start": 61
+    }
+   ],
+   "related": {
+    "data": [
+     "data/consistency/status_proposals.json (61 status proposals, all T4)"
+    ],
+    "statutes": [
+     "PNDCL 326, editorial note in the Revised Edition print (saved copy)",
+     "Acts 449, 452 and 456, date of assent as printed in the saved copies"
+    ]
+   }
+  },
+  {
+   "id": "subject-to-this-article-alone",
+   "mergedFrom": [
+    "review-subject-to-this-article-alone"
+   ],
+   "dimensions": [
+    "overrides"
+   ],
+   "weight": "minor",
+   "title": "Articles 148 and 213 are each one sentence made subject to \"the provisions of this article\"",
+   "kind": "wordingDifference",
+   "originalKind": "draftingSlip",
+   "verdict": "confirmed",
+   "verdictNote": "Reported by the review of this stage, not by one of the five sweeps, and then checked against the corpus and tested for a reading that resolves it. A search of the corpus found the phrase in exactly two provisions that have a single unit. A second, separate check on 28 December 2026 confirmed it (data/proofread/findings-check.json).",
+   "statement": "Articles 148 and 213 each consist of one sentence, and each makes that sentence \"subject to the provisions of this article\". There is no other provision in either article for the words to point to. This is a note on wording with no legal effect suggested. The Gazette print has not been seen, so it is a statement about our text. The printed scan has the same words.",
+   "tier": "T2",
+   "tierNote": "T2: the search is repeated in tests/test_consistency.py.",
+   "exactRule": false,
+   "lean": [],
+   "needsLawyer": false,
+   "bestCounterargument": "The words are a common form and do no harm. The rest of each sentence works without them.",
+   "provisions": [
+    {
+     "id": "art/148",
+     "path": "",
+     "quote": "Subject to the provisions of this article, the power to appoint persons to hold or to act in a judicial office",
+     "start": 0
+    },
+    {
+     "id": "art/213",
+     "path": "",
+     "quote": "subject to the provisions of this article",
+     "start": 54
+    }
+   ],
+   "checks": [
+    {
+     "type": "singleUnitProvisions",
+     "phrase": "the provisions of this article",
+     "provisions": [
+      "art/148",
+      "art/213"
+     ]
+    }
+   ]
+  }
+ ],
+ "refuted": [
+  {
+   "id": "supreme-court-panel-exception",
+   "mergedFrom": [
+    "numbers-supreme-court-panel-exception",
+    "overrides-128-2-exception-names-wrong-article"
+   ],
+   "dimensions": [
+    "numbers",
+    "overrides"
+   ],
+   "title": "Claim: article 128(2) names the wrong exception, because article 133 raises the number of Justices and article 134 lowers it",
+   "originalKind": "draftingSlip",
+   "verdict": "refuted",
+   "verdicts": [
+    {
+     "id": "numbers-supreme-court-panel-exception",
+     "verdict": "weakened",
+     "needsLawyer": false
+    },
+    {
+     "id": "overrides-128-2-exception-names-wrong-article",
+     "verdict": "refuted",
+     "needsLawyer": false
+    }
+   ],
+   "reason": "Two reviewers reported this and the two verifiers differed: one would keep a low-priority cross-reference note, the other refuted it. The refutation answers the point the first verifier left standing, so the stricter verdict is used. Article 128(2) does more than set a floor: it says five Justices are enough to make the Court duly constituted. Without an exception, a five-Justice review bench would be duly constituted under article 128(2) but not under article 133(2), which requires seven. The reference to article 133 therefore does real work and is the right article to name. Article 134 is a self-contained special rule for powers 'not involving the decision of the cause or matter' and itself states how the Court is constituted to reconsider a single Justice's order. The Court of Appeal follows the same pattern: article 136(2) names no exception, yet article 138 lets a single Justice exercise its powers. No saved case concerns article 134 and Act 527 did not touch these articles.",
+   "residualNote": "Reading note only: article 128(2) makes five Justices sufficient, article 133(2) raises that to seven for reviews, and article 134 separately provides for one Justice, and a three-Justice bench, in matters that do not decide the case. The three provisions fit together. Article 134 is not named in article 128(2); that is a cross-reference not included, not a fault.",
+   "lean": [
+    "Positive.exception_for_reviews_has_work",
+    "Positive.article_134_needs_a_special_reading"
+   ],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/128",
+     "path": "(2)",
+     "quote": "The Supreme Court shall be duly constituted for its work by not less than five Supreme Court Justices except as otherwise provided in article 133 of this Constitution.",
+     "start": 0
+    },
+    {
+     "id": "art/133",
+     "path": "(2)",
+     "quote": "shall be constituted by not less than seven Justices of the Supreme Court",
+     "start": 68
+    },
+    {
+     "id": "art/134",
+     "path": "",
+     "quote": "A single Justice of the Supreme Court may exercise power vested in the Supreme Court not involving the decision of the cause or matter before the Supreme Court",
+     "start": 0
+    },
+    {
+     "id": "art/134",
+     "path": "(a)",
+     "quote": "determined by the Supreme Court constituted by three Justices of the Supreme Court",
+     "start": 168
+    },
+    {
+     "id": "art/134",
+     "path": "(b)",
+     "quote": "may be varied, discharged or reversed by the Supreme Court, constituted by three Justices of the Supreme Court",
+     "start": 84
+    }
+   ]
+  },
+  {
+   "id": "repeat-poll-overrun",
+   "mergedFrom": [
+    "numbers-repeat-poll-overrun"
+   ],
+   "dimensions": [
+    "numbers"
+   ],
+   "title": "Claim: repeat presidential polls can run past the fixed end of the President's term with nothing to cover the interval",
+   "originalKind": "gap",
+   "verdict": "refuted",
+   "reason": "The dates are right (for a first poll on 7 December the outer dates are 28 December and 18 January) but this is not a gap. The twenty-one days are maximums and the Electoral Commission fixes the dates under article 63(2), with up to four months available. A third poll arises only on an exact tie, and then only if every period is used in full. Article 63(2)(b) requires an election within three months once the office is vacant. So the overrun is avoidable, and a vacancy has its own rule. Who would act in between is a separate point on which this refutation does not rest: the probable reading (T4) is that article 60(11) has the Speaker act, but that clause speaks of the President and the Vice-President being 'unable to perform' the functions, and whether an expired term is such a case is for a lawyer. Parliament's term ends at about the same time, so see also speaker-tenure-dissolution.",
+   "residualNote": "Polls repeated under article 63(6) or (8) have no end date tied to the term. If the term ended first, article 60(11) probably has the Speaker act until a new President assumes office, but the text does not say in terms that an expired term is covered.",
+   "lean": [],
+   "needsLawyer": true,
+   "lawyerQuestion": "Does article 60(11) apply when the President's term has expired and no successor has been elected?",
+   "provisions": [
+    {
+     "id": "art/63",
+     "path": "(2)(a)",
+     "quote": "not earlier than four months nor later than one month before his term of office expires",
+     "start": 32
+    },
+    {
+     "id": "art/63",
+     "path": "(4)",
+     "quote": "a second election shall be held within twenty-one days after the previous election",
+     "start": 167
+    },
+    {
+     "id": "art/63",
+     "path": "(8)",
+     "quote": "another election shall be held within twenty-one days after the election at which the two candidates shall be the only candidates and the same process shall, subject to any withdrawal, be continued until a President is elected",
+     "start": 170
+    },
+    {
+     "id": "art/66",
+     "path": "(3)(a)",
+     "quote": "on the expiration of the period specified in clause (1) of this article",
+     "start": 0
+    },
+    {
+     "id": "art/60",
+     "path": "(11)",
+     "quote": "unable to perform the functions of the President",
+     "start": 52
+    },
+    {
+     "id": "art/63",
+     "path": "(2)(b)",
+     "quote": "within three months after the office of President becomes vacant",
+     "start": 19
+    }
+   ],
+   "related": {
+    "findings": [
+     "speaker-tenure-dissolution",
+     "vice-president-vacancy"
+    ]
+   }
+  },
+  {
+   "id": "public-corporation-service",
+   "mergedFrom": [
+    "definitions-public-corporation-service"
+   ],
+   "dimensions": [
+    "definitions"
+   ],
+   "title": "Claim: commercial state corporations fall inside \"public service\" in article 295 but outside the public corporations of article 190, leaving an ambiguity",
+   "originalKind": "ambiguity",
+   "verdict": "refuted",
+   "reason": "This is a designed difference between two different expressions, not an ambiguity. Article 190 lists 'The Public Services of Ghana' (institutions, and the list only 'shall include'), and article 190(4) says in terms that its narrow meaning of \"public corporation\" is for the purposes of that article. Article 295(1) defines a different term, \"public service\", for the whole Constitution unless the context otherwise requires. Article 199 uses the article 295 term, so the default rule answers the question: service with any public corporation is public service. A self-limited special definition does not clash with a general one. The side point that article 190(4) defines the term by using it is also wrong in substance: the inner \"public corporation\" takes the general meaning and clause (4) narrows it. No saved case or statute shows a dispute.",
+   "lean": [],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/190",
+     "path": "(1)(b)",
+     "quote": "public corporations other than those set up as commercial ventures",
+     "start": 0
+    },
+    {
+     "id": "art/190",
+     "path": "(4)",
+     "quote": "\"public corporation\" means a public corporation established in accordance with article 192 of this Constitution other than one set up as a commercial venture",
+     "start": 33
+    },
+    {
+     "id": "art/295",
+     "path": "(1)[public corporation]",
+     "quote": "established by an Act of Parliament or set up out of funds provided by Parliament or other public funds",
+     "start": 70
+    },
+    {
+     "id": "art/295",
+     "path": "(1)[public service]",
+     "quote": "and service with a public corporation",
+     "start": 196
+    },
+    {
+     "id": "art/199",
+     "path": "(1)",
+     "quote": "A public officer shall, except as otherwise provided in this Constitution, retire from the public service on attaining the age of sixty years.",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "media-boards-two-appointers",
+   "mergedFrom": [
+    "powers-media-boards-two-appointers"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "title": "Claim: articles 70(1)(d)(iii) and 168 contradict each other on who appoints the boards of state-owned media corporations",
+   "originalKind": "contradiction",
+   "verdict": "refuted",
+   "reason": "A plain case of a special rule beating a general one. Article 70(1)(d)(iii) covers the governing bodies of public corporations as a class. Article 168 covers only those managing the state-owned media, gives the power to the National Media Commission, and serves article 167(c). Reading article 70 to cover the same boards would leave article 168 with no work to do; reading article 168 as the exception leaves both working. Parliament read it this way in the National Media Commission Act, 1993 (Act 449), as saved. The Supreme Court is also reported to have decided the point in 2000; that judgment was seen only in search results and summaries, and the refutation does not depend on it. The missing 'subject to' is a point of drafting style, not a contradiction.",
+   "residualNote": "Background to crc-250 only: the Government's proposal that the President appoint these boards would need article 168 to be amended.",
+   "lean": [],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "quote": "The President shall, acting in consultation with the Council of State, appoint-",
+     "start": 0
+    },
+    {
+     "id": "art/70",
+     "path": "(1)(d)",
+     "quote": "the Chairmen and other members of-",
+     "start": 0
+    },
+    {
+     "id": "art/70",
+     "path": "(1)(d)(iii)",
+     "quote": "the governing bodies of public corporations;",
+     "start": 0
+    },
+    {
+     "id": "art/168",
+     "path": "",
+     "quote": "The Commission shall appoint the chairmen and other members of the governing bodies of public corporations managing the state-owned media in consultation with the President.",
+     "start": 0
+    }
+   ],
+   "caseLeads": [
+    "nmc-v-ag-2000"
+   ]
+  },
+  {
+   "id": "dacf-administrator-two-procedures",
+   "mergedFrom": [
+    "powers-dacf-administrator-two-procedures"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "title": "Claim: articles 70(1)(c) and 252(4) leave it open how the District Assemblies Common Fund Administrator is appointed",
+   "originalKind": "ambiguity",
+   "verdict": "refuted",
+   "reason": "Ordinary interpretation resolves it. The two conditions are compatible: the President consults the Council of State (article 70(1)(c)) and obtains Parliament's approval (article 252(4)). Neither provision says its step is sufficient. Parliament has twice enacted the cumulative reading, in section 3 of the District Assemblies Common Fund Act, 1993 (Act 455) and in section 127(1) of the Local Governance Act, 2016 (Act 936), both as saved. The draft's claim that no other article 70(1) appointment has a second provision with a different condition was also wrong on the project's own data: article 168 does this for the boards of state-owned media corporations.",
+   "residualNote": "Cross-reference note only: the rule for this appointment is split between two articles and is cumulative.",
+   "lean": [],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "quote": "The President shall, acting in consultation with the Council of State, appoint-",
+     "start": 0
+    },
+    {
+     "id": "art/70",
+     "path": "(1)(c)",
+     "quote": "the District Assemblies Common Fund Administrator;",
+     "start": 0
+    },
+    {
+     "id": "art/252",
+     "path": "(4)",
+     "quote": "There shall be appointed by the President with the approval of Parliament, a District Assemblies Common Fund Administrator.",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "armed-forces-appointments-clause-4",
+   "mergedFrom": [
+    "overrides-212-4-subject-to-omits-clause-1"
+   ],
+   "dimensions": [
+    "overrides"
+   ],
+   "title": "Claim: article 212(4), being subject only to clause (3), on its face covers the Chief of Defence Staff and the Service Chiefs",
+   "originalKind": "draftingSlip",
+   "verdict": "refuted",
+   "reason": "The wording is accurate and is the same in the government-print, OSP, ICLA and FAOLEX copies, but ordinary interpretation resolves the point. Clause (1) deals by name with the Chief of Defence Staff and the Service Chiefs; clause (4) is the general rule for offices in the Armed Forces. Within one article the specific clause governs the named offices. The omission of clause (1) signals nothing, because clause (4) also does not mention clause (2), which covers command appointments. 'Subject to clause (3)' can sensibly mean that appointment to an office does not replace the need for a commission. The suggested result depends on the reading a court would be least likely to adopt. The different wording in articles 202(3) and 207(3) is a difference in style and does not prove a slip.",
+   "residualNote": "Reading note only: article 212(1) governs the Chief of Defence Staff and Service Chiefs, and article 212(4) governs other Armed Forces offices. This has no evident legal effect.",
+   "lean": [],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/212",
+     "path": "(4)",
+     "quote": "Subject to clause (3) of this article, the power to appoint persons to hold or to act in an office in the Armed Forces shall vest in the President, acting in accordance with the advice of the Armed Forces Council.",
+     "start": 0
+    },
+    {
+     "id": "art/212",
+     "path": "(1)",
+     "quote": "The President shall, acting in consultation with the Council of State, appoint-",
+     "start": 0
+    },
+    {
+     "id": "art/212",
+     "path": "(1)(a)",
+     "quote": "the Chief of Defence Staff of the Armed Forces; and",
+     "start": 0
+    },
+    {
+     "id": "art/212",
+     "path": "(3)",
+     "quote": "The President shall, acting in accordance with the advice of the Armed Forces Council, grant commissions to officers of the Armed Forces.",
+     "start": 0
+    },
+    {
+     "id": "art/202",
+     "path": "(3)",
+     "quote": "Subject to the provisions of this Constitution, the power to appoint persons to hold or to act in an office in the Police Service shall vest in the President, acting in accordance with the advice of the Police Council.",
+     "start": 0
+    },
+    {
+     "id": "art/211",
+     "path": "(c)",
+     "quote": "the Chief of Defence Staff, the Service Chiefs and a senior Warrant Officer",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "first-appointments-before-acts",
+   "mergedFrom": [
+    "time-01"
+   ],
+   "dimensions": [
+    "time"
+   ],
+   "title": "Claim: the limit for first appointments in First Schedule section 9 leaves no time after the limit for the Acts that create the bodies",
+   "originalKind": "gap",
+   "verdict": "refuted",
+   "reason": "The date arithmetic is right (the President assumed office at commencement, so Parliament's first meeting cannot be earlier), but it does not show a gap. Both periods are outer limits ('within six months'), so both can be met: read together, they require Parliament to create the bodies early enough for the appointments to follow. Article 299 gives section 9 priority if there is any tension. The draft also missed First Schedule section 11, which keeps the Ombudsman's office in place until the President appoints the Commissioner for Human Rights and Administrative Justice and his Deputies. That the saved copies of Acts 449, 452 and 456 print assent on 6 July 1993, one day before the section 9 limit, is history about performance and not a fault in the text.",
+   "residualNote": "Historical note only: section 9 of the First Schedule set 7 July 1993 as the limit for certain first appointments, and the saved copies of Acts 449, 452 and 456 print assent on 6 July 1993.",
+   "lean": [
+    "Positive.first_appointment_limits_compatible"
+   ],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "sch1/9",
+     "path": "",
+     "quote": "The first appointments to the following offices shall be made within six months after the assumption of office of the President-",
+     "start": 0
+    },
+    {
+     "id": "sch1/9",
+     "path": "(a)",
+     "quote": "the Commissioner for Human Rights and Administrative Justice and his Deputies;",
+     "start": 0
+    },
+    {
+     "id": "sch1/9",
+     "path": "(d)(ii)",
+     "quote": "the National Media Commission; and",
+     "start": 0
+    },
+    {
+     "id": "sch1/9",
+     "path": "(d)(iii)",
+     "quote": "the National Commission for Civic Education.",
+     "start": 0
+    },
+    {
+     "id": "sch1/1",
+     "path": "(2)",
+     "quote": "shall assume office as President on the date of the coming into force of this Constitution",
+     "start": 60
+    },
+    {
+     "id": "art/216",
+     "path": "",
+     "quote": "There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 0
+    },
+    {
+     "id": "art/166",
+     "path": "(1)",
+     "quote": "There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 0
+    },
+    {
+     "id": "art/231",
+     "path": "",
+     "quote": "There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "chieftaincy-appeals-leave",
+   "mergedFrom": [
+    "review-chieftaincy-appeals-leave"
+   ],
+   "dimensions": [
+    "powers"
+   ],
+   "title": "Claim: articles 131(4) and 273(6) give opposite rules on leave to appeal from the Judicial Committee of the National House of Chiefs",
+   "originalKind": "lackOfFit",
+   "verdict": "refuted",
+   "reason": "Article 131(4) says that an appeal from a decision of the Judicial Committee lies to the Supreme Court with leave. Article 273(6) says that it lies as of right in a matter dealt with under article 273(5), the Committee's original jurisdiction. Neither mentions the other, and read alone the two differ on such a case. Ordinary reading resolves it: article 273(6) is the special rule for original jurisdiction, and article 131(4) governs the rest, which is what article 273(1) says for appellate jurisdiction. Parliament enacted the same split in the Chieftaincy Act, 2008 (Act 759), section 24 (saved unofficial copy): an appeal from original jurisdiction lies without a mention of leave, and an appeal from appellate jurisdiction lies with leave. The refutation rests on the constitutional text; Act 759 only supports it. A second, separate check upheld it.",
+   "residualNote": "Wording note only: article 131(4) has no words such as 'subject to article 273(6)', so a reader of article 131 alone would miss the appeal as of right.",
+   "lean": [],
+   "needsLawyer": false,
+   "provisions": [
+    {
+     "id": "art/131",
+     "path": "(4)",
+     "quote": "An appeal from a decision of the Judicial Committee of the National House of Chiefs shall lie to the Supreme Court with the leave of that Judicial Committee or the Supreme Court.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/273",
+     "path": "(6)",
+     "quote": "An appeal shall lie as of right in respect of any cause or matter dealt with by a Judicial Committee of the National House of Chiefs under clause (5) of this article to the Supreme Court.",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/273",
+     "path": "(1)",
+     "quote": "from which appellate jurisdiction there shall be an appeal to the Supreme Court, with the leave of the National House of Chiefs, or the Supreme Court",
+     "start": 179
+    }
+   ],
+   "related": {
+    "statutes": [
+     "Act 759 section 24 (saved copy)"
+    ]
+   }
+  }
+ ],
+ "positiveResults": [
+  {
+   "id": "media-commission-total",
+   "title": "The membership listed in article 166(1) adds up to the stated eighteen",
+   "statement": "Article 166(1) says the National Media Commission has eighteen members. Paragraph (a) has eleven sub-paragraphs with one representative each, paragraph (b) gives two, paragraph (c) two and paragraph (d) three: 11 + 2 + 2 + 3 = 18. The count takes one representative for each sub-paragraph of (a), including those that name more than one body. This is the only listed membership in the Constitution that states a total.",
+   "tier": "T1",
+   "tierNote": "T1 for the number of sub-paragraphs in the corpus and the sum. The numbers 1, 2, 2, 3 and 18 are typed from the quoted words; Lean does not read number words. That no other listed membership states a total rests on the reviewer's reading of the number sweep (T2).",
+   "lean": [
+    "MediaCommission.article_166_units",
+    "MediaCommission.membership_adds_up"
+   ],
+   "provisions": [
+    {
+     "id": "art/166",
+     "path": "(1)",
+     "quote": "which shall consist of eighteen members as follows-",
+     "start": 173
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(a)",
+     "quote": "one representative each nominated by",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(b)",
+     "quote": "two representatives nominated by the Ghana Journalists Association;",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(c)",
+     "quote": "two persons appointed by the President; and",
+     "start": 0,
+     "whole": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)(d)",
+     "quote": "three persons nominated by Parliament.",
+     "start": 0,
+     "whole": true
+    }
+   ]
+  },
+  {
+   "id": "stool-land-shares",
+   "title": "The three shares of stool land revenue in article 267(6) add up to one hundred per cent",
+   "statement": "After ten per cent goes to the Administrator of Stool Lands, article 267(6) divides the remaining revenue into twenty-five, twenty and fifty-five per cent: 25 + 20 + 55 = 100, so nothing is left over and nothing is promised twice.",
+   "tier": "T1",
+   "tierNote": "T1 for the sum. The numbers are typed from the quoted words; Lean does not read number words.",
+   "lean": [
+    "Positive.stool_land_shares"
+   ],
+   "provisions": [
+    {
+     "id": "art/267",
+     "path": "(6)",
+     "quote": "Ten per cent of the revenue accruing from stool lands",
+     "start": 0
+    },
+    {
+     "id": "art/267",
+     "path": "(6)",
+     "quote": "the remaining revenue shall be disbursed in the following proportions-",
+     "start": 156
+    },
+    {
+     "id": "art/267",
+     "path": "(6)(a)",
+     "quote": "twenty-five percent to the stool",
+     "start": 0
+    },
+    {
+     "id": "art/267",
+     "path": "(6)(b)",
+     "quote": "twenty percent to the traditional authority",
+     "start": 0
+    },
+    {
+     "id": "art/267",
+     "path": "(6)(c)",
+     "quote": "fifty-five percent to the District Assembly",
+     "start": 0
+    }
+   ]
+  },
+  {
+   "id": "supreme-court-panels-fit",
+   "title": "If article 134 is read as a special rule, articles 128(2), 133(2) and 134 fit together",
+   "statement": "Under article 128(2) a bench of five or six Justices is enough for the Court's work. Such a bench would not satisfy article 133(2), which requires seven for a review, so the exception that article 128(2) makes for article 133 changes the answer for benches of five and six. Applied literally to everything but reviews, article 128(2) would exclude the benches of one and three Justices in article 134. Read as the special rule for matters that do not decide the case, article 134 governs those benches and the three provisions fit together. That is the ordinary reading; it is not proved.",
+   "tier": "T4",
+   "tierNote": "T1 only for two points: benches of five and six are where the exception for article 133 matters, and article 128(2) read literally would exclude the two benches of article 134. That article 134 is a special rule is interpretation (T4).",
+   "lean": [
+    "Positive.exception_for_reviews_has_work",
+    "Positive.article_134_needs_a_special_reading"
+   ],
+   "fromRefuted": "supreme-court-panel-exception",
+   "provisions": []
+  },
+  {
+   "id": "first-appointment-limits-compatible",
+   "title": "The six-month limits for creating three bodies and for first appointments to them can both be met",
+   "statement": "The limit for first appointments runs from the President's assumption of office, which was the commencement date; the limit for the Acts runs from Parliament's first meeting, which cannot be earlier. So the appointment limit is never later than the limit for the Acts, but an Act passed and appointments made within six months of commencement satisfy both.",
+   "tier": "T1",
+   "tierNote": "T1 for the month arithmetic in the model. Whether the appointments were in fact made in time is not in the project data.",
+   "lean": [
+    "Positive.first_appointment_limits_compatible"
+   ],
+   "fromRefuted": "first-appointments-before-acts",
+   "provisions": []
+  },
+  {
+   "id": "override-priorities-no-loop",
+   "title": "The 47 priorities that name a specific provision form no loop",
+   "statement": "The sweep of 'notwithstanding', 'subject to', 'except as provided', 'without prejudice' and 'nothing in' found 207 occurrences in 193 units. The clauses that name specific provisions give 47 priority edges, and those edges form no loop at the level of units or of articles. The result does not reach priorities stated in general terms, and there is one place where these run both ways. Article 299 gives the First Schedule effect 'notwithstanding anything to the contrary in this Constitution', while section 32(1) and (3) of the Schedule give way to articles 257 and 258, and sections 18(2), 22(2) and 24 are 'subject to this Constitution'. The specific words of those sections ordinarily settle it. All eight units that claim priority over the whole Constitution sit in article 299 or the First Schedule, and no unit of the main body claims priority over a Schedule section.",
+   "tier": "T1",
+   "tierNote": "T1 for the absence of a loop among the 47 recorded edges, between units and between whole provisions: Lean checks a rank that falls along every edge. T2 for the edges themselves, which come from data/consistency/overrides.json; roles and scopes in that file were set by pattern and then read by hand. Implied overrides that use none of the five phrases are not covered. That the specific words of sections 18(2), 22(2), 24 and 32 prevail over the general words of article 299 is the ordinary reading (T4).",
+   "lean": [
+    "Positive.no_loop_of_ranked",
+    "Positive.override_priorities_no_loop"
+   ],
+   "data": "data/consistency/overrides.json",
+   "provisions": [
+    {
+     "id": "art/299",
+     "path": "",
+     "quote": "shall have effect notwithstanding anything to the contrary in this Constitution",
+     "start": 81
+    },
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "quote": "Subject to the provisions of articles 257 and 258 of this Constitution",
+     "start": 0
+    },
+    {
+     "id": "sch1/18",
+     "path": "(2)",
+     "quote": "Subject to this Constitution",
+     "start": 0
+    },
+    {
+     "id": "sch1/22",
+     "path": "(2)",
+     "quote": "Subject to this Constitution",
+     "start": 0
+    },
+    {
+     "id": "sch1/24",
+     "path": "",
+     "quote": "continue in existence subject to this Constitution",
+     "start": 259
+    }
+   ]
+  }
+ ],
+ "caseLeads": [
+  {
+   "id": "agyei-twum-v-ag-2006",
+   "name": "Frank Agyei Twum v Attorney-General and Bright Akwetey",
+   "court": "Supreme Court of Ghana",
+   "reference": "Writ No. J1/7/2006, 12 July 2006; cited from recall as [2005-2006] SCGLR 732",
+   "saidToHold": "A prima facie determination is implied in article 146(6) and is made by the President in consultation with the Council of State.",
+   "seen": "A page extraction of a copy on an unofficial host (https://superlawgh.com/?p=6144), read by the verifier. The quotation, the vote and the citation were not checked against the law report.",
+   "inDataCases": false,
+   "verified": false,
+   "usedBy": [
+    "chief-justice-removal-prima-facie"
+   ]
+  },
+  {
+   "id": "nmc-v-ag-2000",
+   "name": "National Media Commission v Attorney-General",
+   "court": "Supreme Court of Ghana",
+   "reference": "26 January 2000 according to search results; cited from recall as [2000] SCGLR 1",
+   "saidToHold": "The National Media Commission, and not the Government, appoints the boards of state-owned media corporations.",
+   "seen": "Search results and news summaries only. How the Court dealt with article 70 was not confirmed.",
+   "inDataCases": false,
+   "verified": false,
+   "usedBy": [
+    "media-boards-two-appointers"
+   ]
+  },
+  {
+   "id": "mensah-v-ag-2015",
+   "name": "Mensah v Attorney-General and Another",
+   "court": "Supreme Court of Ghana",
+   "reference": "J1/4/2015, reported 3 December 2015",
+   "saidToHold": "The Speaker must take the presidential oath each time he acts under article 60(11) and (12).",
+   "seen": "Search results only. Not to be cited until the judgment is read.",
+   "inDataCases": false,
+   "verified": false,
+   "usedBy": [
+    "oath-recites-election"
+   ]
+  },
+  {
+   "id": "ayine-v-ag-2020",
+   "name": "Ayine v Attorney-General",
+   "court": "Supreme Court of Ghana",
+   "reference": "13 May 2020, said to be decided 5 to 2",
+   "saidToHold": "Whether the Special Prosecutor is a public officer bound by the retiring age in article 199.",
+   "seen": "Search results only; the judgment was not read.",
+   "inDataCases": false,
+   "verified": false,
+   "usedBy": [
+    "public-officer-chapter-only"
+   ]
+  },
+  {
+   "id": "electoral-commission-chair-removal-2019",
+   "name": null,
+   "court": "Supreme Court of Ghana",
+   "reference": "2019, case name not recorded",
+   "saidToHold": "A challenge to the removal of an Electoral Commission chairperson under article 146 was dismissed.",
+   "seen": "News reports only; the judgment was not read.",
+   "inDataCases": false,
+   "verified": false,
+   "usedBy": [
+    "electoral-commission-ordinary-members"
+   ]
+  }
+ ]
+}

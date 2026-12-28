@@ -1,0 +1,1225 @@
+{
+ "pdfPages": [
+  101,
+  110
+ ],
+ "pages": [
+  {
+   "pdfPage": 101,
+   "side": "left",
+   "printedPage": 171,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/1",
+    "sch1/2"
+   ]
+  },
+  {
+   "pdfPage": 101,
+   "side": "right",
+   "printedPage": 172,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/2",
+    "sch1/3",
+    "sch1/4",
+    "sch1/5"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 102,
+   "side": "left",
+   "printedPage": 173,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/6",
+    "sch1/7"
+   ]
+  },
+  {
+   "pdfPage": 102,
+   "side": "right",
+   "printedPage": 174,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/8"
+   ]
+  },
+  {
+   "pdfPage": 103,
+   "side": "left",
+   "printedPage": 175,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/8",
+    "sch1/9",
+    "sch1/10",
+    "sch1/11"
+   ]
+  },
+  {
+   "pdfPage": 103,
+   "side": "right",
+   "printedPage": 176,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/12",
+    "sch1/13",
+    "sch1/14",
+    "sch1/15"
+   ]
+  },
+  {
+   "pdfPage": 104,
+   "side": "left",
+   "printedPage": 177,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/16",
+    "sch1/17",
+    "sch1/18",
+    "sch1/19",
+    "sch1/20"
+   ]
+  },
+  {
+   "pdfPage": 104,
+   "side": "right",
+   "printedPage": 178,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/21",
+    "sch1/22",
+    "sch1/23",
+    "sch1/24"
+   ]
+  },
+  {
+   "pdfPage": 105,
+   "side": "left",
+   "printedPage": 179,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/25",
+    "sch1/26"
+   ]
+  },
+  {
+   "pdfPage": 105,
+   "side": "right",
+   "printedPage": 180,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/27",
+    "sch1/28",
+    "sch1/29"
+   ]
+  },
+  {
+   "pdfPage": 106,
+   "side": "left",
+   "printedPage": 181,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/30",
+    "sch1/31",
+    "sch1/32"
+   ]
+  },
+  {
+   "pdfPage": 106,
+   "side": "right",
+   "printedPage": 182,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/32",
+    "sch1/33"
+   ]
+  },
+  {
+   "pdfPage": 107,
+   "side": "left",
+   "printedPage": 183,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/34"
+   ]
+  },
+  {
+   "pdfPage": 107,
+   "side": "right",
+   "printedPage": 184,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/34",
+    "sch1/35",
+    "sch1/36"
+   ]
+  },
+  {
+   "pdfPage": 108,
+   "side": "left",
+   "printedPage": 185,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch1/36",
+    "sch1/37",
+    "sch2/oath-of-allegiance",
+    "sch2/presidential-oath"
+   ]
+  },
+  {
+   "pdfPage": 108,
+   "side": "right",
+   "printedPage": 186,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch2/presidential-oath",
+    "sch2/oath-of-the-vice-president",
+    "sch2/judicial-oath"
+   ]
+  },
+  {
+   "pdfPage": 109,
+   "side": "left",
+   "printedPage": 187,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch2/judicial-oath",
+    "sch2/oath-of-member-of-council-of-state",
+    "sch2/cabinet-oath",
+    "sch2/oath-of-minister-of-state"
+   ]
+  },
+  {
+   "pdfPage": 109,
+   "side": "right",
+   "printedPage": 188,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch2/oath-of-minister-of-state",
+    "sch2/oath-of-secrecy",
+    "sch2/official-oath"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 110,
+   "side": "left",
+   "printedPage": 189,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch2/speakers-oath",
+    "sch2/oath-of-a-member-of-parliament"
+   ]
+  },
+  {
+   "pdfPage": 110,
+   "side": "right",
+   "printedPage": 190,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "sch2/oath-of-the-auditor-general"
+   ],
+   "notes": [
+    "The print ends: \"Made this 8th day of May, 1992 / FLT.-LT. JERRY JOHN RAWLINGS / Chairman of the Provisional National Defence Council / Date of Gazette notification: 15th May, 1992.\" Our text does not hold these closing lines. The second reader confirmed the date line only."
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "sch1/2",
+   "path": "(3)",
+   "ours": "Assembly established under the Consultative Assembly Law 1991 (PNDCL. 253) or",
+   "scan": "Assembly established under the Consultative Assembly Law, 1991 (P.N.D.C.L 253) or other",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 101,
+   "printedPage": 171,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Assembly established under the Consultative Assembly Law, 1991 (P.N.D.C.L 253) or other"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/2",
+   "path": "(3)",
+   "ours": "under the Consultative Assembly Law 1991 (PNDCL. 253) or other person designated under",
+   "scan": "the Consultative Assembly Law, 1991 (P.N.D.C.L 253) or other person designated under",
+   "change": {
+    "ours": "PNDCL.",
+    "scan": "P.N.D.C.L"
+   },
+   "pdfPage": 101,
+   "printedPage": 171,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Consultative Assembly Law, 1991 (P.N.D.C.L 253) or other person designated under"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "sch1/2",
+   "path": "(3)",
+   "ours": "subsection (2) of this section shall, not later than seven days after the coming",
+   "scan": "subsection (2) of this section shall, nor later than seven days after the coming",
+   "change": {
+    "ours": "not",
+    "scan": "nor"
+   },
+   "pdfPage": 101,
+   "printedPage": 171,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "subsection (2) of this section shall, nor later than seven days after the coming"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "\"nor\" for \"not\"; as printed, the time limit does not parse."
+  },
+  {
+   "id": "sch1/5",
+   "path": "heading",
+   "ours": "CONTINUANCE IN EXISTENCE OF PUBLIC TRIBUNALS BOARD FOR SIX MONTHS",
+   "scan": "CONTINUANCE IN EXISTENCE OF PUBLIC TRIBUNALS BOARD FOR SIX MONTHS.",
+   "change": {
+    "ours": "CONTINUANCE IN EXISTENCE OF PUBLIC TRIBUNALS BOARD FOR SIX MONTHS",
+    "scan": "CONTINUANCE IN EXISTENCE OF PUBLIC TRIBUNALS BOARD FOR SIX MONTHS."
+   },
+   "pdfPage": 101,
+   "printedPage": 172,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "CONTINUANCE IN EXISTENCE OF PUBLIC TRIBUNALS BOARD FOR SIX MONTHS."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/3",
+   "path": "(2)",
+   "ours": "(2) All proceedings pending before any court referred to in subsection (1) of this",
+   "scan": "(2) All proceedings pending before any Court referred to in subsection (1) of this",
+   "change": {
+    "ours": "court",
+    "scan": "Court"
+   },
+   "pdfPage": 101,
+   "printedPage": 172,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(2) All proceedings pending before any Court referred to in subsection (1) of this"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/6",
+   "path": "heading",
+   "ours": "PARLIAMENT TO PRESCRIBE JURISDICTION OF REGIONAL TRIBUNALS AND ESTABLISH LOWER COURTS AND TRIBUNALS",
+   "scan": "PARLIAMENT TO PRESCRIBE JURISDICTION OF REGIONAL TRIBUNALS AND ESTABLISH LOWER COURTS AND TRIBUNALS.",
+   "change": {
+    "ours": "PARLIAMENT TO PRESCRIBE JURISDICTION OF REGIONAL TRIBUNALS AND ESTABLISH LOWER COURTS AND TRIBUNALS",
+    "scan": "PARLIAMENT TO PRESCRIBE JURISDICTION OF REGIONAL TRIBUNALS AND ESTABLISH LOWER COURTS AND TRIBUNALS."
+   },
+   "pdfPage": 102,
+   "printedPage": 173,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "PARLIAMENT TO PRESCRIBE JURISDICTION OF REGIONAL TRIBUNALS AND ESTABLISH LOWER COURTS AND TRIBUNALS."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/7",
+   "path": "(3)",
+   "ours": "Public Tribunal shall cease to exist upon completion of the partly heard cases referred",
+   "scan": "Public Tribunal shall cease to exist upon the completion of the partly heard cases referred",
+   "change": {
+    "ours": "",
+    "scan": "the"
+   },
+   "pdfPage": 102,
+   "printedPage": 173,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Public Tribunal shall cease to exist upon the completion of the partly heard cases referred"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/8",
+   "path": "heading",
+   "ours": "EXISTING OFFICES",
+   "scan": "EXISTING OFFICES.",
+   "change": {
+    "ours": "EXISTING OFFICES",
+    "scan": "EXISTING OFFICES."
+   },
+   "pdfPage": 102,
+   "printedPage": 174,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "EXISTING OFFICES."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/9",
+   "path": "(c)",
+   "ours": "the Chairman, the Deputy Chairmen and Members of the Electoral Commission;",
+   "scan": "the Chairman, the Deputy Chairmen and Member of the Electoral Commission;",
+   "change": {
+    "ours": "Members",
+    "scan": "Member"
+   },
+   "pdfPage": 103,
+   "printedPage": 175,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Chairman, the Deputy Chairmen and Member of the Electoral Commission;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/11",
+   "path": "",
+   "ours": "in existence immediately before the coming into force of this Constitution shall, until the",
+   "scan": "in existence immediately before the coming into office of this Constitution shall, until the",
+   "change": {
+    "ours": "force",
+    "scan": "office"
+   },
+   "pdfPage": 103,
+   "printedPage": 175,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "in existence immediately before the coming into office of this Constitution shall, until the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "\"coming into office\" for \"coming into force\"; the date meant is the same."
+  },
+  {
+   "id": "sch1/11",
+   "path": "",
+   "ours": "is otherwise made, continue as if it forms part of the Office of the",
+   "scan": "is otherwise made, continue as if its forms part of the office of the",
+   "change": {
+    "ours": "it",
+    "scan": "its"
+   },
+   "pdfPage": 103,
+   "printedPage": 175,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "is otherwise made, continue as if its forms part of the office of the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/11",
+   "path": "",
+   "ours": "as if it forms part of the Office of the Commission for Human Rights and",
+   "scan": "as if its forms part of the office of the Commission for Human Rights and",
+   "change": {
+    "ours": "Office",
+    "scan": "office"
+   },
+   "pdfPage": 103,
+   "printedPage": 175,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "as if its forms part of the office of the Commission for Human Rights and"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/12",
+   "path": "",
+   "ours": "the Revenue Commissioners Law, 1984 (PNDCL 80), the National Investigations Committee",
+   "scan": "the Revenue Commissioners Law, 1984 (P.N.D.C.L 80), the National Investigations Committee",
+   "change": {
+    "ours": "PNDCL",
+    "scan": "P.N.D.C.L"
+   },
+   "pdfPage": 103,
+   "printedPage": 176,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Revenue Commissioners Law, 1984 (P.N.D.C.L 80), the National Investigations Committee"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/12",
+   "path": "",
+   "ours": "National Investigations Committee Law, 1982 (PNDCL.2) and the State Houses (Allocation",
+   "scan": "National Investigations Committee Law, 1982 (P.N.D.C.L 2) and the State Houses (Allocation",
+   "change": {
+    "ours": "PNDCL.2",
+    "scan": "P.N.D.C.L 2"
+   },
+   "pdfPage": 103,
+   "printedPage": 176,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "National Investigations Committee Law, 1982 (P.N.D.C.L 2) and the State Houses (Allocation"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/12",
+   "path": "",
+   "ours": "Implementation) Commission Law, 1984 (PNDCL 83) in existence immediately before the",
+   "scan": "Implementation) Commission Law, 1984 (P.N.D.C.L 83) in existence immediately before the",
+   "change": {
+    "ours": "PNDCL",
+    "scan": "P.N.D.C.L"
+   },
+   "pdfPage": 103,
+   "printedPage": 176,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Implementation) Commission Law, 1984 (P.N.D.C.L 83) in existence immediately before the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/13",
+   "path": "",
+   "ours": "the Social Security Law, 1991 (PNDCL 247) before attaining the age of fifty-five",
+   "scan": "the Social Security Law, 1991 (P.N.D.C.L.247) before attaining the age of fifty",
+   "change": {
+    "ours": "PNDCL 247",
+    "scan": "P.N.D.C.L.247"
+   },
+   "pdfPage": 103,
+   "printedPage": 176,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Social Security Law, 1991 (P.N.D.C.L.247) before attaining the age of fifty"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/13",
+   "path": "",
+   "ours": "247) before attaining the age of fifty-five years unless Parliament by law otherwise determines",
+   "scan": "P.N.D.C.L.247) before attaining the age of fifty five years unless Parliament by law otherwise determines",
+   "change": {
+    "ours": "fifty-five",
+    "scan": "fifty five"
+   },
+   "pdfPage": 103,
+   "printedPage": 176,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "P.N.D.C.L.247) before attaining the age of fifty five years unless Parliament by law otherwise determines"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/24",
+   "path": "heading",
+   "ours": "HOUSES OF CHIEFS, ETC",
+   "scan": "HOUSES OF CHIEFS, ETC.",
+   "change": {
+    "ours": "HOUSES OF CHIEFS, ETC",
+    "scan": "HOUSES OF CHIEFS, ETC."
+   },
+   "pdfPage": 104,
+   "printedPage": 178,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "HOUSES OF CHIEFS, ETC."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/23",
+   "path": "(2)",
+   "ours": "taxes and other moneys collected exclusively for District Assemblies shall continue to be collected exclusively for",
+   "scan": "taxes and other moneys collected exclusively for district assemblies shall continue to be collected exclusively for",
+   "change": {
+    "ours": "District Assemblies",
+    "scan": "district assemblies"
+   },
+   "pdfPage": 104,
+   "printedPage": 178,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "taxes and other moneys collected exclusively for district assemblies shall continue to be collected exclusively for"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/23",
+   "path": "(2)",
+   "ours": "shall continue to be collected exclusively for District Assemblies under the enactments under which they were",
+   "scan": "shall continue to be collected exclusively for district assemblies under the enactments under which they were",
+   "change": {
+    "ours": "District Assemblies",
+    "scan": "district assemblies"
+   },
+   "pdfPage": 104,
+   "printedPage": 178,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "shall continue to be collected exclusively for district assemblies under the enactments under which they were"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/24",
+   "path": "",
+   "ours": "The National House of Chiefs, the Regional Houses of Chiefs, the",
+   "scan": "The National House of Chiefs, and the Regional Houses of Chiefs, the",
+   "change": {
+    "ours": "",
+    "scan": "and"
+   },
+   "pdfPage": 104,
+   "printedPage": 178,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "The National House of Chiefs, and the Regional Houses of Chiefs, the"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/25",
+   "path": "heading",
+   "ours": "CONSEQUENTIAL AMENDMENTS TO OATHS DECREE, 1972 (NRCD 6)",
+   "scan": "CONSEQUENTIAL AMENDMENTS TO OATHS DECREE, 1972 (N.R.C.D. 6)",
+   "change": {
+    "ours": "CONSEQUENTIAL AMENDMENTS TO OATHS DECREE, 1972 (NRCD 6)",
+    "scan": "CONSEQUENTIAL AMENDMENTS TO OATHS DECREE, 1972 (N.R.C.D. 6)"
+   },
+   "pdfPage": 105,
+   "printedPage": 179,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "CONSEQUENTIAL AMENDMENTS TO OATHS DECREE, 1972 (N.R.C.D. 6)"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/25",
+   "path": "",
+   "ours": "The Oaths Decree, 1972 (NRCD 6), as amended, shall",
+   "scan": "The Oaths Decree, 1972 (N.R.C.D. 6), as amended, shall",
+   "change": {
+    "ours": "NRCD",
+    "scan": "N.R.C.D."
+   },
+   "pdfPage": 105,
+   "printedPage": 179,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "The Oaths Decree, 1972 (N.R.C.D. 6), as amended, shall"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/26",
+   "path": "(b)",
+   "ours": "reference to the Secretary to the Cabinet,",
+   "scan": "reference to the Secretary to the Cabinet;",
+   "change": {
+    "ours": ",",
+    "scan": ";"
+   },
+   "pdfPage": 105,
+   "printedPage": 179,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "reference to the Secretary to the Cabinet;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/28",
+   "path": "heading",
+   "ours": "REFERENCE TO GOVERNMENT IN ENACTMENTS",
+   "scan": "REFERENCE TO GOVERNMENT IN ENACTMENT",
+   "change": {
+    "ours": "REFERENCE TO GOVERNMENT IN ENACTMENTS",
+    "scan": "REFERENCE TO GOVERNMENT IN ENACTMENT"
+   },
+   "pdfPage": 105,
+   "printedPage": 180,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "REFERENCE TO GOVERNMENT IN ENACTMENT"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "sch1/29",
+   "path": "heading",
+   "ours": "REFERENCES TO PROVISIONAL NATIONAL DEFENCE COUNCIL IN ENACTMENTS",
+   "scan": "REFERENCES TO PROVISIONAL NATIONAL DEFENCE COUNCIL IN ENACTMENT.",
+   "change": {
+    "ours": "REFERENCES TO PROVISIONAL NATIONAL DEFENCE COUNCIL IN ENACTMENTS",
+    "scan": "REFERENCES TO PROVISIONAL NATIONAL DEFENCE COUNCIL IN ENACTMENT."
+   },
+   "pdfPage": 105,
+   "printedPage": 180,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "REFERENCES TO PROVISIONAL NATIONAL DEFENCE COUNCIL IN ENACTMENT."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "sch1/28",
+   "path": "(2)",
+   "ours": "before the coming into force of this Constitution, where the reference relates to an",
+   "scan": "before the coming into force of this constitution, where the reference relates to an",
+   "change": {
+    "ours": "Constitution",
+    "scan": "constitution"
+   },
+   "pdfPage": 105,
+   "printedPage": 180,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "before the coming into force of this constitution, where the reference relates to an"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/29",
+   "path": "(2)",
+   "ours": "or a National Assembly shall be construed as a reference to Parliament.",
+   "scan": "or a National Assembly shall be construed, as a reference to Parliament.",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 105,
+   "printedPage": 180,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "or a National Assembly shall be construed, as a reference to Parliament."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/31",
+   "path": "heading",
+   "ours": "CONTINUATION OF EFFECT OF MATTERS PRESCRIBED BY EXISTING LAW",
+   "scan": "CONTINUATION OF EFFECT OF MATTERS PRESCRIBED BY EXISTING LAW.",
+   "change": {
+    "ours": "CONTINUATION OF EFFECT OF MATTERS PRESCRIBED BY EXISTING LAW",
+    "scan": "CONTINUATION OF EFFECT OF MATTERS PRESCRIBED BY EXISTING LAW."
+   },
+   "pdfPage": 106,
+   "printedPage": 181,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "CONTINUATION OF EFFECT OF MATTERS PRESCRIBED BY EXISTING LAW."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/31",
+   "path": "(2)",
+   "ours": "by or under an Act, Decree, or a Law in force immediately before",
+   "scan": "by or under an Act, Decree or a Law in force immediately before",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 106,
+   "printedPage": 181,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "by or under an Act, Decree or a Law in force immediately before"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/32",
+   "path": "(3)+tail",
+   "ours": "or asset subject to the provisions of articles 257 and 258 of this Constitution,",
+   "scan": "or asset subject to the provisions of article 257 and 258 of this Constitution,",
+   "change": {
+    "ours": "articles",
+    "scan": "article"
+   },
+   "pdfPage": 106,
+   "printedPage": 182,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "or asset subject to the provisions of article 257 and 258 of this Constitution,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/34",
+   "path": "(2)(c)",
+   "ours": "(c) the establishment of the National Liberation Council, the National Redemption",
+   "scan": "(c) the establishment of National Liberation Council, the National Redemption",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 107,
+   "printedPage": 183,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(c) the establishment of National Liberation Council, the National Redemption"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "sch1/36",
+   "path": "heading",
+   "ours": "ABROGATION OF PNDC (ESTABLISHMENT) PROCLAMATION",
+   "scan": "ABROGATION OF P.N.D.C (ESTABLISHMENT) PROCLAMATION",
+   "change": {
+    "ours": "ABROGATION OF PNDC (ESTABLISHMENT) PROCLAMATION",
+    "scan": "ABROGATION OF P.N.D.C (ESTABLISHMENT) PROCLAMATION"
+   },
+   "pdfPage": 107,
+   "printedPage": 184,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "ABROGATION OF P.N.D.C (ESTABLISHMENT) PROCLAMATION"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "sch1/35",
+   "path": "(1)",
+   "ours": "under any Decree or Law made by that Council, shall not be reversed by",
+   "scan": "under any Decree or Law made by the Council, shall not be reversed by",
+   "change": {
+    "ours": "that",
+    "scan": "the"
+   },
+   "pdfPage": 107,
+   "printedPage": 184,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "under any Decree or Law made by the Council, shall not be reversed by"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"the Council\" for \"that Council\"; the reference back is less exact.",
+   "alreadyRecorded": true
+  },
+  {
+   "id": "sch1/36",
+   "path": "(1)",
+   "ours": "National Defence Council (Establishment) Proclamation 1981 and the Provisional National Defence Council",
+   "scan": "National Defence Council (Establishment) Proclamation, 1981 and the Provisional National Defence Council",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 107,
+   "printedPage": 184,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "National Defence Council (Establishment) Proclamation, 1981 and the Provisional National Defence Council"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch1/36",
+   "path": "(1)",
+   "ours": "Consequential Provisions) Law, 1982 (PNDCL 42) shall cease to have effect",
+   "scan": "Consequential Provisions) Law, 1982 (P.N.D.C.L. 42) shall cease to have effect",
+   "change": {
+    "ours": "PNDCL",
+    "scan": "P.N.D.C.L."
+   },
+   "pdfPage": 107,
+   "printedPage": 184,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Consequential Provisions) Law, 1982 (P.N.D.C.L. 42) shall cease to have effect"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/oath-of-allegiance",
+   "path": "[2]",
+   "ours": ", the Chief Justice or such other person as the President may designate.",
+   "scan": ", the Chief Justice or such other persons as the President may designate.",
+   "change": {
+    "ours": "person",
+    "scan": "persons"
+   },
+   "pdfPage": 108,
+   "printedPage": 185,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": ", the Chief Justice or such other persons as the President may designate."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/presidential-oath",
+   "path": "[2]",
+   "ours": "Ghana and suffer the penalty for it. (So help me God).",
+   "scan": "Ghana and suffer the penalty for it (So help me God) To",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 108,
+   "printedPage": 186,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Ghana and suffer the penalty for it (So help me God) To"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/presidential-oath",
+   "path": "[2]",
+   "ours": ". (So help me God).",
+   "scan": "it (So help me God)",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 108,
+   "printedPage": 186,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "it (So help me God)"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/judicial-oath",
+   "path": "",
+   "ours": "the High Court of Justice, etc.) do (in the name of",
+   "scan": "the High Court of Justice, etc) do (in the name of",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 108,
+   "printedPage": 186,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the High Court of Justice, etc) do (in the name of"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/oath-of-member-of-council-of-state",
+   "path": "heading",
+   "ours": "THE OATH OF MEMBER OF COUNCIL OF STATE",
+   "scan": "THE OATH OF MEMBERS OF COUNCIL OF STATE",
+   "change": {
+    "ours": "THE OATH OF MEMBER OF COUNCIL OF STATE",
+    "scan": "THE OATH OF MEMBERS OF COUNCIL OF STATE"
+   },
+   "pdfPage": 109,
+   "printedPage": 187,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "THE OATH OF MEMBERS OF COUNCIL OF STATE"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "sch2/cabinet-oath",
+   "path": "[2]",
+   "ours": "To be sworn before the President.",
+   "scan": "To be sworn before the President",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 109,
+   "printedPage": 187,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "To be sworn before the President"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "sch2/oath-of-minister-of-state",
+   "path": "[2]",
+   "ours": "To be sworn before the President.",
+   "scan": "To be sworn before the President",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 109,
+   "printedPage": 188,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "To be sworn before the President"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as the scan",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "sch2/oath-of-the-auditor-general",
+   "path": "",
+   "ours": ". (So help me God).",
+   "scan": ". (So help me God)",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 110,
+   "printedPage": 190,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": ". (So help me God)"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  }
+ ]
+}

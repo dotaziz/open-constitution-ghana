@@ -1,0 +1,94 @@
+---
+layout: base.njk
+pagination: { data: model.articles, size: 1, alias: article }
+permalink: "{{ article.url }}"
+scripts: [article.js]
+eleventyComputed:
+  title: "Article {{ article.num }}: {{ article.title | safe }}"
+---
+{% import "macros.njk" as m %}
+<div class="reading">
+<article class="reading-text" data-pagefind-body data-target="{{ article.id }}"{% if config.readOnly %} data-read-only{% endif %}>
+  <p class="where" data-pagefind-ignore><a href="/chapter/{{ article.chapter }}/">Chapter {{ article.chapter }}: {{ article.chapterTitle }}</a></p>
+  <h1><span class="num">{{ article.num }}</span> {{ article.title }}</h1>
+  {% for bill in article.liveBills %}
+  <p class="alert" data-pagefind-ignore>The text below is current law. <a href="/bills/{{ bill.slug }}/">{{ bill.title }}</a> proposes a change to this article but has not become law.</p>
+  {% endfor %}
+  {{ m.units(article.units) }}
+</article>
+
+<aside class="reading-side" aria-label="About this article">
+  <p class="rule {{ 'hard' if article.entrenched }}">
+    {% if article.entrenched %}<strong>{{ 'Needs a referendum' if article.entrenched == 'whole' else 'Partly needs a referendum' }}</strong><br>Voters across Ghana must approve the change in a national vote, with at least 40 percent of the people entitled to vote taking part and at least 75 percent of the votes in favour.
+    {% if article.entrenched != "whole" %}This applies to {{ article.entrenched }}. {% endif %}See <a href="/article/290/">article 290</a> for the requirements.
+    {% else %}<strong>Needs two-thirds of all MPs</strong><br>To change this article, <a href="/article/291/">article 291</a> applies.{% endif %}
+  </p>
+  <ul class="jump">
+    <li><a href="#changes">What has changed</a> <span class="count">{{ article.amendments.length }}</span></li>
+    {% if article.pastBills.length %}<li><a href="#attempts">Earlier attempts</a> <span class="count">{{ article.pastBills.length }}</span></li>{% endif %}
+    {% if article.proposals.length %}<li><a href="#proposals">2026 proposals</a> <span class="count">{{ article.proposals.length }}</span></li>{% endif %}
+    {% if article.findings.length %}<li><a href="#findings">Points about the wording</a> <span class="count">{{ article.findings.length }}</span></li>{% endif %}
+    {% if article.cases.length %}<li><a href="#cases">Court decisions</a> <span class="count">{{ article.cases.length }}</span></li>{% endif %}
+    {% if article.statutes.length %}<li><a href="#acts">Related Acts</a> <span class="count">{{ article.statutes.length }}</span></li>{% endif %}
+    {% if article.citedBy.length %}<li><a href="#mentions">Mentioned in</a> <span class="count">{{ article.citedBy.length }}</span></li>{% endif %}
+  </ul>
+  {% if not config.readOnly %}<p><a class="button" href="/suggest/?target={{ article.id }}">Suggest a change</a></p>{% elif config.reportUrl %}<p><a class="button" href="{{ config.reportUrl }}">Report a mistake</a></p>{% endif %}
+</aside>
+</div>
+
+<section id="changes">
+  <h2>What has changed</h2>
+  {% for act in article.amendments %}
+  <p>Changed by <a href="/amendments/{{ act.slug }}/">{{ act.number }}</a>, in force from {{ act.commencement.date | date }}.</p>
+  {% for section in act.sections %}{% for item in section.changes %}{% if item.target == article.id %}{{ m.change(item) }}{% endif %}{% endfor %}{% endfor %}
+  {% else %}
+  <p>We have found no Act that changed this article since 1992.</p>
+  {% endfor %}
+</section>
+
+{% if article.pastBills.length %}
+<section id="attempts">
+  <h2>Earlier attempts to change it</h2>
+  <ul>{% for bill in article.pastBills %}<li><a href="/bills/{{ bill.slug }}/">{{ bill.title }}</a>. {{ bill.statusLabel }}.</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if article.proposals.length %}
+<section id="proposals">
+  <h2>Proposals from the 2026 review</h2>
+  <ul>{% for item in article.proposals %}<li><a href="/proposals/#{{ item.id }}">{{ item.title }}</a>. {% if item.position in ["accept", "modify", "otherRoute", "reject"] %}Government: {{ item.positionLabel | lower }}{% else %}{{ item.positionLabel }}{% endif %}.</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if article.findings.length %}
+<section id="findings">
+  <h2>Points about the wording</h2>
+  <ul>{% for item in article.findings %}<li><a href="/findings/#{{ item.id }}">{{ item.title }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if article.cases.length %}
+<section id="cases">
+  <h2>Court decisions</h2>
+  {% for item in article.cases %}<p><a href="{{ item.url }}">{{ item.name }}</a>, {{ item.citation }}. {{ item.holding }}</p>{% endfor %}
+</section>
+{% endif %}
+
+{% if article.statutes.length %}
+<section id="acts">
+  <h2>Related Acts</h2>
+  <ul class="columns">{% for act in article.statutes %}<li>{% if act.url %}<a href="{{ act.url }}">{{ act.title }}</a>{% else %}{{ act.title }}{% endif %}{% if act.number %} ({{ act.number }}){% endif %}. {{ act.statusLabel }}.</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if article.citedBy.length %}
+<section id="mentions">
+  <h2>Mentioned in</h2>
+  <ul class="columns">{% for item in article.citedBy %}<li><a href="{{ item.url }}">{{ item.name }}</a>: {{ item.title }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+<nav class="turn" aria-label="Articles">
+  {% if article.previous %}<a rel="prev" href="{{ article.previous.url }}"><small>Previous</small>{{ article.previous.num }}. {{ article.previous.title }}</a>{% endif %}
+  {% if article.next %}<a rel="next" href="{{ article.next.url }}"><small>Next</small>{{ article.next.num }}. {{ article.next.title }}</a>{% endif %}
+</nav>

@@ -1,0 +1,808 @@
+{
+ "pdfPages": [
+  71,
+  80
+ ],
+ "pages": [
+  {
+   "pdfPage": 71,
+   "side": "left",
+   "printedPage": 111,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/183",
+    "art/184",
+    "art/185"
+   ]
+  },
+  {
+   "pdfPage": 71,
+   "side": "right",
+   "printedPage": 112,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/185",
+    "art/186",
+    "art/187"
+   ]
+  },
+  {
+   "pdfPage": 72,
+   "side": "left",
+   "printedPage": 113,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/187"
+   ]
+  },
+  {
+   "pdfPage": 72,
+   "side": "right",
+   "printedPage": 114,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/187",
+    "art/188",
+    "art/189"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 73,
+   "side": "left",
+   "printedPage": 115,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/189"
+   ]
+  },
+  {
+   "pdfPage": 73,
+   "side": "right",
+   "printedPage": 116,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/190"
+   ]
+  },
+  {
+   "pdfPage": 74,
+   "side": "left",
+   "printedPage": 117,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/191",
+    "art/192",
+    "art/193",
+    "art/194"
+   ]
+  },
+  {
+   "pdfPage": 74,
+   "side": "right",
+   "printedPage": 118,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/194",
+    "art/195",
+    "art/196"
+   ]
+  },
+  {
+   "pdfPage": 75,
+   "side": "left",
+   "printedPage": 119,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/196",
+    "art/197",
+    "art/198",
+    "art/199"
+   ]
+  },
+  {
+   "pdfPage": 75,
+   "side": "right",
+   "printedPage": 120,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/200",
+    "art/201",
+    "art/202"
+   ]
+  },
+  {
+   "pdfPage": 76,
+   "side": "left",
+   "printedPage": 121,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/202",
+    "art/203",
+    "art/204"
+   ]
+  },
+  {
+   "pdfPage": 76,
+   "side": "right",
+   "printedPage": 122,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/204"
+   ]
+  },
+  {
+   "pdfPage": 77,
+   "side": "left",
+   "printedPage": 123,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/205",
+    "art/206",
+    "art/207"
+   ]
+  },
+  {
+   "pdfPage": 77,
+   "side": "right",
+   "printedPage": 124,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/207",
+    "art/208"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 78,
+   "side": "left",
+   "printedPage": 125,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/208",
+    "art/209"
+   ]
+  },
+  {
+   "pdfPage": 78,
+   "side": "right",
+   "printedPage": 126,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/209"
+   ]
+  },
+  {
+   "pdfPage": 79,
+   "side": "left",
+   "printedPage": 127,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/210",
+    "art/211",
+    "art/212"
+   ],
+   "notes": [
+    "Article 211(a): a hand has struck out \"Vice-\" and written a note above the line. The printed words were read."
+   ]
+  },
+  {
+   "pdfPage": 79,
+   "side": "right",
+   "printedPage": 128,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/212",
+    "art/213",
+    "art/214"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 80,
+   "side": "left",
+   "printedPage": 129,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/214",
+    "art/215"
+   ]
+  },
+  {
+   "pdfPage": 80,
+   "side": "right",
+   "printedPage": 130,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/216",
+    "art/217",
+    "art/218"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/183",
+   "path": "(4)(a)",
+   "ours": "(a) he shall be appointed by the",
+   "scan": "- (a) he shall be appointed by the",
+   "change": {
+    "ours": "",
+    "scan": "-"
+   },
+   "pdfPage": 71,
+   "printedPage": 111,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "- (a) he shall be appointed by the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/185",
+   "path": "(2)",
+   "ours": "Statistical Service shall be the Government Statistician.",
+   "scan": "Statistical Service shall be the Government Statistician",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 71,
+   "printedPage": 111,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Statistical Service shall be the Government Statistician"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/187",
+   "path": "(16)",
+   "ours": "his office, take and subscribe the Oath of the Auditor-General set out in the",
+   "scan": "his office, take and subscribe the oath of the Auditor-General set out in the",
+   "change": {
+    "ours": "Oath",
+    "scan": "oath"
+   },
+   "pdfPage": 72,
+   "printedPage": 114,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "his office, take and subscribe the oath of the Auditor-General set out in the"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/190",
+   "path": "(1)(a)",
+   "ours": "the Police Service, the Immigration Service; and the Legal Service;",
+   "scan": "the Police Service, the Immigration Service, and the Legal Service;",
+   "change": {
+    "ours": ";",
+    "scan": ","
+   },
+   "pdfPage": 73,
+   "printedPage": 116,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the Police Service, the Immigration Service, and the Legal Service;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/191",
+   "path": "(a)",
+   "ours": "against for having discharged his duties faithfully in accordance with this Constitution; or",
+   "scan": "against for having discharged his duties faithfully, in accordance with this Constitution; or",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 74,
+   "printedPage": 117,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "against for having discharged his duties faithfully, in accordance with this Constitution; or"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/194",
+   "path": "(2)(a)",
+   "ours": "who shall be full-time members of the Commission; and",
+   "scan": "who shall be full-time members of the commission; and",
+   "change": {
+    "ours": "Commission",
+    "scan": "commission"
+   },
+   "pdfPage": 74,
+   "printedPage": 117,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "who shall be full-time members of the commission; and"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/195",
+   "path": "heading",
+   "ours": "APPOINTMENTS, ETC. OF PUBLIC OFFICERS",
+   "scan": "APPOINTMENTS, ETC, OF PUBLIC OFFICERS",
+   "change": {
+    "ours": "APPOINTMENTS, ETC. OF PUBLIC OFFICERS",
+    "scan": "APPOINTMENTS, ETC, OF PUBLIC OFFICERS"
+   },
+   "pdfPage": 74,
+   "printedPage": 118,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "APPOINTMENTS, ETC, OF PUBLIC OFFICERS"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/199",
+   "path": "(4)",
+   "ours": "(4) Notwithstanding clause (1) of this article, a public officer who has retired from the public service after attaining the age of sixty years may, where the exigencies of the service require, be engaged for a limited period of not more than two years at a time but not exceeding five years in all and upon such other terms and conditions as the appointing authority shall determine.",
+   "scan": "",
+   "pdfPage": 75,
+   "printedPage": 119,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "Not printed here.",
+    "by": "no such text on the page in either reading"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 6. The scan prints the 1992 wording. The provision was added by the Act, so the 1992 print has nothing here."
+  },
+  {
+   "id": "art/196",
+   "path": "",
+   "ours": "within, the public services, and the establishment of standards and guidelines on the",
+   "scan": "within, the public services, and establishment of standards and guidelines on the",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 75,
+   "printedPage": 119,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "within, the public services, and establishment of standards and guidelines on the"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/201",
+   "path": "(a)",
+   "ours": "(a) a chairman who shall be appointed by the President acting in consultation with the Council of State;",
+   "scan": "(a) the Vice-President, who shall be chairman;",
+   "pdfPage": 75,
+   "printedPage": 120,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) the Vice-President, who shall be chairman;",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 7. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/202",
+   "path": "(3)",
+   "ours": "with the advice of the Police Council.",
+   "scan": "with the advice of the Police Council",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 75,
+   "printedPage": 120,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "with the advice of the Police Council"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/203",
+   "path": "(3)(a)",
+   "ours": "control and administration of the Police Service;",
+   "scan": "control and administration of the Police Service",
+   "change": {
+    "ours": ";",
+    "scan": ""
+   },
+   "pdfPage": 76,
+   "printedPage": 121,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "control and administration of the Police Service"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/204",
+   "path": "(1)(c)",
+   "ours": "by the District Assembly in the district;",
+   "scan": "by the District Assembly in the district.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 76,
+   "printedPage": 121,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "by the District Assembly in the district."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/205",
+   "path": "heading",
+   "ours": "THE PRISONS SERVICE",
+   "scan": "THE PRISON SERVICE",
+   "change": {
+    "ours": "THE PRISONS SERVICE",
+    "scan": "THE PRISON SERVICE"
+   },
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "THE PRISON SERVICE"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/207",
+   "path": "heading",
+   "ours": "DIRECTOR-GENERAL OF PRISONS SERVICE AND APPOINTMENT OF MEMBERS OF SERVICE",
+   "scan": "DIRECTOR GENERAL OF PRISONS SERVICE AND APPOINTMENT OF MEMBERS OF SERVICE.",
+   "change": {
+    "ours": "DIRECTOR-GENERAL OF PRISONS SERVICE AND APPOINTMENT OF MEMBERS OF SERVICE",
+    "scan": "DIRECTOR GENERAL OF PRISONS SERVICE AND APPOINTMENT OF MEMBERS OF SERVICE."
+   },
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "DIRECTOR GENERAL OF PRISONS SERVICE AND APPOINTMENT OF MEMBERS OF SERVICE."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/206",
+   "path": "(a)",
+   "ours": "(a) a chairman who shall be appointed by the President acting in consultation with the Council of State;",
+   "scan": "(a) the Vice-President, who shall be chairman;",
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) the Vice-President, who shall be chairman;",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 8. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/205",
+   "path": "(1)",
+   "ours": "(1) There shall be a Prisons Service of Ghana.",
+   "scan": "(1) There shall be a Prison Service of Ghana.",
+   "change": {
+    "ours": "Prisons",
+    "scan": "Prison"
+   },
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) There shall be a Prison Service of Ghana."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "Name of the institution: \"Prison Service\" here, \"Prisons Service\" in the rest of the chapter."
+  },
+  {
+   "id": "art/206",
+   "path": "",
+   "ours": "206. There shall be established a Prisons Service Council which shall consist of-",
+   "scan": "206. There shall be established a Prison Service Council which shall consist of -",
+   "change": {
+    "ours": "Prisons",
+    "scan": "Prison"
+   },
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "206. There shall be established a Prison Service Council which shall consist of -"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "Name of the institution: \"Prison Service Council\" here, \"Prisons Service Council\" later in the chapter."
+  },
+  {
+   "id": "art/206",
+   "path": "(d)",
+   "ours": "practitioner nominated by the Ghana Medical Association;",
+   "scan": "practitioner nominated by the Ghana Medical Association",
+   "change": {
+    "ours": ";",
+    "scan": ""
+   },
+   "pdfPage": 77,
+   "printedPage": 123,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "practitioner nominated by the Ghana Medical Association"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/207",
+   "path": "(4)",
+   "ours": "by directions in writing to the Prisons Service Council or to a Committee or a",
+   "scan": "by directions in writing to the Prisons Services Council or to a Committee or a",
+   "change": {
+    "ours": "Service",
+    "scan": "Services"
+   },
+   "pdfPage": 77,
+   "printedPage": 124,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "by directions in writing to the Prisons Services Council or to a Committee or a"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/208",
+   "path": "(1)",
+   "ours": "to the organisation and maintenance of the prison system in Ghana including the role of",
+   "scan": "to the organisation and maintenance of the prisons system in Ghana including the role of",
+   "change": {
+    "ours": "prison",
+    "scan": "prisons"
+   },
+   "pdfPage": 77,
+   "printedPage": 124,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "to the organisation and maintenance of the prisons system in Ghana including the role of"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/208",
+   "path": "(3)(h)",
+   "ours": "(h) the making of reports of unjustified treatment",
+   "scan": "(h the making of reports of unjustified treatment",
+   "change": {
+    "ours": "(h)",
+    "scan": "(h"
+   },
+   "pdfPage": 78,
+   "printedPage": 125,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(h the making of reports of unjustified treatment"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/209",
+   "path": "(1)(i)",
+   "ours": "(i) representatives of such religious bodies as the Regional",
+   "scan": "(i) representative of such religious bodies as the Regional",
+   "change": {
+    "ours": "representatives",
+    "scan": "representative"
+   },
+   "pdfPage": 78,
+   "printedPage": 126,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(i) representative of such religious bodies as the Regional"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/211",
+   "path": "(a)",
+   "ours": "(a) a chairman who shall be the President or his nominee;",
+   "scan": "(a) the Vice-President, who shall be chairman;",
+   "pdfPage": 79,
+   "printedPage": 127,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) the Vice-President, who shall be chairman;",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 9. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/211",
+   "path": "(c)",
+   "ours": "Warrant Officer or its equivalent in the Armed Forces; and",
+   "scan": "Warrant Officer or its equivalent in the armed forces; and",
+   "change": {
+    "ours": "Armed Forces",
+    "scan": "armed forces"
+   },
+   "pdfPage": 79,
+   "printedPage": 127,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Warrant Officer or its equivalent in the armed forces; and"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/218",
+   "path": "(c)",
+   "ours": "other institutions where those complaints allege violations of fundamental rights and freedoms under this Constitution",
+   "scan": "other institutions where those complaints allege violations fundamental rights and, freedoms under this",
+   "change": {
+    "ours": "of",
+    "scan": ""
+   },
+   "pdfPage": 80,
+   "printedPage": 130,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "other institutions where those complaints allege violations fundamental rights and, freedoms under this"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

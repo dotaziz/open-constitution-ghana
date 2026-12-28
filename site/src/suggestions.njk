@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Suggestions and decisions
+permalink: /suggestions/
+scripts: [suggestions.js]
+---
+<h1>Suggestions and decisions</h1>
+<p>Every decision is listed here. Suggestions still being reviewed are not shown, but you can look yours up.</p>
+<form id="lookup" class="inline-form"><label for="ref">Your reference</label><input id="ref" name="ref" maxlength="8" autocomplete="off" spellcheck="false" required><button type="submit">Check status</button></form>
+<div id="lookup-result" aria-live="polite"></div>
+<section><h2>Latest decisions</h2><div id="decisions" aria-live="polite"><p>Loading decisions…</p></div></section>
+<p><a href="/suggest/">Suggest a change</a></p>

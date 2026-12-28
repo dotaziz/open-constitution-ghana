@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Changes to the Constitution
+permalink: /amendments/
+---
+<h1>Changes to the Constitution</h1>
+<p>We have found {{ model.acts.length }} Act that amended the 1992 Constitution. We could not check an official register, so if you know of another, it matters.</p>
+{% for act in model.acts %}
+<section><h2><a href="/amendments/{{ act.slug }}/">{{ act.number }}: {{ act.short_title }}</a></h2>
+<p>In force from {{ act.commencement.date | date }}. It changed {{ model.counts.amended }} articles.</p></section>
+{% endfor %}
+<p>Other bills were tried and did not become law. See <a href="/bills/">all bills</a>.</p>

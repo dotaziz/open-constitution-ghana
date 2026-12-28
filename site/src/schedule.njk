@@ -1,0 +1,17 @@
+---
+layout: base.njk
+pagination: { data: model.schedules, size: 1, alias: schedule }
+permalink: "/schedule/{{ schedule.num }}/"
+eleventyComputed:
+  title: "{{ schedule.title }}"
+---
+{% import "macros.njk" as m %}
+<div data-pagefind-body>
+<h1>{{ schedule.title }}</h1>
+{% for item in schedule.provisions %}
+<section id="{{ item.anchor }}"><h2>{% if schedule.num == 1 %}{{ item.num }}. {% endif %}{{ item.title }}</h2>
+  {# Paragraph anchors repeat between sections here, so only the section itself is linkable. #}
+  <div class="law">{% for unit in item.units %}<p class="unit depth-{{ unit.depth }}">{% if unit.label %}<span class="mark">{{ unit.label }}</span> {% endif %}{{ unit.html | safe }}</p>{% for note in unit.printNotes %}<p class="print-note depth-{{ unit.depth }}" data-pagefind-ignore>A printed copy has “{{ note.scan }}” where we have “{{ note.ours }}”. We have not seen the Gazette, so we do not know which is right.</p>{% endfor %}{% endfor %}</div>
+</section>
+{% endfor %}
+</div>

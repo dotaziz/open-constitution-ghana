@@ -1,0 +1,21 @@
+{% macro units(list) %}
+<div class="law">
+  {% for unit in list %}
+  <p class="unit depth-{{ unit.depth }}"{% if unit.anchor %} id="{{ unit.anchor }}"{% endif %}>{% if unit.label and unit.anchor %}<a class="mark" href="#{{ unit.anchor }}" title="Link to this clause">{{ unit.label }}</a> {% elif unit.label %}<span class="mark">{{ unit.label }}</span> {% endif %}{{ unit.html | safe }}</p>
+  {% for note in unit.printNotes %}<p class="print-note depth-{{ unit.depth }}" data-pagefind-ignore>A printed copy has “{{ note.scan }}” where we have “{{ note.ours }}”. We have not seen the Gazette, so we do not know which is right.</p>{% endfor %}
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro side(list, tag) %}
+{% for unit in list %}
+<p class="unit depth-{{ unit.depth }}">{% if unit.label %}<span class="mark">{{ unit.label }}</span> {% endif %}{% for part in unit.parts %}{% if part.changed %}<{{ tag }}>{{ part.text }}</{{ tag }}>{% else %}{{ part.text }}{% endif %} {% endfor %}</p>
+{% endfor %}
+{% endmacro %}
+
+{% macro change(item) %}
+<div class="change">
+  <div class="was"><h3>Before</h3>{% if item.before.length %}{{ side(item.before, "del") }}{% else %}<p class="none">Nothing. This text is new.</p>{% endif %}</div>
+  <div class="now"><h3>After</h3>{% if item.after.length %}{{ side(item.after, "ins") }}{% else %}<p class="none">Removed.</p>{% endif %}</div>
+</div>
+{% endmacro %}

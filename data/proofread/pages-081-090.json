@@ -1,0 +1,1174 @@
+{
+ "pdfPages": [
+  81,
+  90
+ ],
+ "pages": [
+  {
+   "pdfPage": 81,
+   "side": "left",
+   "printedPage": 131,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/218",
+    "art/219"
+   ]
+  },
+  {
+   "pdfPage": 81,
+   "side": "right",
+   "printedPage": 132,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/219",
+    "art/220",
+    "art/221",
+    "art/222"
+   ]
+  },
+  {
+   "pdfPage": 82,
+   "side": "left",
+   "printedPage": 133,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/223",
+    "art/224",
+    "art/225",
+    "art/226",
+    "art/227",
+    "art/228"
+   ]
+  },
+  {
+   "pdfPage": 82,
+   "side": "right",
+   "printedPage": 134,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/229",
+    "art/230"
+   ]
+  },
+  {
+   "pdfPage": 83,
+   "side": "left",
+   "printedPage": 135,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/231",
+    "art/232",
+    "art/233"
+   ]
+  },
+  {
+   "pdfPage": 83,
+   "side": "right",
+   "printedPage": 136,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/234",
+    "art/235",
+    "art/236",
+    "art/237",
+    "art/238",
+    "art/239"
+   ]
+  },
+  {
+   "pdfPage": 84,
+   "side": "left",
+   "printedPage": 137,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/240",
+    "art/241"
+   ]
+  },
+  {
+   "pdfPage": 84,
+   "side": "right",
+   "printedPage": 138,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/241",
+    "art/242",
+    "art/243"
+   ],
+   "notes": [
+    "The PDF crop box hides the ends of some lines on this side. They were read from the full page."
+   ]
+  },
+  {
+   "pdfPage": 85,
+   "side": "left",
+   "printedPage": 139,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/243",
+    "art/244",
+    "art/245",
+    "art/246"
+   ]
+  },
+  {
+   "pdfPage": 85,
+   "side": "right",
+   "printedPage": 140,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/247",
+    "art/248",
+    "art/249",
+    "art/250",
+    "art/251"
+   ]
+  },
+  {
+   "pdfPage": 86,
+   "side": "left",
+   "printedPage": 141,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/252",
+    "art/253",
+    "art/254",
+    "art/255"
+   ]
+  },
+  {
+   "pdfPage": 86,
+   "side": "right",
+   "printedPage": 142,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/255",
+    "art/256"
+   ]
+  },
+  {
+   "pdfPage": 87,
+   "side": "left",
+   "printedPage": 143,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/257",
+    "art/258"
+   ]
+  },
+  {
+   "pdfPage": 87,
+   "side": "right",
+   "printedPage": 144,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/258",
+    "art/259"
+   ]
+  },
+  {
+   "pdfPage": 88,
+   "side": "left",
+   "printedPage": 145,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/259",
+    "art/260",
+    "art/261"
+   ]
+  },
+  {
+   "pdfPage": 88,
+   "side": "right",
+   "printedPage": 146,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/262",
+    "art/263",
+    "art/264",
+    "art/265"
+   ]
+  },
+  {
+   "pdfPage": 89,
+   "side": "left",
+   "printedPage": 147,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/266",
+    "art/267"
+   ]
+  },
+  {
+   "pdfPage": 89,
+   "side": "right",
+   "printedPage": 148,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/267"
+   ]
+  },
+  {
+   "pdfPage": 90,
+   "side": "left",
+   "printedPage": 149,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/267",
+    "art/268",
+    "art/269"
+   ]
+  },
+  {
+   "pdfPage": 90,
+   "side": "right",
+   "printedPage": 150,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/270",
+    "art/271"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/218",
+   "path": "(c)",
+   "ours": "complaints allege violations of fundamental rights and freedoms under this Constitution;",
+   "scan": "those complaints allege violations fundamental rights and, freedoms under this Constitution;",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 81,
+   "printedPage": 131,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "fundamental rights and, freedoms under"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/218",
+   "path": "(d)",
+   "ours": "instances specified in paragraphs (a), (b) and (c) of this clause through such",
+   "scan": "instances specified in paragraphs (a), (b), and (c) of this clause through such",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 81,
+   "printedPage": 131,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "instances specified in paragraphs (a), (b), and (c) of this clause through such"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/218",
+   "path": "(d)(iii)",
+   "ours": "a competent Court for a remedy to secure the termination of the offending action or",
+   "scan": "a competent Court for a remedy to ensure the termination of the offending action or",
+   "change": {
+    "ours": "secure",
+    "scan": "ensure"
+   },
+   "pdfPage": 81,
+   "printedPage": 131,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "a competent Court for a remedy to ensure the termination of the offending action or"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"Ensure\" is wider in ordinary use than \"secure\"; the difference is slight."
+  },
+  {
+   "id": "art/222",
+   "path": "",
+   "ours": "222. The Commissioner and Deputy Commissioners shall not hold any other",
+   "scan": "222. The Commissioner and the Deputy Commissioners shall not hold any other",
+   "change": {
+    "ours": "",
+    "scan": "the"
+   },
+   "pdfPage": 81,
+   "printedPage": 132,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "222. The Commissioner and the Deputy Commissioners shall not hold any other"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/223",
+   "path": "(1)",
+   "ours": "service of a Justice of the Court of Appeal and High Court respectively.",
+   "scan": "service of a Justice of the Court, of Appeal and High Court respectively.",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 82,
+   "printedPage": 133,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "service of a Justice of the Court, of Appeal and High Court respectively."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/231",
+   "path": "heading",
+   "ours": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION",
+   "scan": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION.",
+   "change": {
+    "ours": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION",
+    "scan": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION."
+   },
+   "pdfPage": 83,
+   "printedPage": 135,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/231",
+   "path": "",
+   "ours": "in this Chapter referred to as \"the Commission\".",
+   "scan": "in this Chapter referred to as the \"Commission\".",
+   "change": {
+    "ours": "\"the Commission\"",
+    "scan": "the \"Commission\""
+   },
+   "pdfPage": 83,
+   "printedPage": 135,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "in this Chapter referred to as the \"Commission\"."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/232",
+   "path": "",
+   "ours": "232.",
+   "scan": "232",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 83,
+   "printedPage": 135,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "232"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/235",
+   "path": "heading",
+   "ours": "TERMS AND CONDITIONS OF SERVICE OF MEMBERS OF COMMISSION",
+   "scan": "TERMS AND CONDITIONS OF SERVICE OF MEMBERS OF COMMISSION.",
+   "change": {
+    "ours": "TERMS AND CONDITIONS OF SERVICE OF MEMBERS OF COMMISSION",
+    "scan": "TERMS AND CONDITIONS OF SERVICE OF MEMBERS OF COMMISSION."
+   },
+   "pdfPage": 83,
+   "printedPage": 136,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "TERMS AND CONDITIONS OF SERVICE OF MEMBERS OF COMMISSION."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/237",
+   "path": "heading",
+   "ours": "REGIONAL AND DISTRICT BRANCHES OF COMMISSION",
+   "scan": "REGIONAL AND DISTRICT BRANCHES OR COMMISSION",
+   "change": {
+    "ours": "REGIONAL AND DISTRICT BRANCHES OF COMMISSION",
+    "scan": "REGIONAL AND DISTRICT BRANCHES OR COMMISSION"
+   },
+   "pdfPage": 83,
+   "printedPage": 136,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "REGIONAL AND DISTRICT BRANCHES OR COMMISSION"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/242",
+   "path": "(b)",
+   "ours": "(b) the member or members of Parliament from the constituencies that fall within the area",
+   "scan": "(b) the member or members of Parliament for the constituencies that fall within the area",
+   "change": {
+    "ours": "from",
+    "scan": "for"
+   },
+   "pdfPage": 84,
+   "printedPage": 138,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) the member or members of Parliament for the constituencies that fall within the area"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"for\" and \"from\" the constituencies; probably no legal effect."
+  },
+  {
+   "id": "art/242",
+   "path": "(d)",
+   "ours": "other members not being more than thirty percent of all the members of the District",
+   "scan": "other members not being more than thirty per cent of all the members of the District",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 84,
+   "printedPage": 138,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "other members not being more than thirty per cent of all the members of the District"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/247",
+   "path": "",
+   "ours": "a District Assembly that may be created, shall be provided for by law.",
+   "scan": "a District Assembly that may be created shall be provided for by law.",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 85,
+   "printedPage": 140,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "a District Assembly that may be created shall be provided for by law."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/250",
+   "path": "(2)",
+   "ours": "(2) The emoluments of a Presiding Member of a District",
+   "scan": "(2) The emolument of a Presiding Member of a District",
+   "change": {
+    "ours": "emoluments",
+    "scan": "emolument"
+   },
+   "pdfPage": 85,
+   "printedPage": 140,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(2) The emolument of a Presiding Member of a District"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/250",
+   "path": "(2)",
+   "ours": "District Assembly and paid out of the Assembly's own resources.",
+   "scan": "District Assembly and paid out of the assembly's own resources.",
+   "change": {
+    "ours": "Assembly's",
+    "scan": "assembly's"
+   },
+   "pdfPage": 85,
+   "printedPage": 140,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "District Assembly and paid out of the assembly's own resources."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/252",
+   "path": "",
+   "ours": "252.",
+   "scan": "252",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 86,
+   "printedPage": 141,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "252"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/252",
+   "path": "(2)",
+   "ours": "the allocation of not less than five percent of the total revenues of Ghana to",
+   "scan": "the allocation of not less than five per cent of the total revenues of Ghana to",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 86,
+   "printedPage": 141,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "the allocation of not less than five per cent of the total revenues of Ghana to"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/255",
+   "path": "(1)(a)",
+   "ours": "Regional Minister and his deputy or deputies;",
+   "scan": "Regional Minister and his deputy or deputies,",
+   "change": {
+    "ours": ";",
+    "scan": ","
+   },
+   "pdfPage": 86,
+   "printedPage": 141,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "Regional Minister and his deputy or deputies,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/257",
+   "path": "(3)",
+   "ours": "Northern, Upper East and Upper West Regions of Ghana which immediately before the coming",
+   "scan": "Northern, Upper East and Upper West regions of Ghana which immediately before the coming",
+   "change": {
+    "ours": "Regions",
+    "scan": "regions"
+   },
+   "pdfPage": 87,
+   "printedPage": 143,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Northern, Upper East and Upper West regions of Ghana which immediately before the coming"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/257",
+   "path": "(3)",
+   "ours": "not public lands within the meaning of clauses (1) and (2) of this article.",
+   "scan": "not public lands within the meaning of clause (1) and (2) of this article,",
+   "change": {
+    "ours": "clauses",
+    "scan": "clause"
+   },
+   "pdfPage": 87,
+   "printedPage": 143,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "not public lands within the meaning of clause (1) and (2) of this article,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/257",
+   "path": "(3)",
+   "ours": "clauses (1) and (2) of this article.",
+   "scan": "clause (1) and (2) of this article,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 87,
+   "printedPage": 143,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "clause (1) and (2) of this article,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/257",
+   "path": "(6)",
+   "ours": "Ghana, rivers, streams, water courses throughout Ghana, the exclusive economic zone",
+   "scan": "Ghana, rivers, streams, water course throughout Ghana, the exclusive economic zone",
+   "change": {
+    "ours": "courses",
+    "scan": "course"
+   },
+   "pdfPage": 87,
+   "printedPage": 143,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Ghana, rivers, streams, water course throughout Ghana, the exclusive economic zone"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/258",
+   "path": "(1)(b)",
+   "ours": "particular areas of Ghana to ensure that the development of individual pieces of land is",
+   "scan": "particular areas of Ghana to ensure that development of individual pieces of land is",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 87,
+   "printedPage": 144,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "particular areas of Ghana to ensure that development of individual pieces of land is"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/258",
+   "path": "(1)(d)",
+   "ours": "in the execution of, a comprehensive programme for the registration of title to land",
+   "scan": "in the execution of, a comprehensive program for the registration of title to land",
+   "change": {
+    "ours": "programme",
+    "scan": "program"
+   },
+   "pdfPage": 87,
+   "printedPage": 144,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "in the execution of, a comprehensive program for the registration of title to land"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/258",
+   "path": "(1)(e)",
+   "ours": "natural resources may assign to the Commission;",
+   "scan": "natural resources may assign to the Commission.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 87,
+   "printedPage": 144,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "natural resources may assign to the Commission."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/259",
+   "path": "(b)(iii)",
+   "ours": "(iii) the Ghana Institution of Surveyors;",
+   "scan": "(iii) The Ghana Institution of Surveyors;",
+   "change": {
+    "ours": "the",
+    "scan": "The"
+   },
+   "pdfPage": 87,
+   "printedPage": 144,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(iii) The Ghana Institution of Surveyors;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/264",
+   "path": "(1)",
+   "ours": "also, the Chairman and members of a Regional Lands Commission other than the Executive",
+   "scan": "also, the Chairman and members of the Regional Lands Commission other than the Executive",
+   "change": {
+    "ours": "a",
+    "scan": "the"
+   },
+   "pdfPage": 88,
+   "printedPage": 146,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "also, the Chairman and members of the Regional Lands Commission other than the Executive"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "possible",
+   "note": "\"the Regional Lands Commission\" against \"a\": there is one for each region."
+  },
+  {
+   "id": "art/264",
+   "path": "(2)",
+   "ours": "(2) The office of the Chairman or a member of the Lands Commission or of",
+   "scan": "(2) The office of the Chairman or member of the Lands Commission or of",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 88,
+   "printedPage": 146,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(2) The office of the Chairman or member of the Lands Commission or of"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/266",
+   "path": "(3)",
+   "ours": "Where, on the twenty-second day of August 1969, any person not being a",
+   "scan": "Where, on the twenty-second day of august 1969, any person not being a",
+   "change": {
+    "ours": "August",
+    "scan": "august"
+   },
+   "pdfPage": 89,
+   "printedPage": 147,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Where, on the twenty-second day of august 1969, any person not being a"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/266",
+   "path": "(5)",
+   "ours": "(5) Where on the twenty-second day of August 1969 any person not being a citizen",
+   "scan": "(5) Where on the twenty-second day of august 1969 any person not being a citizen",
+   "change": {
+    "ours": "August",
+    "scan": "august"
+   },
+   "pdfPage": 89,
+   "printedPage": 147,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "day of august 1969"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/266",
+   "path": "(5)",
+   "ours": "years commencing from the twenty-second day of August 1969.",
+   "scan": "years commencing from the twenty-second day of august 1969.",
+   "change": {
+    "ours": "August",
+    "scan": "august"
+   },
+   "pdfPage": 89,
+   "printedPage": 147,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "years commencing from the twenty-second day of august 1969."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/267",
+   "path": "(6)(a)",
+   "ours": "(a) twenty-five percent to the stool through the traditional authority",
+   "scan": "(a) twenty-five per cent to the stool through the traditional authority",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 89,
+   "printedPage": 148,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(a) twenty-five per cent to the stool through the traditional authority"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/267",
+   "path": "(6)(b)",
+   "ours": "(b) twenty percent to the traditional authority; and",
+   "scan": "(b) twenty per cent to the traditional authority; and",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 89,
+   "printedPage": 148,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) twenty per cent to the traditional authority; and"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/267",
+   "path": "(6)(c)",
+   "ours": "(c) fifty-five percent to the District Assembly, within the",
+   "scan": "(c) fifty-five per cent to the District Assembly, within the",
+   "change": {
+    "ours": "percent",
+    "scan": "per cent"
+   },
+   "pdfPage": 89,
+   "printedPage": 148,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(c) fifty-five per cent to the District Assembly, within the"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/267",
+   "path": "(8)",
+   "ours": "Lands Commission and the Administrator of Stool lands shall co-ordinate with all relevant public agencies",
+   "scan": "Lands Commission and the Administrator of Stool Lands shall co-ordinate with all relevant public agencies",
+   "change": {
+    "ours": "lands",
+    "scan": "Lands"
+   },
+   "pdfPage": 89,
+   "printedPage": 148,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "Lands Commission and the Administrator of Stool Lands shall co-ordinate with all relevant public agencies"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/267",
+   "path": "(9)",
+   "ours": "the establishment of Regional branches of the Office of the Administrator of Stool Lands to",
+   "scan": "the establishment of Regional branches of the office of the Administrator of Stool Lands to",
+   "change": {
+    "ours": "Office",
+    "scan": "office"
+   },
+   "pdfPage": 90,
+   "printedPage": 149,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "the establishment of Regional branches of the office of the Administrator of Stool Lands to"
+   },
+   "confidence": "high",
+   "support": "scan and another copy",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as the scan"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/268",
+   "path": "(2)",
+   "ours": "by the votes of not less than two-thirds of all the members of Parliament,",
+   "scan": "by the votes of not less than two-third of all the members of Parliament,",
+   "change": {
+    "ours": "two-thirds",
+    "scan": "two-third"
+   },
+   "pdfPage": 90,
+   "printedPage": 149,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "by the votes of not less than two-third of all the members of Parliament,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/268",
+   "path": "(2)",
+   "ours": "article any particular class of transactions, contracts or undertakings.",
+   "scan": "article any particular class of transactions, contract or undertakings.",
+   "change": {
+    "ours": "contracts",
+    "scan": "contract"
+   },
+   "pdfPage": 90,
+   "printedPage": 149,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "article any particular class of transactions, contract or undertakings."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/269",
+   "path": "(2)",
+   "ours": "any mineral, water or other natural resource of Ghana.",
+   "scan": "any mineral, water or other natural resources of Ghana.",
+   "change": {
+    "ours": "resource",
+    "scan": "resources"
+   },
+   "pdfPage": 90,
+   "printedPage": 149,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "any mineral, water or other natural resources of Ghana."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/270",
+   "path": "(3)(a)",
+   "ours": "deposition of a person as a chief;",
+   "scan": "deposition of a person as a chief.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 90,
+   "printedPage": 150,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "deposition of a person as a chief."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/270",
+   "path": "(3)(b)",
+   "ours": "(b) a traditional council or a Regional House of Chiefs or the National",
+   "scan": "(b) a traditional council or Regional House of Chiefs or the National",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 90,
+   "printedPage": 150,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) a traditional council or Regional House of Chiefs or the National"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  }
+ ]
+}

@@ -1,0 +1,11604 @@
+{
+ "refs": [
+  {
+   "site": {
+    "id": "art/2",
+    "path": "(2)"
+   },
+   "start": 65,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/2",
+    "path": "(3)"
+   },
+   "start": 80,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/2",
+    "path": "(4)"
+   },
+   "start": 84,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/2",
+    "path": "(5)"
+   },
+   "start": 41,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(3)(b)"
+   },
+   "start": 55,
+   "raw": "paragraph (a) of this clause",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(3)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(4)(a)"
+   },
+   "start": 138,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(4)(b)"
+   },
+   "start": 126,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(5)"
+   },
+   "start": 136,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(6)"
+   },
+   "start": 30,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(6)"
+   },
+   "start": 92,
+   "raw": "that clause",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(7)"
+   },
+   "start": 117,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(1)"
+   },
+   "start": 29,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(3)"
+   },
+   "start": 202,
+   "raw": "paragraphs (a), (b) and (c) of clause (1) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(1)(a)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(1)(b)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(1)(c)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(4)"
+   },
+   "start": 46,
+   "raw": "clause (2) or (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(4)"
+   },
+   "start": 198,
+   "raw": "those clauses",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(6)"
+   },
+   "start": 56,
+   "raw": "clauses (4) and (5)",
+   "kind": "clause",
+   "how": "implicit",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(7)"
+   },
+   "start": 285,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(8)"
+   },
+   "start": 27,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/5",
+    "path": "(8)"
+   },
+   "start": 126,
+   "raw": "clauses (4) and (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(2)"
+   },
+   "start": 0,
+   "raw": "Clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(2)"
+   },
+   "start": 163,
+   "raw": "clause (1) of article 6",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/6",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(3)"
+   },
+   "start": 100,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(4)"
+   },
+   "start": 74,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(4)"
+   },
+   "start": 110,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(5)"
+   },
+   "start": 58,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/7",
+    "path": "(6)"
+   },
+   "start": 43,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/8",
+    "path": "(2)"
+   },
+   "start": 21,
+   "raw": "article 94(2)(a)",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(2)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/8",
+    "path": "(2)"
+   },
+   "start": 148,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/8",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/9",
+    "path": "(2)"
+   },
+   "start": 32,
+   "raw": "article 7",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/9",
+    "path": "(4)"
+   },
+   "start": 219,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/9",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/10",
+    "path": "(1)"
+   },
+   "start": 15,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/6",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/7",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/8",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/9",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/10",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/10",
+    "path": "(2)"
+   },
+   "start": 20,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/10",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/11",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/11",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/11",
+    "path": "(4)"
+   },
+   "start": 56,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/11",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/12",
+    "path": "(1)"
+   },
+   "start": 55,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/12",
+    "path": "(2)"
+   },
+   "start": 206,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/13",
+    "path": "(2)"
+   },
+   "start": 91,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/14",
+    "path": "(4)"
+   },
+   "start": 54,
+   "raw": "paragraph (a) or (b) of clause (3) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/14",
+     "path": "(3)(a)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(3)(b)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/16",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/17",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/17",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/17",
+    "path": "(5)"
+   },
+   "start": 47,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/17",
+    "path": "(5)"
+   },
+   "start": 111,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(8)"
+   },
+   "start": 16,
+   "raw": "clause (7) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(7)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(9)"
+   },
+   "start": 0,
+   "raw": "Paragraphs (a) and (b) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(2)(a)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(2)(b)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(12)"
+   },
+   "start": 0,
+   "raw": "Clause (11) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(11)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(15)"
+   },
+   "start": 11,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(16)(a)"
+   },
+   "start": 0,
+   "raw": "paragraph (c) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(2)(c)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(16)(b)"
+   },
+   "start": 0,
+   "raw": "clause (7) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(7)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(17)"
+   },
+   "start": 11,
+   "raw": "clause (18) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(18)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(19)"
+   },
+   "start": 39,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(19)"
+   },
+   "start": 68,
+   "raw": "clause (20) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(20)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(21)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/20",
+    "path": "(3)"
+   },
+   "start": 94,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/20",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/21",
+    "path": "(2)"
+   },
+   "start": 137,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/21",
+    "path": "(4)"
+   },
+   "start": 113,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/21",
+    "path": "(5)"
+   },
+   "start": 95,
+   "raw": "paragraph (a) of clause (4) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/21",
+     "path": "(4)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/21",
+    "path": "(6)"
+   },
+   "start": 29,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/21",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/22",
+    "path": "(3)"
+   },
+   "start": 75,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/22",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/24",
+    "path": "(4)"
+   },
+   "start": 75,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/24",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/28",
+    "path": "(5)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/29",
+    "path": "(8)"
+   },
+   "start": 97,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(2)"
+   },
+   "start": 39,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(2)"
+   },
+   "start": 93,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(5)"
+   },
+   "start": 11,
+   "raw": "clause (7) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(7)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(5)"
+   },
+   "start": 122,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(7)"
+   },
+   "start": 174,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(8)"
+   },
+   "start": 170,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(9)"
+   },
+   "start": 73,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(10)"
+   },
+   "start": 128,
+   "raw": "articles 12 to 30",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(3)"
+   },
+   "start": 234,
+   "raw": "clause (10) of article 31",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(10)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(3)"
+   },
+   "start": 445,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(4)"
+   },
+   "start": 16,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/32",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(4)"
+   },
+   "start": 72,
+   "raw": "that clause",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/32",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(4)(c)"
+   },
+   "start": 161,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/32",
+    "path": "(5)"
+   },
+   "start": 97,
+   "raw": "clause (1) of article 31",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/33",
+    "path": "(2)"
+   },
+   "start": 26,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/33",
+    "path": "(4)"
+   },
+   "start": 139,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/33",
+    "path": "(5)"
+   },
+   "start": 128,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/34",
+    "path": "(1)"
+   },
+   "start": 54,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/35",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/37",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/38",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/39",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/40",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/41",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/34",
+    "path": "(2)"
+   },
+   "start": 146,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/35",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/37",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/38",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/39",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/40",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/41",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/35",
+    "path": "(6)"
+   },
+   "start": 52,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/35",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/36",
+    "path": "(5)"
+   },
+   "start": 24,
+   "raw": "foregoing clauses of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/36",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/36",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/36",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/37",
+    "path": "(1)"
+   },
+   "start": 174,
+   "raw": "Chapter 5",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/37",
+    "path": "(3)"
+   },
+   "start": 46,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/37",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/39",
+    "path": "(1)"
+   },
+   "start": 11,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/39",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/43",
+    "path": "(2)"
+   },
+   "start": 72,
+   "raw": "article 70",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/47",
+    "path": "(4)"
+   },
+   "start": 20,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/47",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/47",
+    "path": "(6)"
+   },
+   "start": 57,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/47",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/47",
+    "path": "(7)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/47",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/47",
+    "path": "(7)"
+   },
+   "start": 192,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/47",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/48",
+    "path": "(2)"
+   },
+   "start": 64,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/48",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/50",
+    "path": "(3)"
+   },
+   "start": 40,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/50",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/55",
+    "path": "(3)"
+   },
+   "start": 29,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/55",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/55",
+    "path": "(17)"
+   },
+   "start": 29,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/42",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/43",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/44",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/45",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/46",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/47",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/48",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/49",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/50",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/51",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/52",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/53",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/54",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/55",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/56",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/57",
+    "path": "(3)"
+   },
+   "start": 144,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/57",
+    "path": "(4)"
+   },
+   "start": 39,
+   "raw": "article 2",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/58",
+    "path": "(3)"
+   },
+   "start": 92,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/58",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(3)"
+   },
+   "start": 18,
+   "raw": "article 62",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/62",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(4)"
+   },
+   "start": 231,
+   "raw": "article 63",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(5)"
+   },
+   "start": 176,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(7)"
+   },
+   "start": 60,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/60",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(9)"
+   },
+   "start": 92,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/60",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(9)"
+   },
+   "start": 163,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(10)"
+   },
+   "start": 66,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/60",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(12)"
+   },
+   "start": 85,
+   "raw": "clause (11) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/60",
+     "path": "(11)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/60",
+    "path": "(14)"
+   },
+   "start": 18,
+   "raw": "article 69",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/62",
+    "path": "(c)"
+   },
+   "start": 125,
+   "raw": "paragraphs (c), (d), and (e) of clause (2) of article 94",
+   "kind": "paragraph",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(2)(c)",
+     "exists": true
+    },
+    {
+     "id": "art/94",
+     "path": "(2)(d)",
+     "exists": true
+    },
+    {
+     "id": "art/94",
+     "path": "(2)(e)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/62",
+    "path": "(c)"
+   },
+   "start": 324,
+   "raw": "clause (5) of that article",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/63",
+    "path": "(4)"
+   },
+   "start": 140,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/63",
+    "path": "(5)"
+   },
+   "start": 54,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/63",
+    "path": "(6)"
+   },
+   "start": 113,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/63",
+    "path": "(7)"
+   },
+   "start": 31,
+   "raw": "clause (5) or (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(5)",
+     "exists": true
+    },
+    {
+     "id": "art/63",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/63",
+    "path": "(8)"
+   },
+   "start": 51,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/65",
+    "path": ""
+   },
+   "start": 115,
+   "raw": "article 63",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/63",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/66",
+    "path": "(1)"
+   },
+   "start": 48,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/66",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/66",
+    "path": "(3)(a)"
+   },
+   "start": 45,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/66",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/66",
+    "path": "(3)(b)"
+   },
+   "start": 76,
+   "raw": "article 69",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/68",
+    "path": "(3)"
+   },
+   "start": 157,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/68",
+    "path": "(4)"
+   },
+   "start": 187,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/68",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/68",
+    "path": "(5)"
+   },
+   "start": 73,
+   "raw": "clauses (3) and (4)",
+   "kind": "clause",
+   "how": "implicit",
+   "targets": [
+    {
+     "id": "art/68",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/68",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/68",
+    "path": "(6)"
+   },
+   "start": 49,
+   "raw": "paragraph (c) of clause (1) of article 69",
+   "kind": "paragraph",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(1)(c)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/68",
+    "path": "(6)"
+   },
+   "start": 284,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(1)"
+   },
+   "start": 96,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(1)(a)"
+   },
+   "start": 101,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(2)(b)"
+   },
+   "start": 128,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(3)"
+   },
+   "start": 26,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(5)"
+   },
+   "start": 21,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/69",
+    "path": "(9)"
+   },
+   "start": 49,
+   "raw": "clauses (4) and (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/69",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/69",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/71",
+    "path": "(2)"
+   },
+   "start": 347,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/71",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/72",
+    "path": "(3)"
+   },
+   "start": 70,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/72",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/79",
+    "path": "(3)"
+   },
+   "start": 0,
+   "raw": "Clause (3) of article 78",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/78",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/80",
+    "path": ""
+   },
+   "start": 231,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/82",
+    "path": "(2)"
+   },
+   "start": 43,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/82",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/82",
+    "path": "(4)"
+   },
+   "start": 74,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/82",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/82",
+    "path": "(5)"
+   },
+   "start": 59,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/82",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/82",
+    "path": "(6)"
+   },
+   "start": 27,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/82",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/83",
+    "path": "(4)"
+   },
+   "start": 74,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/83",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/89",
+    "path": "(2)(c)"
+   },
+   "start": 124,
+   "raw": "article 51",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/51",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/89",
+    "path": "(4)"
+   },
+   "start": 197,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/89",
+    "path": "(7)"
+   },
+   "start": 141,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/90",
+    "path": "(3)"
+   },
+   "start": 30,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/90",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/91",
+    "path": "(2)"
+   },
+   "start": 26,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/91",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/91",
+    "path": "(3)"
+   },
+   "start": 428,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/91",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/94",
+    "path": "(1)"
+   },
+   "start": 29,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/94",
+    "path": "(4)"
+   },
+   "start": 20,
+   "raw": "paragraph (d) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(2)(d)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/94",
+    "path": "(4)"
+   },
+   "start": 361,
+   "raw": "that paragraph",
+   "kind": "paragraph",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(2)(d)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/94",
+    "path": "(5)"
+   },
+   "start": 82,
+   "raw": "paragraph (c) or (d) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(2)(c)",
+     "exists": true
+    },
+    {
+     "id": "art/94",
+     "path": "(2)(d)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/95",
+    "path": "(4)"
+   },
+   "start": 194,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/95",
+    "path": "(5)"
+   },
+   "start": 134,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/96",
+    "path": "(3)"
+   },
+   "start": 18,
+   "raw": "clause (2) of article 95",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/95",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/97",
+    "path": "(1)(e)"
+   },
+   "start": 146,
+   "raw": "article 94",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/97",
+    "path": "(2)"
+   },
+   "start": 16,
+   "raw": "paragraph (g) of clause (1) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/97",
+     "path": "(1)(g)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/98",
+    "path": "(1)"
+   },
+   "start": 138,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/99",
+    "path": "(2)"
+   },
+   "start": 64,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/99",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/100",
+    "path": "(1)"
+   },
+   "start": 233,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/100",
+    "path": "(2)"
+   },
+   "start": 67,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/100",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/103",
+    "path": "(6)"
+   },
+   "start": 28,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/103",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(2)"
+   },
+   "start": 53,
+   "raw": "paragraph (a) of article 108",
+   "kind": "paragraph",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/108",
+     "path": "(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(4)"
+   },
+   "start": 120,
+   "raw": "article 103",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/103",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(7)"
+   },
+   "start": 301,
+   "raw": "article 90",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/90",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(8)(b)"
+   },
+   "start": 109,
+   "raw": "article 90",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/90",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(9)"
+   },
+   "start": 141,
+   "raw": "clause (8) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(8)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(10)"
+   },
+   "start": 32,
+   "raw": "clause (9) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(12)"
+   },
+   "start": 18,
+   "raw": "clauses (7) to (10) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(7)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(8)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(9)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(10)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(12)"
+   },
+   "start": 142,
+   "raw": "article 108",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/108",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(13)"
+   },
+   "start": 129,
+   "raw": "provisions of the preceding clauses of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(5)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(6)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(7)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(8)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(9)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(10)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(11)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(12)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(13)"
+   },
+   "start": 193,
+   "raw": "clause (1)",
+   "kind": "clause",
+   "how": "implicit",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/106",
+    "path": "(13)"
+   },
+   "start": 208,
+   "raw": "paragraph (a) of clause (2)",
+   "kind": "paragraph",
+   "how": "implicit",
+   "targets": [
+    {
+     "id": "art/106",
+     "path": "(2)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/107",
+    "path": "(b)"
+   },
+   "start": 235,
+   "raw": "articles 178 to 182",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/178",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/180",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/181",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/182",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/108",
+    "path": "(b)"
+   },
+   "start": 184,
+   "raw": "paragraph (a) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/108",
+     "path": "(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/109",
+    "path": "(2)"
+   },
+   "start": 46,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/109",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/112",
+    "path": "(3)"
+   },
+   "start": 39,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/112",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/112",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "clause (2) of article 113",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/112",
+    "path": "(4)"
+   },
+   "start": 185,
+   "raw": "clause (1) of that article",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/112",
+    "path": "(6)"
+   },
+   "start": 16,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/112",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/113",
+    "path": "(1)"
+   },
+   "start": 11,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/113",
+    "path": "(2)"
+   },
+   "start": 229,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/113",
+    "path": "(2)"
+   },
+   "start": 362,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/113",
+    "path": "(4)"
+   },
+   "start": 66,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/113",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/114",
+    "path": ""
+   },
+   "start": 266,
+   "raw": "article 97 (1) (c) or (d)",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/97",
+     "path": "(1)(c)",
+     "exists": true
+    },
+    {
+     "id": "art/97",
+     "path": "(1)(d)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/114",
+    "path": ""
+   },
+   "start": 517,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(1)"
+   },
+   "start": 29,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(1)"
+   },
+   "start": 90,
+   "raw": "article 115",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/115",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(3)"
+   },
+   "start": 35,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(4)"
+   },
+   "start": 63,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(4)"
+   },
+   "start": 433,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(5)"
+   },
+   "start": 150,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(5)"
+   },
+   "start": 219,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(5)"
+   },
+   "start": 294,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/116",
+    "path": "(6)"
+   },
+   "start": 56,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/116",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/121",
+    "path": "(3)"
+   },
+   "start": 80,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/121",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/127",
+    "path": "(7)"
+   },
+   "start": 20,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/128",
+    "path": "(2)"
+   },
+   "start": 134,
+   "raw": "article 133",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/130",
+    "path": "(1)"
+   },
+   "start": 125,
+   "raw": "article 33",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/130",
+    "path": "(2)"
+   },
+   "start": 67,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/130",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/131",
+    "path": "(2)"
+   },
+   "start": 16,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/131",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/133",
+    "path": "(2)"
+   },
+   "start": 54,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/134",
+    "path": "(b)"
+   },
+   "start": 71,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/134",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/135",
+    "path": "(2)"
+   },
+   "start": 31,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/135",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/136",
+    "path": "(1)(b)"
+   },
+   "start": 11,
+   "raw": "clauses (2) and (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/136",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/136",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/136",
+    "path": "(2)"
+   },
+   "start": 90,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/136",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/136",
+    "path": "(5)"
+   },
+   "start": 11,
+   "raw": "clause (3) of article 129",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/129",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/138",
+    "path": "(b)"
+   },
+   "start": 104,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/138",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/139",
+    "path": "(2)(d)"
+   },
+   "start": 102,
+   "raw": "article 19",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/143",
+    "path": "(2)"
+   },
+   "start": 96,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/144",
+    "path": "(10)"
+   },
+   "start": 25,
+   "raw": "clause (9) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/144",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/144",
+    "path": "(11)"
+   },
+   "start": 107,
+   "raw": "clause (9) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/144",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/144",
+    "path": "(11)"
+   },
+   "start": 160,
+   "raw": "clause (9) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/144",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/145",
+    "path": "(2)(c)"
+   },
+   "start": 48,
+   "raw": "article 146",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/145",
+    "path": "(4)"
+   },
+   "start": 72,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(2)"
+   },
+   "start": 151,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(5)"
+   },
+   "start": 30,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(7)"
+   },
+   "start": 30,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(8)"
+   },
+   "start": 22,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(10)"
+   },
+   "start": 56,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/146",
+    "path": "(11)"
+   },
+   "start": 58,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/147",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/147",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/148",
+    "path": ""
+   },
+   "start": 29,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/148",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/151",
+    "path": "(2)"
+   },
+   "start": 19,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/151",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/152",
+    "path": "(2)"
+   },
+   "start": 20,
+   "raw": "paragraph (c) of clause (1) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/152",
+     "path": "(1)(c)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/155",
+    "path": "(1)"
+   },
+   "start": 34,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/125",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/126",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/128",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/129",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/130",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/131",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/132",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/134",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/135",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/136",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/137",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/138",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/139",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/140",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/141",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/142",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/144",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/147",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/148",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/149",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/150",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/151",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/152",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/153",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/154",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/156",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/158",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/159",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/160",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/161",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/155",
+    "path": "(1)+tail"
+   },
+   "start": 22,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/155",
+    "path": "(2)"
+   },
+   "start": 63,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/155",
+    "path": "(3)"
+   },
+   "start": 77,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/156",
+    "path": "(1)"
+   },
+   "start": 375,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/156",
+    "path": "(3)"
+   },
+   "start": 57,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/156",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/157",
+    "path": "(3)"
+   },
+   "start": 21,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/157",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/158",
+    "path": "(2)"
+   },
+   "start": 251,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/158",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/159",
+    "path": ""
+   },
+   "start": 273,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/125",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/126",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/128",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/129",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/130",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/131",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/132",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/134",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/135",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/136",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/137",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/138",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/139",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/140",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/141",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/142",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/144",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/147",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/148",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/149",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/150",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/151",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/152",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/153",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/154",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/156",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/158",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/159",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/160",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/161",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/161",
+    "path": ""
+   },
+   "start": 3,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/125",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/126",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/128",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/129",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/130",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/131",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/132",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/134",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/135",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/136",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/137",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/138",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/139",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/140",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/141",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/142",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/144",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/147",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/148",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/149",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/150",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/151",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/152",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/153",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/154",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/156",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/158",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/159",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/160",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/161",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/164",
+    "path": ""
+   },
+   "start": 18,
+   "raw": "articles 162 and 163",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/162",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/163",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/165",
+    "path": ""
+   },
+   "start": 46,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/162",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/163",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/164",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/165",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/166",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/167",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/168",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/169",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/170",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/171",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/172",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/173",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/165",
+    "path": ""
+   },
+   "start": 170,
+   "raw": "Chapter 5",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/173",
+    "path": ""
+   },
+   "start": 11,
+   "raw": "article 167",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/167",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/174",
+    "path": "(2)"
+   },
+   "start": 41,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/174",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/174",
+    "path": "(3)"
+   },
+   "start": 167,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/174",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/176",
+    "path": "(1)"
+   },
+   "start": 77,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/176",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/176",
+    "path": "(2)"
+   },
+   "start": 44,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/176",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/178",
+    "path": "(1)(b)(iii)"
+   },
+   "start": 38,
+   "raw": "article 179",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(3)(a)"
+   },
+   "start": 97,
+   "raw": "article 127",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(4)"
+   },
+   "start": 46,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(4)"
+   },
+   "start": 124,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(4)"
+   },
+   "start": 187,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(5)"
+   },
+   "start": 52,
+   "raw": "clause (4)",
+   "kind": "clause",
+   "how": "implicit",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(9)"
+   },
+   "start": 116,
+   "raw": "clause (8) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(8)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(10)"
+   },
+   "start": 20,
+   "raw": "provisions of the preceding clauses of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(5)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(6)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(7)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(8)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(11)"
+   },
+   "start": 54,
+   "raw": "clauses (1) and (8) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/179",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/179",
+     "path": "(8)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/181",
+    "path": "(2)"
+   },
+   "start": 32,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/181",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/181",
+    "path": "(4)"
+   },
+   "start": 48,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/181",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/181",
+    "path": "(5)"
+   },
+   "start": 0,
+   "raw": "This article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/181",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/181",
+    "path": "(6)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/181",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/182",
+    "path": "(2)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/182",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/183",
+    "path": "(2)(d)"
+   },
+   "start": 42,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/183",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/183",
+    "path": "(3)"
+   },
+   "start": 61,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/183",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/183",
+    "path": "(4)(b)"
+   },
+   "start": 26,
+   "raw": "article 285",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/285",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/184",
+    "path": "(3)"
+   },
+   "start": 108,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/184",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(3)"
+   },
+   "start": 20,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(4)"
+   },
+   "start": 84,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(5)"
+   },
+   "start": 146,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(8)"
+   },
+   "start": 0,
+   "raw": "Paragraph (a) of clause (7) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(7)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(8)"
+   },
+   "start": 301,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(10)"
+   },
+   "start": 104,
+   "raw": "clause (9) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/187",
+     "path": "(9)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(13)"
+   },
+   "start": 18,
+   "raw": "article 146",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(16)"
+   },
+   "start": 174,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/190",
+    "path": "(3)"
+   },
+   "start": 90,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/190",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/190",
+    "path": "(4)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/190",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/190",
+    "path": "(4)"
+   },
+   "start": 112,
+   "raw": "article 192",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/192",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/194",
+    "path": "(2)(b)"
+   },
+   "start": 49,
+   "raw": "article 70",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/194",
+    "path": "(5)"
+   },
+   "start": 11,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/194",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/194",
+    "path": "(6)"
+   },
+   "start": 18,
+   "raw": "article 146",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/194",
+    "path": "(6)(b)"
+   },
+   "start": 48,
+   "raw": "paragraph (b) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/194",
+     "path": "(2)(b)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/194",
+    "path": "(7)"
+   },
+   "start": 175,
+   "raw": "article 71",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/195",
+    "path": "(2)"
+   },
+   "start": 104,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/195",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/199",
+    "path": "(4)"
+   },
+   "start": 16,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/199",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/202",
+    "path": "(2)"
+   },
+   "start": 108,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/202",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/202",
+    "path": "(4)"
+   },
+   "start": 101,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/202",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/203",
+    "path": "(3)"
+   },
+   "start": 23,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/203",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/207",
+    "path": "(2)"
+   },
+   "start": 80,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/207",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/207",
+    "path": "(4)"
+   },
+   "start": 101,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/207",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/208",
+    "path": "(3)"
+   },
+   "start": 23,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/208",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/212",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/212",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/213",
+    "path": ""
+   },
+   "start": 83,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/213",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/214",
+    "path": "(3)"
+   },
+   "start": 23,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/214",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/215",
+    "path": ""
+   },
+   "start": 118,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/210",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/211",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/212",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/213",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/214",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/215",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/217",
+    "path": ""
+   },
+   "start": 64,
+   "raw": "article 70",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/218",
+    "path": "(d)"
+   },
+   "start": 104,
+   "raw": "paragraphs (a), (b) and (c) of this clause",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/218",
+     "path": "(a)",
+     "exists": true
+    },
+    {
+     "id": "art/218",
+     "path": "(b)",
+     "exists": true
+    },
+    {
+     "id": "art/218",
+     "path": "(c)",
+     "exists": true
+    }
+   ],
+   "problem": "noEnclosingClause"
+  },
+  {
+   "site": {
+    "id": "art/220",
+    "path": ""
+   },
+   "start": 35,
+   "raw": "article 216",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/216",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/230",
+    "path": ""
+   },
+   "start": 87,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/216",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/217",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/218",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/219",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/220",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/221",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/222",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/223",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/224",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/225",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/226",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/227",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/228",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/229",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/230",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/231",
+    "path": ""
+   },
+   "start": 190,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/231",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/232",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/233",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/234",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/235",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/236",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/237",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/238",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/239",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/244",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/244",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/246",
+    "path": "(2)"
+   },
+   "start": 68,
+   "raw": "clause (3) of article 243",
+   "kind": "clause",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/243",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/252",
+    "path": "(6)"
+   },
+   "start": 11,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/240",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/241",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/242",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/243",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/244",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/245",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/246",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/247",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/248",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/249",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/250",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/251",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/252",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/253",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/254",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/255",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/256",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/255",
+    "path": "(3)"
+   },
+   "start": 11,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/240",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/241",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/242",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/243",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/244",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/245",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/246",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/247",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/248",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/249",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/250",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/251",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/252",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/253",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/254",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/255",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/256",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(2)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(2)"
+   },
+   "start": 49,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(3)"
+   },
+   "start": 275,
+   "raw": "clauses (1) and (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/257",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(4)"
+   },
+   "start": 73,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(4)"
+   },
+   "start": 233,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/257",
+    "path": "(5)"
+   },
+   "start": 0,
+   "raw": "Clauses (3) and (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/257",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/259",
+    "path": ""
+   },
+   "start": 93,
+   "raw": "article 70",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/260",
+    "path": "(1)"
+   },
+   "start": 149,
+   "raw": "article 258",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/258",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/263",
+    "path": ""
+   },
+   "start": 333,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/263",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/264",
+    "path": "(2)(a)"
+   },
+   "start": 31,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/264",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/264",
+    "path": "(2)(b)"
+   },
+   "start": 86,
+   "raw": "article 263",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/263",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/266",
+    "path": "(2)"
+   },
+   "start": 78,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/266",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/267",
+    "path": "(2)(b)"
+   },
+   "start": 180,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/267",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/267",
+    "path": "(2)(c)"
+   },
+   "start": 74,
+   "raw": "clause (6) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/267",
+     "path": "(6)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/267",
+    "path": "(4)"
+   },
+   "start": 95,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/267",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/268",
+    "path": "(2)"
+   },
+   "start": 145,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/268",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/269",
+    "path": "(2)"
+   },
+   "start": 16,
+   "raw": "article 268",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/268",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/269",
+    "path": "(2)"
+   },
+   "start": 141,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/269",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/270",
+    "path": "(3)"
+   },
+   "start": 113,
+   "raw": "clause (1) or (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/270",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/270",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/273",
+    "path": "(6)"
+   },
+   "start": 139,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/273",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/276",
+    "path": "(2)"
+   },
+   "start": 16,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/276",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/276",
+    "path": "(2)"
+   },
+   "start": 47,
+   "raw": "paragraph (c) of clause (3) of article 94",
+   "kind": "paragraph",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/94",
+     "path": "(3)(c)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/277",
+    "path": ""
+   },
+   "start": 3,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/270",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/271",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/272",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/273",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/274",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/275",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/276",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/277",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/278",
+    "path": "(1)"
+   },
+   "start": 11,
+   "raw": "article 5",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/5",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/278",
+    "path": "(2)"
+   },
+   "start": 29,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/278",
+    "path": "(3)"
+   },
+   "start": 101,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/278",
+    "path": "(4)"
+   },
+   "start": 11,
+   "raw": "clause (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/278",
+    "path": "(4)"
+   },
+   "start": 85,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/280",
+    "path": "(3)"
+   },
+   "start": 32,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/280",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/280",
+    "path": "(5)"
+   },
+   "start": 113,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/280",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/280",
+    "path": "(6)"
+   },
+   "start": 33,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/280",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/280",
+    "path": "(6)"
+   },
+   "start": 209,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/280",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/281",
+    "path": "(2)"
+   },
+   "start": 29,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/279",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/280",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/281",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/282",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/283",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/281",
+    "path": "(2)"
+   },
+   "start": 90,
+   "raw": "article 157",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/282",
+    "path": "(2)"
+   },
+   "start": 24,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/282",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(1)"
+   },
+   "start": 48,
+   "raw": "clause (5) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(2)"
+   },
+   "start": 146,
+   "raw": "article 287",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(3)"
+   },
+   "start": 27,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(3)(b)"
+   },
+   "start": 47,
+   "raw": "article 278",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/278",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(4)"
+   },
+   "start": 94,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(5)"
+   },
+   "start": 46,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(6)"
+   },
+   "start": 156,
+   "raw": "clauses (1) to (3) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/286",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/286",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(7)"
+   },
+   "start": 106,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/286",
+    "path": "(7)"
+   },
+   "start": 232,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/287",
+    "path": "(1)"
+   },
+   "start": 92,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/284",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/285",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/288",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/288",
+    "path": ""
+   },
+   "start": 3,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/284",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/285",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/287",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/288",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/289",
+    "path": "(2)(b)"
+   },
+   "start": 43,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/289",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/292",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)"
+   },
+   "start": 0,
+   "raw": "This article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(a)"
+   },
+   "start": 18,
+   "raw": "articles 1, 2 and 3",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/1",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/2",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/3",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(b)"
+   },
+   "start": 26,
+   "raw": "articles 4 and 5",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/4",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/5",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(c)"
+   },
+   "start": 19,
+   "raw": "article 11",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/11",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(d)"
+   },
+   "start": 39,
+   "raw": "Chapter 5",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/12",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/13",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/15",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/16",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/17",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/20",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/21",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/23",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/24",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/25",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/26",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/27",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/33",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(e)"
+   },
+   "start": 30,
+   "raw": "articles 42, 43, 46, 49, 55 and 56",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/42",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/43",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/46",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/49",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/55",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/56",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(f)"
+   },
+   "start": 15,
+   "raw": "Chapter 8",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/57",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/58",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/59",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/60",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/61",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/62",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/63",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/64",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/65",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/66",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/67",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/68",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/69",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/70",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/71",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/72",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/73",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/74",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/75",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/76",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/77",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/78",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/79",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/80",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/81",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/82",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/83",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/84",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/85",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/86",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/87",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/88",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(g)"
+   },
+   "start": 17,
+   "raw": "articles 93 and 106",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/93",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/106",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(h)"
+   },
+   "start": 15,
+   "raw": "articles 125, 127, 129, 145 and 146",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/125",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/129",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(i)"
+   },
+   "start": 39,
+   "raw": "article 162, clauses (1) to (5)",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/162",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/162",
+     "path": "(2)",
+     "exists": true
+    },
+    {
+     "id": "art/162",
+     "path": "(3)",
+     "exists": true
+    },
+    {
+     "id": "art/162",
+     "path": "(4)",
+     "exists": true
+    },
+    {
+     "id": "art/162",
+     "path": "(5)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(j)"
+   },
+   "start": 9,
+   "raw": "articles 174 and 187",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/174",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/187",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(k)"
+   },
+   "start": 16,
+   "raw": "article 200",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/200",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(l)"
+   },
+   "start": 27,
+   "raw": "article 210",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/210",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(m)"
+   },
+   "start": 55,
+   "raw": "articles 216 and 225",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/216",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/225",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(n)"
+   },
+   "start": 41,
+   "raw": "article 231",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/231",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(o)"
+   },
+   "start": 39,
+   "raw": "articles 240 and 252",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/240",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/252",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(p)"
+   },
+   "start": 13,
+   "raw": "article 270",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/270",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(q)"
+   },
+   "start": 37,
+   "raw": "article 286",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/286",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(r)"
+   },
+   "start": 31,
+   "raw": "Chapter 25",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/289",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/292",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(1)(s)"
+   },
+   "start": 15,
+   "raw": "articles 293 and 299",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/293",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/299",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(3)"
+   },
+   "start": 161,
+   "raw": "this clause",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/290",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/290",
+    "path": "(6)"
+   },
+   "start": 107,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/291",
+    "path": "(4)"
+   },
+   "start": 50,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/292",
+    "path": "(b)"
+   },
+   "start": 265,
+   "raw": "this Chapter",
+   "kind": "chapter",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/289",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/292",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/293",
+    "path": "(3)"
+   },
+   "start": 61,
+   "raw": "paragraph (a) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/293",
+     "path": "(2)(a)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/293",
+    "path": "(3)"
+   },
+   "start": 225,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/293",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/293",
+    "path": "(6)"
+   },
+   "start": 61,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/293",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/293",
+    "path": "(7)"
+   },
+   "start": 60,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/293",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/294",
+    "path": "(2)"
+   },
+   "start": 11,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/294",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/294",
+    "path": "(3)"
+   },
+   "start": 21,
+   "raw": "clause (2) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/294",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/294",
+    "path": "(3)"
+   },
+   "start": 71,
+   "raw": "that clause",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "art/294",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/294",
+    "path": "(3)"
+   },
+   "start": 169,
+   "raw": "clause (1) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/294",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/294",
+    "path": "(4)"
+   },
+   "start": 20,
+   "raw": "this article",
+   "kind": "article",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/294",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[chief]"
+   },
+   "start": 42,
+   "raw": "article 277",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/277",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[entrenched provision]"
+   },
+   "start": 57,
+   "raw": "article 290",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[high crime]"
+   },
+   "start": 52,
+   "raw": "article 2",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/2",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[high treason]"
+   },
+   "start": 56,
+   "raw": "article 3",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/3",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[Minister]"
+   },
+   "start": 44,
+   "raw": "article 78 or 256",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/78",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/256",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[oath of allegiance]"
+   },
+   "start": 67,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[Rules of Court Committee]"
+   },
+   "start": 77,
+   "raw": "article 157",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[treason]"
+   },
+   "start": 38,
+   "raw": "article 19",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/19",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(2)(b)"
+   },
+   "start": 98,
+   "raw": "clause (4) of this article",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/295",
+     "path": "(4)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(3)"
+   },
+   "start": 11,
+   "raw": "paragraph (b) of clause (2) of this article",
+   "kind": "paragraph",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "art/295",
+     "path": "(2)(b)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/298",
+    "path": ""
+   },
+   "start": 29,
+   "raw": "Chapter 25",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/289",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/292",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "art/299",
+    "path": ""
+   },
+   "start": 45,
+   "raw": "First Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch1/1",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/2",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/3",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/4",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/5",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/6",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/7",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/9",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/10",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/11",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/12",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/13",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/15",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/16",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/17",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/19",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/20",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/21",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/23",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/24",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/25",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/26",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/27",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/33",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/35",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/37",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/1",
+    "path": "(2)"
+   },
+   "start": 29,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/1",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/2",
+    "path": "(2)"
+   },
+   "start": 272,
+   "raw": "article 124",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/124",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/2",
+    "path": "(3)"
+   },
+   "start": 153,
+   "raw": "subsection (2) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/2",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/2",
+    "path": "(4)"
+   },
+   "start": 144,
+   "raw": "subsection (3) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/2",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/2",
+    "path": "(5)"
+   },
+   "start": 181,
+   "raw": "article 110",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/110",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/3",
+    "path": "(1)"
+   },
+   "start": 317,
+   "raw": "Chapter 11",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/125",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/126",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/127",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/128",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/129",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/130",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/131",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/132",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/133",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/134",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/135",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/136",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/137",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/138",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/139",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/140",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/141",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/142",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/144",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/145",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/146",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/147",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/148",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/149",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/150",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/151",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/152",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/153",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/154",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/155",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/156",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/157",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/158",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/159",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/160",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "art/161",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/3",
+    "path": "(2)"
+   },
+   "start": 56,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/3",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/4",
+    "path": "(2)"
+   },
+   "start": 19,
+   "raw": "this section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/4",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/4",
+    "path": "(2)"
+   },
+   "start": 173,
+   "raw": "Second Schedule",
+   "kind": "schedule",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch2/oath-of-allegiance",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/presidential-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-vice-president",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/judicial-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-member-of-council-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/cabinet-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-minister-of-state",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-secrecy",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/official-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/speakers-oath",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-a-member-of-parliament",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch2/oath-of-the-auditor-general",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/6",
+    "path": "(a)"
+   },
+   "start": 76,
+   "raw": "article 143",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/143",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/6",
+    "path": "(b)"
+   },
+   "start": 56,
+   "raw": "article 126",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/126",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/7",
+    "path": "(3)"
+   },
+   "start": 107,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/7",
+    "path": "(4)"
+   },
+   "start": 42,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/7",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(2)"
+   },
+   "start": 214,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(3)"
+   },
+   "start": 0,
+   "raw": "This section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(4)"
+   },
+   "start": 177,
+   "raw": "subsections (1) and (2) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/8",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(5)"
+   },
+   "start": 35,
+   "raw": "this section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(6)"
+   },
+   "start": 321,
+   "raw": "this Schedule",
+   "kind": "schedule",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/1",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/2",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/3",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/4",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/5",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/6",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/7",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/9",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/10",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/11",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/12",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/13",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/15",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/16",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/17",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/19",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/20",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/21",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/23",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/24",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/25",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/26",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/27",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/33",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/35",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/37",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/8",
+    "path": "(7)"
+   },
+   "start": 56,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/10",
+    "path": ""
+   },
+   "start": 64,
+   "raw": "article 192",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/192",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/13",
+    "path": ""
+   },
+   "start": 16,
+   "raw": "article 199",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/199",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/17",
+    "path": ""
+   },
+   "start": 48,
+   "raw": "article 72",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/72",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/18",
+    "path": "(1)"
+   },
+   "start": 250,
+   "raw": "article 175",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/175",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/22",
+    "path": "(2)"
+   },
+   "start": 279,
+   "raw": "section 9 of this Schedule",
+   "kind": "section",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch1/9",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/23",
+    "path": "(2)"
+   },
+   "start": 84,
+   "raw": "article 252",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/252",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/26",
+    "path": ""
+   },
+   "start": 83,
+   "raw": "this Part",
+   "kind": "part",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/8",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/9",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/10",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/11",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/12",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/13",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/14",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/15",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/16",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/17",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/18",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/19",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/20",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/21",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/22",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/23",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/24",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/25",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/26",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/27",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/28",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/29",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/30",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/31",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/33",
+     "path": "",
+     "exists": true
+    },
+    {
+     "id": "sch1/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/35",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/36",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/37",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/31",
+    "path": "(2)"
+   },
+   "start": 75,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/31",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/32",
+    "path": "(1)"
+   },
+   "start": 29,
+   "raw": "articles 257 and 258",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/258",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/32",
+    "path": "(1)"
+   },
+   "start": 382,
+   "raw": "this section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/32",
+    "path": "(3)+tail"
+   },
+   "start": 184,
+   "raw": "articles 257 and 258",
+   "kind": "article",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/257",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/258",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/32",
+    "path": "(4)"
+   },
+   "start": 3,
+   "raw": "this section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/33",
+    "path": ""
+   },
+   "start": 11,
+   "raw": "section 32 of this Schedule",
+   "kind": "section",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch1/32",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/34",
+    "path": "(4)"
+   },
+   "start": 18,
+   "raw": "subsection (3) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/34",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/34",
+    "path": "(4)"
+   },
+   "start": 125,
+   "raw": "that subsection",
+   "kind": "clause",
+   "how": "anaphora",
+   "targets": [
+    {
+     "id": "sch1/34",
+     "path": "(3)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/35",
+    "path": "(1)"
+   },
+   "start": 11,
+   "raw": "subsection (2) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/35",
+     "path": "(2)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/36",
+    "path": "(2)"
+   },
+   "start": 66,
+   "raw": "subsection (1) of this section",
+   "kind": "clause",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/36",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/37",
+    "path": ""
+   },
+   "start": 28,
+   "raw": "Chapter 25",
+   "kind": "chapter",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "art/289",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/290",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/291",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "art/292",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/37",
+    "path": ""
+   },
+   "start": 101,
+   "raw": "this section",
+   "kind": "section",
+   "how": "relative",
+   "targets": [
+    {
+     "id": "sch1/37",
+     "path": "",
+     "exists": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "id": "sch1/37",
+    "path": ""
+   },
+   "start": 117,
+   "raw": "sections 34 and 35 of this Schedule",
+   "kind": "section",
+   "how": "explicit",
+   "targets": [
+    {
+     "id": "sch1/34",
+     "path": "(1)",
+     "exists": true
+    },
+    {
+     "id": "sch1/35",
+     "path": "(1)",
+     "exists": true
+    }
+   ]
+  }
+ ],
+ "unresolved": [],
+ "notReferences": [
+  {
+   "site": {
+    "id": "art/3",
+    "path": "(3)(a)"
+   },
+   "start": 138,
+   "raw": "ates this Constitution or any part of it, or attempts to do any ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/14",
+    "path": "(7)"
+   },
+   "start": 45,
+   "raw": "who has served the whole or a part of his sentence is acquitted ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/16",
+    "path": "(3)(d)"
+   },
+   "start": 34,
+   "raw": "labour reasonably required as part of normal communal or other c",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(17)(c)"
+   },
+   "start": 10,
+   "raw": "in taking part or being concerned in or inci",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/19",
+    "path": "(17)(c)"
+   },
+   "start": 95,
+   "raw": "th any person to make or take part or be concerned in, any such ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/20",
+    "path": "(6)"
+   },
+   "start": 286,
+   "raw": "quisition refund the whole or part of the compensation paid to h",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/21",
+    "path": "(1)(d)"
+   },
+   "start": 46,
+   "raw": "bly including freedom to take part in processions and demonstrat",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(1)"
+   },
+   "start": 183,
+   "raw": "ncy exists in Ghana or in any part of Ghana for the purposes of ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/31",
+    "path": "(8)"
+   },
+   "start": 222,
+   "raw": "icle shall apply only to that part of Ghana where the emergency ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/36",
+    "path": "(2)(d)"
+   },
+   "start": 67,
+   "raw": "ment of all regions and every part of each region of Ghana, and,",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/39",
+    "path": "(2)"
+   },
+   "start": 111,
+   "raw": " and developed as an integral part of the growing needs of the s",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/55",
+    "path": "(7)(c)"
+   },
+   "start": 193,
+   "raw": "vities are confined only to a part of Ghana.",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/72",
+    "path": "(1)(d)"
+   },
+   "start": 19,
+   "raw": "remit the whole or part of a punishment imposed on a ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/94",
+    "path": "(1)(b)"
+   },
+   "start": 198,
+   "raw": " of the ten years immediately preceding the election for which he sta",
+   "reason": "refers to time"
+  },
+  {
+   "site": {
+    "id": "art/97",
+    "path": "(2)"
+   },
+   "start": 218,
+   "raw": "hich his original party forms part, shall not affect the status ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/100",
+    "path": "(2)"
+   },
+   "start": 100,
+   "raw": "use (1) of this article, take part in the election of the Speake",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/113",
+    "path": "(3)"
+   },
+   "start": 210,
+   "raw": "lic emergency in Ghana or any part of Ghana, it is necessary to ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/124",
+    "path": "(1)"
+   },
+   "start": 56,
+   "raw": "tary Service which shall form part of the public services of Gha",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/160",
+    "path": ""
+   },
+   "start": 63,
+   "raw": "paid to the Courts shall form part of the Consolidated Fund.",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(11)"
+   },
+   "start": 115,
+   "raw": "icle provision is made for an item or vote other than for the Co",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(11)"
+   },
+   "start": 192,
+   "raw": "d, not relating to a specific item of expenditure, any moneys vo",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/179",
+    "path": "(11)"
+   },
+   "start": 263,
+   "raw": "Parliament in respect of that item or vote shall be under the co",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/181",
+    "path": "(4)(b)"
+   },
+   "start": 99,
+   "raw": "he Consolidated Fund and form part of that Fund or into some oth",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/185",
+    "path": "(1)"
+   },
+   "start": 54,
+   "raw": "ical Service which shall form part of the public services of Gha",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(5)"
+   },
+   "start": 78,
+   "raw": "er the end of the immediately preceding financial year to which each ",
+   "reason": "refers to time"
+  },
+  {
+   "site": {
+    "id": "art/187",
+    "path": "(7)(b)"
+   },
+   "start": 17,
+   "raw": "may disallow any item of expenditure which is contr",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/188",
+    "path": ""
+   },
+   "start": 49,
+   "raw": "udit Service which shall form part of the public services of Gha",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/276",
+    "path": "(1)"
+   },
+   "start": 23,
+   "raw": "A chief shall not take part in active party politics; and",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[article]"
+   },
+   "start": 1,
+   "raw": "\"article\" means an article of this Con",
+   "reason": "definition of the word"
+  },
+  {
+   "site": {
+    "id": "art/295",
+    "path": "(1)[article]"
+   },
+   "start": 19,
+   "raw": "\"article\" means an article of this Constitution;",
+   "reason": "definition of the word"
+  },
+  {
+   "site": {
+    "id": "art/297",
+    "path": "(g)"
+   },
+   "start": 31,
+   "raw": "here a word is defined, other parts of speech and tenses of that ",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "sch1/11",
+    "path": ""
+   },
+   "start": 275,
+   "raw": "made, continue as if it forms part of the Office of the Commissi",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "sch1/35",
+    "path": "(2)"
+   },
+   "start": 22,
+   "raw": "Where any property or part of any property of a person w",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "sch1/35",
+    "path": "(2)"
+   },
+   "start": 283,
+   "raw": "ice that the property or that part was acquired before he assume",
+   "reason": "ordinary word, not a division of the text"
+  },
+  {
+   "site": {
+    "id": "sch1/35",
+    "path": "(2)"
+   },
+   "start": 416,
+   "raw": "cquired, the property or that part shall be returned to that per",
+   "reason": "ordinary word, not a division of the text"
+  }
+ ]
+}

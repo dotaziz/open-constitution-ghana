@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Suggest a change
+permalink: /suggest/
+scripts: [suggest.js]
+---
+<h1>Suggest a change</h1>
+<p>Use this form to correct or add information on this website. It does not change the Constitution or propose a law. You do not need an account. Reviewers check suggestions before they appear. Corrections to the legal text need two legal reviewers.</p>
+<p>Already sent a suggestion? <a href="/suggestions/">Check its status</a>.</p>
+<noscript><p class="alert">This form needs JavaScript, because it checks for spam. Turn JavaScript on and reload the page.</p></noscript>
+<form id="suggest" class="form" novalidate>
+  <fieldset>
+    <legend>What are you suggesting?</legend>
+    <label class="choice"><input type="radio" name="kind" value="text" checked> <span>A mistake in the text <small>A word or number does not match the official print</small></span></label>
+    <label class="choice"><input type="radio" name="kind" value="record"> <span>Something missing <small>An amendment, bill, Act or court decision</small></span></label>
+    <label class="choice"><input type="radio" name="kind" value="explanation"> <span>A plain-language explanation <small>What the article means in everyday words</small></span></label>
+    <label class="choice"><input type="radio" name="kind" value="translation"> <span>A translation <small>Into a Ghanaian language</small></span></label>
+  </fieldset>
+  <div class="field"><label for="target">Part of the Constitution</label>
+    <select id="target" name="target"><option value="">Choose one</option>{% for item in model.targets %}<option value="{{ item.id }}">{{ item.label }}</option>{% endfor %}</select></div>
+  <div class="field" data-for="text explanation translation"><label for="clause">Clause <small>Optional, for example (2)(a)</small></label><input id="clause" name="clause" maxlength="40" autocomplete="off"></div>
+  <div class="field" data-for="translation" hidden><label for="language">Language</label>
+    <select id="language" name="language"><option value="">Choose one</option>{% for name in ["Twi", "Fante", "Ewe", "Ga", "Dagbani", "Dagaare", "Dangme", "Gonja", "Kasem", "Nzema", "Hausa", "Other"] %}<option>{{ name }}</option>{% endfor %}</select></div>
+  <div class="field"><label for="proposal" id="proposal-label">What should it say?</label><textarea id="proposal" name="proposal" rows="6" maxlength="6000"></textarea></div>
+  <div class="field" data-for="text record"><label for="reason">What is wrong or missing?</label><textarea id="reason" name="reason" rows="3" maxlength="2000"></textarea></div>
+  <div class="field"><label for="source">Link to a source <small id="source-hint">Needed for changes to the legal record</small></label><p id="source-help">Link to an official publication, a scan of the printed text, or another source that supports your suggestion. See <a href="/about/">the copies this site used</a>.</p><input aria-describedby="source-help" id="source" name="source" type="url" maxlength="500" placeholder="https://"></div>
+  <div class="field"><label for="credit">Name to credit <small>Optional. Shown publicly if your suggestion is accepted</small></label><input id="credit" name="credit" maxlength="80" autocomplete="name"></div>
+  <div class="field"><div id="spam-check" role="group" aria-label="Spam check" tabindex="-1" class="cf-turnstile" data-sitekey="{{ config.turnstileSiteKey }}"></div></div>
+  <p class="form-error" id="form-error" role="alert"></p>
+  <button type="submit" disabled>Send suggestion</button>
+</form>
+<div id="sent" class="sent" tabindex="-1" hidden>
+  <h2>Suggestion sent</h2>
+  <p>Your reference is <strong id="reference"></strong>. Keep it to <a id="follow" href="/suggestions/">check what reviewers decide</a>.</p>
+</div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>

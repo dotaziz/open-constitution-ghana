@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gh-const",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "assets": { "directory": "../site/_site", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
+  // Replace database_id with the value printed by `wrangler d1 create gh-const`.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "gh-const", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ],
+  "ratelimits": [{ "name": "SUBMIT_LIMIT", "namespace_id": "2901", "simple": { "limit": 5, "period": 60 } }],
+  // Reviewer sign-in stays closed until both Access values are set.
+  "vars": { "ENVIRONMENT": "production", "ACCESS_TEAM_DOMAIN": "", "ACCESS_AUD": "", "DEV_REVIEWER_EMAIL": "" },
+  "secrets": { "required": ["TURNSTILE_SECRET_KEY"] }
+}

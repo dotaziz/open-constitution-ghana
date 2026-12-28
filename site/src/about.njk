@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Sources and limits
+permalink: /about/
+---
+<h1>Sources and limits</h1>
+<section><h2>Where the text comes from</h2>
+<p>We start from the <a href="https://www.constituteproject.org/constitution/Ghana_1996">Constitute Project</a> copy, compare it with other public copies and a scan of a printed copy, and correct it where they show a different reading. A few small misprints in the printed copy are kept as printed. The changes made in 1996 were checked against a scan of the printed Act held by <a href="https://www.wipo.int/wipolex/en/legislation/details/9414">WIPO</a>. We do not yet have the original Gazette, so do not quote this site as the official text.</p></section>
+<section><h2>What the computer checks</h2>
+<p>The text is also written in Lean 4, a proof checker. We found {{ model.counts.references }} places where the Constitution refers to its own provisions, and Lean checks whether each one points to something that exists. That does not prove a reference is the one the drafters meant, or that the law is fair or clear. The <a href="{{ site.leanUrl }}">proofs, data and tools</a> are public, so anyone can run them again.</p></section>
+<section><h2>What needs a lawyer</h2>
+<p>Whether an Act is still in force, what a court decision means, and how unclear wording should be read are legal questions. “No repeal found” means only that we did not find one.</p></section>

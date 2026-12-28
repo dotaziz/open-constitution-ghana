@@ -1,0 +1,24 @@
+---
+layout: base.njk
+title: Proposals from the 2026 review
+permalink: /proposals/
+scripts: [proposals.js]
+---
+<h1>Proposals from the 2026 review</h1>
+<p>What the Constitution Review Committee recommended, beside the government’s July 2026 position paper. None of this is law. We extracted these {{ model.proposals.length }} entries from the two documents and have not finished checking them.</p>
+<p>Sources: the Constitution Review Committee’s summary of recommendations submitted on 22 December 2025 (127 pages), and the <a href="https://presidency.gov.gh/wp-content/uploads/2026/07/CRC-Report_Government-Position-Paper-Clean_27072026-DRAFT-final.pdf">government’s position paper on the Committee’s report, July 2026</a>.</p>
+<form class="filters" id="filters">
+  <div><label for="words">Words</label><input id="words" name="words" type="search" autocomplete="off" disabled></div>
+  <div><label for="position">Government position</label><select id="position" name="position" disabled><option value="">Any</option><option value="accept">Accepts</option><option value="modify">Accepts with changes</option><option value="otherRoute">Prefers an ordinary law or rules</option><option value="reject">Does not accept</option><option value="proposes">Government’s own proposal</option><option value="unstated">No position found</option></select></div>
+  <div><label for="chapter">Chapter of the Constitution</label><select id="chapter" name="chapter" disabled><option value="">Any chapter</option>{% for chapter in model.chapters %}<option value="{{ chapter.num }}">{{ chapter.num }}: {{ chapter.title }}</option>{% endfor %}</select></div>
+  <p id="shown" role="status">Showing {{ model.proposals.length }} of {{ model.proposals.length }}</p>
+</form>
+<noscript><p>Filters need JavaScript. All proposals are listed below.</p></noscript>
+<ul class="proposals" id="proposals">{% for item in model.proposals %}
+<li id="{{ item.id }}" data-position="{{ item.position }}" data-chapters="{{ item.chapters | join(' ') }}"><h2>{{ item.title }}</h2><p>{{ item.proposal }}</p>
+<p class="position {{ item.position }}">{% if item.position in ["accept", "modify", "otherRoute", "reject"] %}Government: {{ item.positionLabel | lower }}{% else %}{{ item.positionLabel }}{% endif %}</p>
+{% if item.government.quote %}<blockquote><p>{{ item.government.quote }}</p></blockquote>{% endif %}
+{% if item.government.section %}<p class="source-reference">Government position paper, section {{ item.government.section }}.</p>{% endif %}
+{% if item.committee.paragraph %}<p class="source-reference">Committee summary, paragraph {{ item.committee.paragraph }}{% if item.committee.pages.length %}, PDF page {{ item.committee.pages[0] }}{% endif %}.</p>{% endif %}
+{% if item.articles.length %}<p>{% for id in item.articles %}<a href="/article/{{ id | replace('art/', '') }}/">Article {{ id | replace("art/", "") }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}</li>
+{% endfor %}</ul>

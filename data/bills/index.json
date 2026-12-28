@@ -1,0 +1,798 @@
+{
+ "generated": "2026-12-27",
+ "scope": "Bills to amend the 1992 Constitution that were not enacted, 1993 to 27 December 2026",
+ "field_notes": {
+  "verified": "true = title and provisions affected confirmed in an official document opened for this task; false = press, judgment or plan only, or provisions unknown",
+  "status.verified": "true = status supported by a parliamentary record or by a news report opened for this task that states it; false = outcome inferred or not found",
+  "entrenched": "computed from the list in art 290(1) of data/constitution.json; for bills with provisions null, taken from the bill's title or official plan"
+ },
+ "cric": {
+  "sworn_in": "2026-08-28",
+  "chair": "Marietta Brew Appiah-Oppong",
+  "executive_secretary": "Oliver Barker-Vormawor",
+  "status_as_of": "2026-11-30",
+  "status": "Two bills in preparation; neither gazetted nor laid",
+  "sources": [
+   "https://presidency.gov.gh/wp-content/uploads/2026/07/CRC-Report_Government-Position-Paper-Clean_27072026-DRAFT-final.pdf",
+   "https://www.graphic.com.gh/news/politics/ghana-news-constitutional-amendment-bills-to-be-gazetted-by-january-2027-executive-secretary-of-cric-declares.html",
+   "https://3news.com/news/politics/constitution-amendment-bills-january-2027",
+   "https://www.myjoyonline.com/constitutional-amendment-bills-expected-in-january-2027-barker-vormawor/",
+   "https://sikamantimes.com/constitution-review-implementation-committee-sworn-in-given-november-deadline-to-draft-bills/"
+  ]
+ },
+ "gaps": [
+  "No unenacted amendment bill from 1993 to 2013 was found. That is a search limit, not evidence that none existed: Hansard and the Gazette for those years were not searched.",
+  "Texts not found: 2014 non-entrenched bill, 2018 article 55(3) bill, 2026 age-limit draft, both CRIC bills.",
+  "GhaLII and Odekro were unavailable (403, timeout, 502)."
+ ],
+ "related_drafts": [
+  "The 2011 Constitution Review Commission report attached two draft bills, and the 2023 Consultative Committee recommended separate bills by subject for entrenched provisions (Graphic). No bill from the 2023 process was found: https://www.graphic.com.gh/news/politics/constitutional-review-consultative-committee-submits-report-to-president-akufo-addo.html"
+ ],
+ "bills": [
+  {
+   "id": "bill/2014-entrenched",
+   "title": "Constitution (Amendment) (Entrenched Provisions) Bill, 2014",
+   "year": 2014,
+   "type": "government",
+   "sponsor": "Marietta Brew Appiah-Oppong, Attorney-General and Minister for Justice (repository author metadata); drafted through the 2012-14 Constitution Review Implementation Committee",
+   "provisions": [
+    {
+     "provision": "art 11(7)",
+     "article": 11,
+     "change": "subsidiary legislation procedure",
+     "entrenched": true
+    },
+    {
+     "provision": "art 13(1)",
+     "article": 13,
+     "change": "abolish death penalty",
+     "entrenched": true
+    },
+    {
+     "provision": "art 19(2)(a)",
+     "article": 19,
+     "change": "consequential on abolition of death penalty",
+     "entrenched": true
+    },
+    {
+     "provision": "art 20",
+     "article": 20,
+     "change": "compulsory acquisition; clause inserted after (6)",
+     "entrenched": true
+    },
+    {
+     "provision": "art 21(4)",
+     "article": 21,
+     "change": "grounds of restriction",
+     "entrenched": true
+    },
+    {
+     "provision": "art 24",
+     "article": 24,
+     "change": "rights inserted after clause (4)",
+     "entrenched": true
+    },
+    {
+     "provision": "art 24A",
+     "article": 24,
+     "change": "consumer protection",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 25(1)",
+     "article": 25,
+     "change": "right to education",
+     "entrenched": true
+    },
+    {
+     "provision": "art 27",
+     "article": 27,
+     "change": "substituted: women's rights and gender equality",
+     "entrenched": true
+    },
+    {
+     "provision": "art 30",
+     "article": 30,
+     "change": "substituted: right to health",
+     "entrenched": true
+    },
+    {
+     "provision": "art 30A",
+     "article": 30,
+     "change": "rights of the aged",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 31",
+     "article": 31,
+     "change": "two-thirds approval of Parliament for a declaration of war",
+     "entrenched": true
+    },
+    {
+     "provision": "art 42",
+     "article": 42,
+     "change": "substituted: right to vote",
+     "entrenched": true
+    },
+    {
+     "provision": "art 43(1)",
+     "article": 43,
+     "change": "size of Electoral Commission",
+     "entrenched": true
+    },
+    {
+     "provision": "art 57",
+     "article": 57,
+     "change": "swearing-in of President",
+     "entrenched": true
+    },
+    {
+     "provision": "art 60",
+     "article": 60,
+     "change": "succession and acting President",
+     "entrenched": true
+    },
+    {
+     "provision": "art 66",
+     "article": 66,
+     "change": "term of office of President",
+     "entrenched": true
+    },
+    {
+     "provision": "art 68",
+     "article": 68,
+     "change": "conditions of office of President",
+     "entrenched": true
+    },
+    {
+     "provision": "art 70",
+     "article": 70,
+     "change": "substituted: presidential appointments",
+     "entrenched": true
+    },
+    {
+     "provision": "art 70A",
+     "article": 70,
+     "change": "removal of members of independent bodies",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 71",
+     "article": 71,
+     "change": "substituted: emoluments",
+     "entrenched": true
+    },
+    {
+     "provision": "art 72(2)",
+     "article": 72,
+     "change": "prerogative of mercy",
+     "entrenched": true
+    },
+    {
+     "provision": "art 78(1)",
+     "article": 78,
+     "change": "appointment of Ministers",
+     "entrenched": true
+    },
+    {
+     "provision": "art 82(5)",
+     "article": 82,
+     "change": "'shall' for 'may' on revoking a censured Minister",
+     "entrenched": true
+    },
+    {
+     "provision": "art 83",
+     "article": 83,
+     "change": "National Security Council composition",
+     "entrenched": true
+    },
+    {
+     "provision": "art 84(d)",
+     "article": 84,
+     "change": "National Security Council functions",
+     "entrenched": true
+    },
+    {
+     "provision": "art 85",
+     "article": 85,
+     "change": "security agencies",
+     "entrenched": true
+    },
+    {
+     "provision": "art 86",
+     "article": 86,
+     "change": "NDPC composition",
+     "entrenched": true
+    },
+    {
+     "provision": "art 86A",
+     "article": 86,
+     "change": "NDPC tenure",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 86B",
+     "article": 86,
+     "change": "NDPC Director-General",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 87",
+     "article": 87,
+     "change": "NDPC functions",
+     "entrenched": true
+    },
+    {
+     "provision": "art 87A",
+     "article": 87,
+     "change": "national development plan",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 87B",
+     "article": 87,
+     "change": "parliamentary approval of plan",
+     "entrenched": null,
+     "new_article": true,
+     "entrenched_note": "New article. Placement falls in or beside an entrenched article/chapter, but whether insertion itself engages art 290 is a legal question (T4)."
+    },
+    {
+     "provision": "art 89",
+     "article": 89,
+     "change": "Council of State",
+     "entrenched": false
+    },
+    {
+     "provision": "art 146",
+     "article": 146,
+     "change": "removal of Justices",
+     "entrenched": true
+    },
+    {
+     "provision": "art 216",
+     "article": 216,
+     "change": "CHRAJ composition",
+     "entrenched": true
+    },
+    {
+     "provision": "art 240(1)",
+     "article": 240,
+     "change": "decentralisation",
+     "entrenched": true
+    },
+    {
+     "provision": "art 252",
+     "article": 252,
+     "change": "repealed and replaced by 252 and 252A-252D: Common Fund",
+     "entrenched": true
+    },
+    {
+     "provision": "art 286",
+     "article": 286,
+     "change": "asset declaration",
+     "entrenched": true
+    },
+    {
+     "provision": "art 290",
+     "article": 290,
+     "change": "entrenched amendment procedure",
+     "entrenched": true
+    },
+    {
+     "provision": "art 291(2)",
+     "article": 291,
+     "change": "Council of State advice",
+     "entrenched": true
+    },
+    {
+     "provision": "art 3(3)",
+     "article": 3,
+     "change": "consequential (First Schedule of the Bill)",
+     "entrenched": true
+    },
+    {
+     "provision": "art 43(2)",
+     "article": 43,
+     "change": "consequential (First Schedule of the Bill)",
+     "entrenched": true
+    },
+    {
+     "provision": "art 79(1)",
+     "article": 79,
+     "change": "consequential (First Schedule of the Bill)",
+     "entrenched": true
+    }
+   ],
+   "other_changes": [
+    "Second Schedule (oaths): consequential changes, clause 42"
+   ],
+   "entrenched": true,
+   "route": "art 290",
+   "status": {
+    "code": "not_enacted_stalled",
+    "date": "2015-10-14",
+    "verified": false,
+    "detail": "Referred to the Council of State and returned by July 2014, then reported as awaiting Gazette publication (MyJoyOnline, 17 July 2014). A Supreme Court opinion giving reasons for the 14 October 2015 decision in Asare v Attorney-General still describes the 2014 bills as going to be put through the amendment procedure. No later step was found. The date is that of the last sourced reference, not a date of lapse."
+   },
+   "history": [
+    {
+     "date": "2014-03",
+     "event": "CRIC submitted its draft bill to the Attorney-General"
+    },
+    {
+     "date": "2014-04-28",
+     "event": "Date given for the document in Parliament's repository; not shown to be a Gazette or laying date"
+    }
+   ],
+   "texts": [
+    "sources/bills/constitution_amendment_entrenched_bill_2014.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/eca420e3-c23d-4c54-8efb-0ba7a3931535",
+    "https://ideg.org/wp-content/uploads/2024/01/TAKING-THE-Process-of-Amending-the-1992-constitution.pdf",
+    "https://www.myjoyonline.com/taking-the-process-of-amending-the-entrenched-provisions-of-the-1992-constitution-a-comprehensive-legal-perspective/",
+    "https://cdn.modernghana.com/images/content/report_content/asare_v_ag_2015_crc_decision.pdf",
+    "https://constitutionnet.org/news/ghana-cric-submits-draft-bill-amend-constitution"
+   ],
+   "verified": true,
+   "notes": [
+    "Scanned copy with poor OCR; the memorandum's date line is blank. Changes summarise clause headings and the memorandum, not a clause-by-clause transcription.",
+    "Clause 34 amends article 89 (Council of State, Chapter 9), which art 290(1) does not list as entrenched, although the bill is titled for entrenched provisions. Whether it could travel by the art 290 route is a T4 question."
+   ]
+  },
+  {
+   "id": "bill/2014-non-entrenched",
+   "title": "Constitution (Amendment) (Non-Entrenched Provisions) Bill, 2014",
+   "year": 2014,
+   "type": "government",
+   "sponsor": "Attorney-General",
+   "provisions": null,
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "not_enacted_stalled",
+    "date": "2015-10-14",
+    "verified": false,
+    "detail": "Named in a Supreme Court opinion in Asare v Attorney-General (decision 14 October 2015) as submitted to Parliament by the Attorney-General. No text, Gazette notice, first reading or outcome found."
+   },
+   "texts": [],
+   "sources": [
+    "https://cdn.modernghana.com/images/content/report_content/asare_v_ag_2015_crc_decision.pdf"
+   ],
+   "verified": false,
+   "notes": [
+    "Existence and title come from the judgment (ModernGhana copy; GhaLII refused or timed out). Entrenchment is taken from the title only."
+   ]
+  },
+  {
+   "id": "bill/2016-election-date",
+   "title": "Constitution (Amendment) Bill, 2016",
+   "year": 2016,
+   "type": "government",
+   "sponsor": "Marietta Brew Appiah-Oppong, Attorney-General and Minister for Justice",
+   "provisions": [
+    {
+     "provision": "art 112(4)",
+     "article": 112,
+     "change": "general election of MPs on the first Monday of November",
+     "entrenched": false
+    }
+   ],
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "rejected",
+    "date": "2016-07-21",
+    "verified": true,
+    "detail": "Rejected at second reading by secret ballot: 125 ayes, 95 noes; 184 needed (Hansard as quoted by GhanaFact)."
+   },
+   "history": [
+    {
+     "date": "2016-03-09",
+     "event": "Date of memorandum"
+    },
+    {
+     "date": "2016-06-15",
+     "event": "Gazette notification printed on the bill"
+    },
+    {
+     "date": "2016-06-28",
+     "event": "First reading; referred to the Council of State"
+    },
+    {
+     "date": "2016-07-04",
+     "event": "Speaker announced receipt of the Council's advice, which supported the bill; referred to committee"
+    },
+    {
+     "date": "2016-07-21",
+     "event": "Rejected at second reading"
+    }
+   ],
+   "texts": [
+    "sources/bills/constitution_amendment_bill_2016_june.pdf",
+    "sources/bills/constitution_amendment_bill_2016_copy2.pdf",
+    "sources/bills/committee_report_constitution_amendment_bill_2016.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/ef657f9b-53b2-489a-8cf8-1fb62763caf4",
+    "https://repository.parliament.gh/items/20d3a36e-033e-43f6-802e-398c86301c9d",
+    "https://repository.parliament.gh/items/e8383c31-9caa-4d93-9449-baf8c185d57d",
+    "https://ghanafact.com/fact-check-did-parliament-in-2016-approve-for-legislative-election-to-be-conducted-in-november/"
+   ],
+   "verified": true,
+   "notes": [
+    "The repository's two items (dated 9 March and 15 June 2016) are the same bill, both printed with the 15 June Gazette date.",
+    "The first of the two Gazette publications required by art 291(1)(a) was not confirmed from a document opened here.",
+    "The operative clause is numbered 2 although it is the only clause; the committee proposed renumbering it to 1."
+   ]
+  },
+  {
+   "id": "bill/2018-art-243",
+   "title": "Constitution (Amendment) Bill, 2018 [article 243(1)]",
+   "year": 2018,
+   "type": "government",
+   "sponsor": "Gloria Afua Akuffo, Attorney-General and Minister for Justice",
+   "provisions": [
+    {
+     "provision": "art 243(1)",
+     "article": 243,
+     "change": "District Chief Executives elected by universal adult suffrage",
+     "entrenched": false
+    }
+   ],
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "withdrawn",
+    "date": "2019-12-02",
+    "verified": true,
+    "detail": "Withdrawn by the Attorney-General with leave of the House after the President's announcement of 1 December 2019."
+   },
+   "history": [
+    {
+     "date": "2018-09-26",
+     "event": "Memorandum date and Gazette notification printed on the bill"
+    },
+    {
+     "date": "2019-02-20",
+     "event": "Laid (Graphic)"
+    },
+    {
+     "date": "2019-12-02",
+     "event": "Withdrawn"
+    }
+   ],
+   "texts": [
+    "sources/bills/constitution_amendment_bill_2018.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/b52b1149-7299-400a-9ff6-468e3e0a88fd",
+    "https://www.graphic.com.gh/news/politics/ghana-news-ag-withdraws-bills-to-amend-article-55-3-and-243-1.html",
+    "https://www.citinewsroom.com/2019/12/government-withdraws-aborted-referendum-mmdces-election-bills-from-parliament/"
+   ],
+   "verified": true,
+   "notes": [
+    "The bill's own memorandum says art 243(1) is not entrenched, matching the check against art 290(1)."
+   ]
+  },
+  {
+   "id": "bill/2018-art-55",
+   "title": "Constitution (Amendment) Bill, 2018 [article 55(3)]",
+   "year": 2018,
+   "type": "government",
+   "sponsor": "Gloria Afua Akuffo, Attorney-General and Minister for Justice",
+   "provisions": [
+    {
+     "provision": "art 55(3)",
+     "article": 55,
+     "change": "allow political parties to sponsor candidates for District Assembly and lower local government elections",
+     "entrenched": true
+    }
+   ],
+   "entrenched": true,
+   "route": "art 290",
+   "status": {
+    "code": "withdrawn",
+    "date": "2019-12-02",
+    "verified": true,
+    "detail": "Withdrawn with leave of the House; the referendum set for 17 December 2019 was cancelled."
+   },
+   "history": [
+    {
+     "date": "2019-05-28",
+     "event": "Laid (Graphic)"
+    },
+    {
+     "date": "2019-07-03",
+     "event": "C.I. 120 made to regulate the referendum"
+    },
+    {
+     "date": "2019-12-01",
+     "event": "President announced cancellation of the referendum"
+    },
+    {
+     "date": "2019-12-02",
+     "event": "Withdrawn"
+    }
+   ],
+   "texts": [],
+   "related_texts": [
+    "sources/bills/referendum_article55_regulations_2019.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/2d229db2-49c0-4dba-bdaa-afc76515c4c9",
+    "https://www.graphic.com.gh/news/politics/ghana-news-ag-withdraws-bills-to-amend-article-55-3-and-243-1.html",
+    "https://www.citinewsroom.com/2019/12/government-withdraws-aborted-referendum-mmdces-election-bills-from-parliament/"
+   ],
+   "verified": true,
+   "notes": [
+    "Bill text not found. The provision and purpose are confirmed by regulation 1 of C.I. 120."
+   ]
+  },
+  {
+   "id": "bill/2021-dual-citizenship",
+   "title": "Constitution of the Republic of Ghana (Amendment) Bill, 2021",
+   "year": 2021,
+   "type": "private_member",
+   "sponsor": "Kennedy Osei Nyarko, MP for Akim Swedru",
+   "provisions": [
+    {
+     "provision": "art 8(2)",
+     "article": 8,
+     "change": "repeal",
+     "entrenched": false
+    },
+    {
+     "provision": "art 94(2)(a)",
+     "article": 94,
+     "change": "repeal",
+     "entrenched": false
+    }
+   ],
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "lapsed",
+    "date": "2025-01-06",
+    "verified": true,
+    "detail": "Passed second reading, then lapsed at the dissolution of the Eighth Parliament before finishing the consideration stage (Speaker's statement, reported by Graphic)."
+   },
+   "history": [
+    {
+     "date": "2021-07-09",
+     "event": "First Gazette notification"
+    },
+    {
+     "date": "2021-10-11",
+     "event": "Second Gazette notification"
+    },
+    {
+     "date": "2022-06-02",
+     "event": "Introduced; referred to the Council of State"
+    },
+    {
+     "date": "2022-07-08",
+     "event": "Council of State advised Parliament to proceed"
+    },
+    {
+     "date": "2024-07-30",
+     "event": "Second reading passed"
+    },
+    {
+     "date": "2025-01-06",
+     "event": "Lapsed"
+    }
+   ],
+   "texts": [
+    "sources/bills/constitution_amendment_bill_2021.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/410414d8-6799-4452-8c19-1b87b42eaa95",
+    "https://www.graphic.com.gh/news/politics/ghana-news-bagbin-refers-constitution-amendment-bill-to-committee.html"
+   ],
+   "verified": true
+  },
+  {
+   "id": "bill/2025-dual-citizenship",
+   "title": "Constitution of the Republic of Ghana (Amendment) Bill, 2025",
+   "year": 2025,
+   "type": "private_member",
+   "sponsor": "Kennedy Osei Nyarko (Akim Swedru), Kwame Governs Agbodza (Adaklu), Emmanuel Armah-Kofi Buah (Ellembele), Davis Ansah Opoku (Mpraeso)",
+   "provisions": [
+    {
+     "provision": "art 8(2)",
+     "article": 8,
+     "change": "as gazetted: repeal. As amended on 14 December 2026: replaced by a bar on dual citizens being elected President, Vice-President or Speaker",
+     "entrenched": false
+    },
+    {
+     "provision": "art 94(2)(a)",
+     "article": 94,
+     "change": "repeal",
+     "entrenched": false
+    }
+   ],
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "pending",
+    "date": "2026-12-26",
+    "verified": true,
+    "detail": "Not passed. Third reading moved on 15 December 2026 and the question deferred; still 'Question to be put' on the 18 December Order Paper. Parliament rose on 18 December without a vote. On 26 December press reported the Speaker saying only the secret ballot remains. 184 of 276 votes needed."
+   },
+   "history": [
+    {
+     "date": "2025-09-10",
+     "event": "First Gazette notification (printed on the bill)"
+    },
+    {
+     "date": "2025-12-11",
+     "event": "Second Gazette notification (printed on the bill)"
+    },
+    {
+     "date": "2026-02",
+     "event": "First reading: 17 February (Citi) or 24 February (Parliament's bill list); conflict unresolved"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "Referred to the Council of State, which advised against passage"
+    },
+    {
+     "date": "2026-07-07",
+     "event": "Speaker announced the advice and referred the bill to committee (Tuesday before the 10 July report)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Second reading: 'Question put and motion agreed to'"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Consideration stage completed; clause 1 and long title amended"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Third reading moved; question deferred"
+    }
+   ],
+   "amended_text": {
+    "date": "2026-12-14",
+    "clause_1": "Article 8 of the Constitution is amended by the repeal of clause (2), and insertion of the following: (2) A citizen of Ghana shall not qualify to be elected as any of the following if the citizen of Ghana holds the citizenship of any other country in addition to the citizenship of Ghana (a) President of the Republic of Ghana; (b) Vice-President of the Republic of Ghana; or (c) Speaker of Parliament.",
+    "source": "sources/bills/parliament_records/votes_proceedings_2026-12-14.pdf"
+   },
+   "texts": [
+    "sources/bills/constitution_amendment_bill_2025.pdf"
+   ],
+   "related_texts": [
+    "sources/bills/parliament_records/votes_proceedings_2026-12-02.pdf",
+    "sources/bills/parliament_records/order_paper_2026-12-14.pdf",
+    "sources/bills/parliament_records/votes_proceedings_2026-12-14.pdf",
+    "sources/bills/parliament_records/votes_proceedings_2026-12-15.pdf",
+    "sources/bills/parliament_records/order_paper_2026-12-18.pdf"
+   ],
+   "sources": [
+    "https://repository.parliament.gh/items/b3b4f6d1-93c4-4ecc-a686-6d37d645b10e",
+    "https://www.parliament.gh/docs?type=Bills&OT",
+    "https://www.graphic.com.gh/news/politics/ghana-news-bagbin-refers-constitution-amendment-bill-to-committee.html",
+    "https://citinewsroom.com/2026/02/constitution-amendment-bill-laid-before-parliament/",
+    "https://ghanaiantimes.com.gh/dual-citizens-for-public-office-council-of-state-advises-against-passage-of-proposed-bill-2025/",
+    "https://omanghana.com/news/dual-citizenship-bill-not-passed-parliament-rises-without-final-vote/",
+    "https://www.citinewsroom.com/2026/12/constitution-amendment-bill-awaits-secret-ballot-for-passage-bagbin/"
+   ],
+   "verified": true,
+   "notes": [
+    "Several outlets wrongly reported passage on 14-15 December 2026.",
+    "Parliament's bill list gives the Gazette date as 09-10-2025, which matches neither date printed on the bill.",
+    "T4, needs a Ghanaian lawyer: the Votes and Proceedings for 2 December 2026 list 212 members present and record the second reading with no secret ballot or vote count, while art 291(3) requires two-thirds of all members at second reading and art 104(4) requires secret voting. The record's silence does not prove the requirements were unmet; check Hansard."
+   ]
+  },
+  {
+   "id": "bill/2026-mp-age-limit",
+   "title": "Constitution of Ghana (Amendment) Bill, 2026 [title as given in a search summary, not confirmed]",
+   "year": 2026,
+   "type": "private_member",
+   "sponsor": "Ohene Kwame Frimpong (Asante Akim North) and Zuwera Mohammed Ibrahimah (Salaga South)",
+   "provisions": [
+    {
+     "provision": "art 94",
+     "article": 94,
+     "change": "maximum age of 65 to qualify for election to Parliament",
+     "entrenched": false
+    }
+   ],
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "draft_submitted",
+    "date": "2026-03-10",
+    "verified": true,
+    "detail": "Draft submitted to the Clerk to Parliament. Not on the first page (latest 50 or so entries) of Parliament's bill list; no Gazette notice or first reading found."
+   },
+   "texts": [],
+   "sources": [
+    "https://www.graphic.com.gh/news/politics/ghana-news-2-mps-push-for-maximum-age-to-contest-parliamentary-seat-at-65-years.html",
+    "https://gna.org.gh/2026/04/mps-propose-maximum-age-limit-of-65-for-parliamentary-candidates/",
+    "https://yen.com.gh/politics/302283-2-mps-push-law-stop-ghanaians-65-contesting-parliament/"
+   ],
+   "verified": false,
+   "notes": [
+    "Press reports only; draft text not found."
+   ]
+  },
+  {
+   "id": "bill/2026-cric-no1",
+   "title": "Constitution (Amendment) (No. 1) Bill, 2026",
+   "year": 2026,
+   "type": "government",
+   "sponsor": "Government: Attorney-General (Dominic Akuritinga Ayine), prepared through the Constitution Review Implementation Committee (chair Marietta Brew Appiah-Oppong)",
+   "provisions": null,
+   "entrenched": false,
+   "route": "art 291",
+   "status": {
+    "code": "drafting_not_gazetted",
+    "date": "2026-11-30",
+    "verified": true,
+    "detail": "Not published or laid. On 30 November 2026 the CRIC's Executive Secretary said the bills would go to Cabinet soon, with Gazette publication expected by January 2027 and a referendum in December 2027. No later report found up to 27 December 2026. Position paper target: Gazette twice, then Parliament, complete by February 2027. The November 2026 targets were missed."
+   },
+   "texts": [],
+   "related_texts": [
+    "sources/review/government_position_paper_2026-07.pdf"
+   ],
+   "sources": [
+    "https://presidency.gov.gh/wp-content/uploads/2026/07/CRC-Report_Government-Position-Paper-Clean_27072026-DRAFT-final.pdf",
+    "https://www.graphic.com.gh/news/politics/ghana-news-constitutional-amendment-bills-to-be-gazetted-by-january-2027-executive-secretary-of-cric-declares.html",
+    "https://3news.com/news/politics/constitution-amendment-bills-january-2027",
+    "https://www.myjoyonline.com/constitutional-amendment-bills-expected-in-january-2027-barker-vormawor/",
+    "https://sikamantimes.com/constitution-review-implementation-committee-sworn-in-given-november-deadline-to-draft-bills/"
+   ],
+   "verified": false,
+   "notes": [
+    "Title and route are from the July 2026 position paper; the provisions are unknown until the bill is published. See data/bills/crc_proposals.json for the proposals, which are not bill text.",
+    "Sources differ on readiness: Graphic quotes the bills as already prepared; MyJoyOnline and 3News say the Attorney-General is still preparing them."
+   ]
+  },
+  {
+   "id": "bill/2026-cric-no2",
+   "title": "Constitution (Amendment) (No. 2) Bill, 2026",
+   "year": 2026,
+   "type": "government",
+   "sponsor": "Government: Attorney-General (Dominic Akuritinga Ayine), prepared through the Constitution Review Implementation Committee (chair Marietta Brew Appiah-Oppong)",
+   "provisions": null,
+   "entrenched": true,
+   "route": "art 290",
+   "status": {
+    "code": "drafting_not_gazetted",
+    "date": "2026-11-30",
+    "verified": true,
+    "detail": "Not published or laid. On 30 November 2026 the CRIC's Executive Secretary said the bills would go to Cabinet soon, with Gazette publication expected by January 2027 and a referendum in December 2027. No later report found up to 27 December 2026. Position paper target: Gazette from November 2026, introduction about May 2027, referendum with the 2027 District Assembly elections. The November 2026 targets were missed."
+   },
+   "texts": [],
+   "related_texts": [
+    "sources/review/government_position_paper_2026-07.pdf"
+   ],
+   "sources": [
+    "https://presidency.gov.gh/wp-content/uploads/2026/07/CRC-Report_Government-Position-Paper-Clean_27072026-DRAFT-final.pdf",
+    "https://www.graphic.com.gh/news/politics/ghana-news-constitutional-amendment-bills-to-be-gazetted-by-january-2027-executive-secretary-of-cric-declares.html",
+    "https://3news.com/news/politics/constitution-amendment-bills-january-2027",
+    "https://www.myjoyonline.com/constitutional-amendment-bills-expected-in-january-2027-barker-vormawor/",
+    "https://sikamantimes.com/constitution-review-implementation-committee-sworn-in-given-november-deadline-to-draft-bills/"
+   ],
+   "verified": false,
+   "notes": [
+    "Title and route are from the July 2026 position paper; the provisions are unknown until the bill is published. See data/bills/crc_proposals.json for the proposals, which are not bill text.",
+    "Sources differ on readiness: Graphic quotes the bills as already prepared; MyJoyOnline and 3News say the Attorney-General is still preparing them."
+   ]
+  }
+ ]
+}

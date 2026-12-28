@@ -1,0 +1,26 @@
+---
+layout: base.njk
+scripts: [home.js]
+---
+<div class="intro">
+  <h1>Ghana’s 1992 Constitution, article by article</h1>
+  <p>Each block is one article. The darker it is, the harder it is to change.</p>
+</div>
+<div class="key" id="key" role="group" aria-label="Highlight articles">
+  <button type="button" data-show="hard" aria-pressed="false"><span class="cell hard" aria-hidden="true"></span>Needs a referendum <span class="count">{{ model.counts.entrenched }}</span></button>
+  <button type="button" data-show="plain" aria-pressed="false"><span class="cell" aria-hidden="true"></span>Needs two-thirds of all MPs <span class="count">{{ model.articles.length - model.counts.entrenched }}</span></button>
+  <button type="button" data-show="was-changed" aria-pressed="false"><span class="cell was-changed" aria-hidden="true"></span>Changed in 1996 <span class="count">{{ model.counts.amended }}</span></button>
+  <button type="button" data-show="has-bill" aria-pressed="false"><span class="cell has-bill" aria-hidden="true"></span>A live bill would change it <span class="count">{{ model.counts.liveBill }}</span></button>
+</div>
+<p class="readout" id="readout" aria-hidden="true"></p>
+<ol class="loom" id="loom">
+  {% for chapter in model.chapters %}
+  <li>
+    <a class="warp" href="/chapter/{{ chapter.num }}/"><span class="num">{{ chapter.num }}</span><span>{{ chapter.title }}</span></a>
+    <span class="weft">
+      {% for a in chapter.articles %}<a class="cell{% if a.entrenched %} hard{% else %} plain{% endif %}{% if a.amendments.length %} was-changed{% endif %}{% if a.liveBills.length %} has-bill{% endif %}" href="{{ a.url }}" data-title="{{ a.title }}" aria-label="{{ a.accessibleName }}">{{ a.num }}</a>{% endfor %}
+    </span>
+  </li>
+  {% endfor %}
+</ol>
+<p class="ends"><a href="/preamble/">Preamble</a>{% for schedule in model.schedules %}<a href="/schedule/{{ schedule.num }}/">{{ schedule.title }}</a>{% endfor %}</p>

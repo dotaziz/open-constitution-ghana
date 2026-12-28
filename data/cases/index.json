@@ -1,0 +1,461 @@
+{
+ "meta": {
+  "title": "Supreme Court of Ghana decisions bearing on the text or amendment of the Constitution",
+  "retrieved": "2026-12-27",
+  "verified_means": "true: the holding was read in the judgment, or in a later Supreme Court judgment that quotes it. false: a lead only, from secondary sources or search results. The website shows only true entries.",
+  "basis_values": {
+   "judgment_text": "Text of the judgment opened, on an unofficial host",
+   "quoted_in_later_supreme_court_judgment": "Holding read in a later Supreme Court judgment that quotes it",
+   "secondary_source": "Journal, book, case brief or news report opened",
+   "search_result": "Holding seen only in search results"
+  },
+  "evidence_tier": "T3 for judgment_text and quoted_in_later_supreme_court_judgment; the rest should be treated as leads until the judgment is read.",
+  "relevance_values": [
+   "amendment",
+   "transitional",
+   "supremacy_and_enforcement",
+   "entrenched_provision"
+  ],
+  "counts": {
+   "total": 17,
+   "verified": 15,
+   "judgment_text": 4
+  },
+  "gaps": [
+   "No decision was found that construes article 290 on its own, article 292, or sections 35 and 37 of the First Schedule. That is a limit of this search, not a finding that none exist.",
+   "Suits on the two-term limit in article 66(2) were reported pending on 7 December 2026 (https://www.ghanamma.com/2026/12/07/parliament-alone-cannot-change-ghanas-two-term-limit/).",
+   "GhaLII and judy.legal, the main case databases, disallow AI agents in robots.txt and were not used to read judgments. Someone should check these entries there or in the law reports."
+  ],
+  "downloads": [
+   {
+    "url": "https://africalegalassociates.com/wp-content/uploads/2023/06/NII-ODAI-AYIKU-IV-VRS-THE-ATTORNEY-GENERAL-ANOR.-COMP.pdf",
+    "sha256": "9d9eac7ba8f74f78bc2f4cbda94235b08d74d452be99683ed96ca5b797f3a463",
+    "retrieved": "2026-12-27"
+   },
+   {
+    "url": "https://www.pulp.up.ac.za/images/edocman/edited-collections/ghana_at_60/Chapter%202%20Ghana%20at%2060.pdf",
+    "sha256": "5f10b3ef33c59946242cc3eb3f650fb8a9ad951b8f6b7a9182dd2c5e87c671b1",
+    "retrieved": "2026-12-27"
+   },
+   {
+    "url": "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "sha256": "410cee8e00796a39af871f63d14a1565a567886f015f65c4594075b1ccadcc2f",
+    "retrieved": "2026-12-27"
+   },
+   {
+    "url": "https://upsa.edu.gh/docx/uaiclj/upsa-law-journal-vol-4.pdf",
+    "sha256": "0c914fab31c6938178d2f0b92d6a3c817f3b0fd7c1f319f22d37c0eb9f58d1a9",
+    "retrieved": "2026-12-27"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "osei-bonsu-v-ag-2024",
+   "name": "Francis Osei-Bonsu v Attorney-General",
+   "citation": "Writ No. J1/18/2023, 24 April 2024",
+   "year": 2024,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/289",
+    "art/291",
+    "art/8",
+    "art/128"
+   ],
+   "relevance": "amendment",
+   "holding": "By majority, sections 16(2)(a) and 16(2)(h) to (l) of the Citizenship Act, 2000 (Act 591) were struck down because adding offices closed to dual citizens amended article 8(2), and article 128(4), without following articles 289 and 291.",
+   "url": "https://superlawgh.com/full-text-francis-osei-bonsu-v-attorney-general-2024/",
+   "verified": true,
+   "basis": "judgment_text",
+   "notes": [
+    "Text opened at https://superlawgh.com/?p=4528, the same post.",
+    "Torkornoo CJ agreed with striking down the listed paragraphs but not that section 16(2) as a whole amended article 8(2). Pwamang JSC would have struck out the suit.",
+    "A press report found in search gives the suit number as J1/16/2023; the judgment text says J1/18/2023."
+   ]
+  },
+  {
+   "id": "asare-v-ag-2015-crc",
+   "name": "Professor Stephen Kwaku Asare v Attorney-General (Constitution Review Commission case)",
+   "citation": "Writ No. J1/15/2015, [2015] GHASC 101, 14 October 2015",
+   "year": 2015,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/278",
+    "art/289",
+    "art/290",
+    "art/291",
+    "art/106"
+   ],
+   "relevance": "amendment",
+   "holding": "By 5 to 2, the President may use article 278 to set up a commission to gather proposals for amending the Constitution, because that work is preparatory and leaves the power to amend with Parliament.",
+   "url": "https://www.graphic.com.gh/features/features/the-president-constitutional-review-the-crc-judgment-asare-v-ag-2015.html",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://superlawgh.com/research/law/statutory-and-constitutional-interpretation/general-principles/"
+   ],
+   "notes": [
+    "The judgment itself was not opened. The citation comes from a search result for https://old.ghalii.org/node/245.",
+    "The second opened source reports that article 289(1) is to be read with articles 290(2), 291(1) and 106(14).",
+    "One 2026 commentary seen in search states the result the other way round; the two opened sources and the vote contradict it."
+   ]
+  },
+  {
+   "id": "asare-v-ag-2012-dual-citizenship",
+   "name": "Professor Stephen Kwaku Asare v Attorney-General (dual citizenship case)",
+   "citation": "Writ No. J1/6/2011, 22 May 2012, [2012] SCGLR 460",
+   "year": 2012,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/2",
+    "art/8",
+    "art/15",
+    "art/17",
+    "art/21",
+    "art/289",
+    "art/290",
+    "art/291"
+   ],
+   "relevance": "amendment",
+   "holding": "Reported: article 8(2), as inserted by Act 527, was upheld. The judgment has not been read.",
+   "url": "https://www.pulp.up.ac.za/images/edocman/edited-collections/ghana_at_60/Chapter%202%20Ghana%20at%2060.pdf",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://dennislawgh.com/case-preview?dl_citation_no=%5B2012%5DDLSC2681"
+   ],
+   "notes": [
+    "Source: K. N. O. Ghartey, chapter 2 of Ghana at 60 (PULP), pages 24 to 25. The judgment itself was not opened.",
+    "The chapter says the reliefs were unanimously dismissed. Search results say the Court split, and that section 16(2)(m) of Act 591 (power of the Minister to add offices) was held unconstitutional. Check the judgment before relying on either point.",
+    "Citation from the scielo article below, note 52.",
+    "A commentator reports that the Court also said it could declare a constitutional amendment void. That is an observation reported at second hand (T4), not the holding.",
+    "The opened sources conflict: the PULP chapter (page 25) says the reliefs were unanimously dismissed, while the scielo article (journal page 262) says the Court struck down the provision of Act 591 that let the Minister add offices."
+   ]
+  },
+  {
+   "id": "ellis-v-ag-2000",
+   "name": "Ellis v Attorney-General",
+   "citation": "[2000] SCGLR 24",
+   "year": 2000,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "sch1/34",
+    "sch1/36",
+    "art/299"
+   ],
+   "relevance": "transitional",
+   "holding": "PNDCL 294 (Hemang Lands) could not be questioned in any court because of section 34(3) and (4) of the transitional provisions, notwithstanding section 36(2), and the action was dismissed on a preliminary objection.",
+   "url": "https://africalegalassociates.com/wp-content/uploads/2023/06/NII-ODAI-AYIKU-IV-VRS-THE-ATTORNEY-GENERAL-ANOR.-COMP.pdf",
+   "verified": true,
+   "basis": "quoted_in_later_supreme_court_judgment",
+   "other_sources": [
+    "https://upsa.edu.gh/docx/uaiclj/upsa-law-journal-vol-4.pdf"
+   ],
+   "notes": [
+    "Quoted and applied in Nii Odai Ayiku IV v Attorney-General (2010), pages 14 to 15, which cites it as [2002] SCGLR 24. The UPSA journal cites [2000] SCGLR 24. The report year is not settled here."
+   ]
+  },
+  {
+   "id": "ayiku-v-ag-2010",
+   "name": "Nii Odai Ayiku IV v Attorney-General (Wor-Nii Bortelabi Borketey Laweh XIV, applicant)",
+   "citation": "Civil Appeal No. J4/16/2009, 17 February 2010",
+   "year": 2010,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "sch1/34",
+    "art/299",
+    "art/130"
+   ],
+   "relevance": "transitional",
+   "holding": "No court, including the Supreme Court, could make any order or grant any relief in respect of E.I. 18, because section 34(3) and (4) with article 299 shield legislative acts of the PNDC from question.",
+   "url": "https://africalegalassociates.com/wp-content/uploads/2023/06/NII-ODAI-AYIKU-IV-VRS-THE-ATTORNEY-GENERAL-ANOR.-COMP.pdf",
+   "verified": true,
+   "basis": "judgment_text",
+   "notes": [
+    "From the lead opinion of Owusu JSC. Atuguba, Adinyira and Aryeetey JJSC agreed that the appeal be dismissed. Ansah JSC also agreed and added reasons on chieftaincy jurisdiction."
+   ]
+  },
+  {
+   "id": "kwakye-v-ag-1981",
+   "name": "Kwakye v Attorney-General",
+   "citation": "[1981] GLR 944",
+   "year": 1981,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1979",
+   "provisions": [
+    "sch1/34"
+   ],
+   "relevance": "transitional",
+   "holding": "Section 15(2) of the 1979 transitional provisions barred any court from questioning a judicial action that the AFRC took or purported to take.",
+   "url": "https://africalegalassociates.com/wp-content/uploads/2023/06/NII-ODAI-AYIKU-IV-VRS-THE-ATTORNEY-GENERAL-ANOR.-COMP.pdf",
+   "verified": true,
+   "basis": "quoted_in_later_supreme_court_judgment",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://upsa.edu.gh/docx/uaiclj/upsa-law-journal-vol-4.pdf"
+   ],
+   "notes": [
+    "Decided under the 1979 Constitution, not the 1992 one. The 2010 Ayiku judgment says its wording is similar to section 34(3) and (4); sch1/34 is listed for that reason."
+   ]
+  },
+  {
+   "id": "bilson-v-ag",
+   "name": "Bilson v Attorney-General",
+   "citation": "[1994-95] 1 GBR 455",
+   "year": 1994,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "sch1/34",
+    "art/2",
+    "art/130"
+   ],
+   "relevance": "transitional",
+   "holding": "An action asking for the meaning of section 34 was dismissed because nobody had relied on that section in an actual dispute, and the Court does not give advisory opinions.",
+   "url": "https://thevaultznews.com/2026/10/29/kwaku-azar-wants-npps-presidential-term-limit-suit-dismissed/",
+   "verified": false,
+   "basis": "secondary_source",
+   "notes": [
+    "The holding is as reported in a news account of a commentary by Prof. S. K. Asare; the judgment was not opened.",
+    "The citation is from the title of a law report page seen in search. The host now redirects to an unrelated gambling domain, so it was not followed. Year uncertain: 1994 or 1995."
+   ]
+  },
+  {
+   "id": "npp-v-ag-31-december",
+   "name": "New Patriotic Party v Attorney-General (31st December case)",
+   "citation": "[1993-94] 2 GLR 35, decision 29 December 1993, reasons 8 March 1994",
+   "year": 1993,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/1",
+    "art/2",
+    "art/3",
+    "art/35",
+    "art/41",
+    "art/130",
+    "sch1/34"
+   ],
+   "relevance": "supremacy_and_enforcement",
+   "holding": "By majority, celebrating the 31 December 1981 coup as a public holiday with public funds was inconsistent with the letter and spirit of the Constitution.",
+   "url": "https://superlawgh.com/judgements/new-patriotic-party-v-attorney-general-1993-94-2-glr-35-192/",
+   "verified": true,
+   "basis": "judgment_text",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://superlawgh.com/case-brief-new-patriotic-party-v-attorney-general/",
+    "https://thevaultznews.com/2026/10/29/kwaku-azar-wants-npps-presidential-term-limit-suit-dismissed/"
+   ],
+   "notes": [
+    "Only the first quarter of a very long page was read. The result is confirmed by the scielo article.",
+    "Adade JSC said section 34 does not legalise the coup and did not help the defendant. Archer CJ would have refused the reliefs."
+   ]
+  },
+  {
+   "id": "adofo-v-ag-2005",
+   "name": "Adofo and Others v Attorney-General and Another (Cocobod case)",
+   "citation": "Writ No. J1/3/2004, 20 April 2005, [2005-2006] SCGLR 42",
+   "year": 2005,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/140",
+    "art/1",
+    "sch1/36"
+   ],
+   "relevance": "transitional",
+   "holding": "Section 5 of PNDCL 125, which closed the courts to retrenched Cocobod workers, was unconstitutional as contrary to article 140(1).",
+   "url": "https://eskwai.kwame.ai/archives/gh/cases/ernest-adofo-and-another-v-the-attorney-general-and-anothe-2005",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://dennislawgh.com/case-preview?dl_citation_no=%5B2005%5DDLSC964"
+   ],
+   "notes": [
+    "The opened page mixes judgment extracts with an AI-made summary, and the holding comes from that summary. Confirm it in the report.",
+    "The summary says the Court declined to decide section 6 because of the transitional provisions. Other summaries seen in search say sections 5 and 6 both fell.",
+    "SCGLR citation from search only."
+   ]
+  },
+  {
+   "id": "sam-v-ag-no-2-2000",
+   "name": "Sam (No 2) v Attorney-General",
+   "citation": "[2000] SCGLR 305, 10 May 2000",
+   "year": 2000,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/2",
+    "art/140",
+    "art/293",
+    "sch1/34"
+   ],
+   "relevance": "supremacy_and_enforcement",
+   "holding": "Any Ghanaian citizen may sue under article 2 without a personal interest, and section 15 of PNDCL 326, which ousted the courts, was struck down.",
+   "url": "https://dennislawgh.com/case-preview?dl_citation_no=%5B2000%5DDLSC486",
+   "verified": false,
+   "basis": "search_result",
+   "notes": [
+    "The linked preview was opened. It confirms the name, the date, a unanimous decision and the subject, but not the holding, which comes from search results only.",
+    "A search result quotes this case as calling section 34(3) a partial and not a total indemnity. Not confirmed."
+   ]
+  },
+  {
+   "id": "tuffuor-v-ag-1980",
+   "name": "Tuffuor v Attorney-General",
+   "citation": "[1980] GLR 637",
+   "year": 1980,
+   "court": "Court of Appeal sitting as the Supreme Court",
+   "constitution": "1979",
+   "provisions": [
+    "art/1",
+    "art/2"
+   ],
+   "relevance": "supremacy_and_enforcement",
+   "holding": "Any citizen may ask the Court to interpret and enforce the Constitution without showing a personal interest, and conduct contrary to the Constitution cannot be validated by estoppel.",
+   "url": "https://superlawgh.com/case-brief-tuffour-v-attorney-general/",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://superlawgh.com/research/law/statutory-and-constitutional-interpretation/general-principles/"
+   ],
+   "notes": [
+    "Decided under the 1979 Constitution by the Court of Appeal sitting as the Supreme Court. Listed under articles 1 and 2 because later cases use it for their 1992 counterparts."
+   ]
+  },
+  {
+   "id": "gba-v-ag-abban",
+   "name": "Ghana Bar Association v Attorney-General and Abban",
+   "citation": "[1995-96] GLR 598",
+   "year": 1995,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/2",
+    "art/130",
+    "art/144"
+   ],
+   "relevance": "supremacy_and_enforcement",
+   "holding": "Reported: the Supreme Court lacks jurisdiction to declare the appointment of the Chief Justice void, because the appointment is committed to the executive and the legislature. The judgment has not been read.",
+   "url": "https://superlawgh.com/case-brief-ghana-bar-association-v-attorney-general-and-abban/",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://superlawgh.com/research/law/statutory-and-constitutional-interpretation/general-principles/"
+   ],
+   "notes": [
+    "The brief gives no citation; the one here is from the scielo article, note 51. A second report, [1994-95] GBR 290, appears in another opened source. Year uncertain."
+   ]
+  },
+  {
+   "id": "npp-v-igp-1993",
+   "name": "New Patriotic Party v Inspector-General of Police",
+   "citation": "[1993-94] 2 GLR 459, 30 November 1993",
+   "year": 1993,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/21",
+    "art/1"
+   ],
+   "relevance": "entrenched_provision",
+   "holding": "The Court unanimously held that the police permit requirements for public meetings in NRCD 68 infringed freedom of assembly under article 21(1)(d).",
+   "url": "https://thevaultznews.com/2026/10/29/kwaku-azar-wants-npps-presidential-term-limit-suit-dismissed/",
+   "verified": false,
+   "basis": "secondary_source",
+   "other_sources": [
+    "https://scielo.org.za/pdf/ahrlj/v18n1/13.pdf",
+    "https://dennislawgh.com/case-preview?dl_citation_no=%5B1993%5DDLSC4385"
+   ],
+   "notes": [
+    "Date and unanimity from the opened Dennislaw preview. Article 1 is listed for the general rule that inconsistent law is void; no opened source ties the holding to it."
+   ]
+  },
+  {
+   "id": "ahumah-ocansey-v-ec-2010",
+   "name": "Ahumah-Ocansey v Electoral Commission; Centre for Human Rights and Civil Liberties (CHURCIL) v Attorney-General and Electoral Commission (consolidated)",
+   "citation": "[2010] SCGLR 575",
+   "year": 2010,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/42"
+   ],
+   "relevance": "entrenched_provision",
+   "holding": "Section 7(5) of PNDCL 284, which barred convicted prisoners from voting, was void because the right to vote in article 42 extends to prisoners.",
+   "url": "https://www.myjoyonline.com/supreme-court-rules-prisoners-can-vote/",
+   "verified": false,
+   "basis": "secondary_source",
+   "notes": [
+    "Reported on 24 March 2010. The formal case name and SCGLR citation come from search results."
+   ]
+  },
+  {
+   "id": "akweter-v-ag-2026",
+   "name": "Fred Akweter v Attorney-General and Electoral Commission",
+   "citation": "Writ No. J1/15/2025, 29 April 2026",
+   "year": 2026,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/42",
+    "art/41"
+   ],
+   "relevance": "entrenched_provision",
+   "holding": "The right to vote in article 42 is not absolute, and the five-year disqualification for electoral offences in PNDCL 284 is constitutional.",
+   "url": "https://superlawgh.com/judgements/fred-akweter-vrs-the-attorney-general-the-electoral-commission/",
+   "verified": true,
+   "basis": "judgment_text",
+   "notes": [
+    "About three quarters of the page was read; the end of the concurring opinion was not."
+   ]
+  },
+  {
+   "id": "party-delegates-case-2026",
+   "name": "Party delegate system case (case name not found)",
+   "citation": "Judgment of 29 July 2026",
+   "year": 2026,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/55"
+   ],
+   "relevance": "entrenched_provision",
+   "holding": "By 5 to 2, choosing presidential and parliamentary candidates through delegates was held contrary to article 55(5), and all party members are entitled to vote.",
+   "url": "https://www.graphic.com.gh/news/politics/supreme-court-strikes-down-electoral-college-system-political-parties-use-in-selection-parliamentary-presidential-candidates.html",
+   "verified": false,
+   "basis": "secondary_source",
+   "notes": [
+    "News report. It does not name the case, and it says full reasons were due by 5 August 2026."
+   ]
+  },
+  {
+   "id": "mensima-v-ag",
+   "name": "Mensima and Others v Attorney-General",
+   "citation": "[1997-98] 1 GLR 159 (as given in a search result)",
+   "year": 1997,
+   "court": "Supreme Court of Ghana",
+   "constitution": "1992",
+   "provisions": [
+    "art/1",
+    "art/11"
+   ],
+   "relevance": "supremacy_and_enforcement",
+   "holding": "Regulations 3(1) and 21 of L.I. 239 were declared void as inconsistent with the Constitution, applying article 1(2) to existing law.",
+   "url": "https://www.studocu.com/row/document/pentecost-university-college/ghana-legal-system/mensima-others-vs-attorney-general-case-brief-analysis/154975221",
+   "verified": false,
+   "basis": "search_result",
+   "notes": [
+    "No source was opened."
+   ]
+  }
+ ]
+}

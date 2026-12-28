@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: Review suggestions
+permalink: /review/
+scripts: [review.js]
+---
+<h1>Review suggestions</h1>
+<p id="who" aria-live="polite">Checking your sign-in…</p>
+<div id="desk" hidden>
+  <div class="tabs" role="group" aria-label="Show suggestions that are">
+    <button type="button" data-status="pending" aria-pressed="true">Waiting for you</button>
+    <button type="button" data-status="pending" data-view="other" aria-pressed="false">Other waiting</button>
+    <button type="button" data-status="approved" aria-pressed="false">Approved</button>
+    <button type="button" data-status="published" aria-pressed="false">Published</button>
+    <button type="button" data-status="rejected" aria-pressed="false">Rejected</button>
+  </div>
+  <p id="queue-message" role="status" tabindex="-1"></p>
+  <div id="queue" aria-live="polite"></div>
+  <button id="more" type="button" hidden>Load more</button>
+</div>

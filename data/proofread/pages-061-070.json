@@ -1,0 +1,698 @@
+{
+ "pdfPages": [
+  61,
+  70
+ ],
+ "pages": [
+  {
+   "pdfPage": 61,
+   "side": "left",
+   "printedPage": 91,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/142",
+    "art/143",
+    "art/144"
+   ]
+  },
+  {
+   "pdfPage": 61,
+   "side": "right",
+   "printedPage": 92,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/144"
+   ]
+  },
+  {
+   "pdfPage": 62,
+   "side": "left",
+   "printedPage": 93,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/145",
+    "art/146"
+   ]
+  },
+  {
+   "pdfPage": 62,
+   "side": "right",
+   "printedPage": 94,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/146"
+   ]
+  },
+  {
+   "pdfPage": 63,
+   "side": "left",
+   "printedPage": 95,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/146",
+    "art/147",
+    "art/148",
+    "art/149",
+    "art/150"
+   ]
+  },
+  {
+   "pdfPage": 63,
+   "side": "right",
+   "printedPage": 96,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/150",
+    "art/151",
+    "art/152",
+    "art/153"
+   ]
+  },
+  {
+   "pdfPage": 64,
+   "side": "left",
+   "printedPage": 97,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/153",
+    "art/154"
+   ]
+  },
+  {
+   "pdfPage": 64,
+   "side": "right",
+   "printedPage": 98,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/155",
+    "art/156"
+   ]
+  },
+  {
+   "pdfPage": 65,
+   "side": "left",
+   "printedPage": 99,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/156",
+    "art/157",
+    "art/158"
+   ]
+  },
+  {
+   "pdfPage": 65,
+   "side": "right",
+   "printedPage": 100,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/158",
+    "art/159",
+    "art/160",
+    "art/161"
+   ]
+  },
+  {
+   "pdfPage": 66,
+   "side": "left",
+   "printedPage": 101,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/162",
+    "art/163",
+    "art/164"
+   ]
+  },
+  {
+   "pdfPage": 66,
+   "side": "right",
+   "printedPage": 102,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/165",
+    "art/166",
+    "art/167"
+   ]
+  },
+  {
+   "pdfPage": 67,
+   "side": "left",
+   "printedPage": 103,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/167",
+    "art/168",
+    "art/169",
+    "art/170",
+    "art/171"
+   ]
+  },
+  {
+   "pdfPage": 67,
+   "side": "right",
+   "printedPage": 104,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/171",
+    "art/172",
+    "art/173"
+   ]
+  },
+  {
+   "pdfPage": 68,
+   "side": "left",
+   "printedPage": 105,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/174",
+    "art/175",
+    "art/176"
+   ]
+  },
+  {
+   "pdfPage": 68,
+   "side": "right",
+   "printedPage": 106,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/176",
+    "art/177",
+    "art/178"
+   ]
+  },
+  {
+   "pdfPage": 69,
+   "side": "left",
+   "printedPage": 107,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/179"
+   ]
+  },
+  {
+   "pdfPage": 69,
+   "side": "right",
+   "printedPage": 108,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/179",
+    "art/180",
+    "art/181"
+   ]
+  },
+  {
+   "pdfPage": 70,
+   "side": "left",
+   "printedPage": 109,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/181"
+   ]
+  },
+  {
+   "pdfPage": 70,
+   "side": "right",
+   "printedPage": 110,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/181",
+    "art/182",
+    "art/183"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/144",
+   "path": "(4)",
+   "ours": "Chief Justice in consultation with the Regional Co-ordinating Council for the region and on the",
+   "scan": "Chief Justice in consultation with the Regional Co-ordination Council for the region and on the",
+   "change": {
+    "ours": "Co-ordinating",
+    "scan": "Co-ordination"
+   },
+   "pdfPage": 61,
+   "printedPage": 91,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "Chief Justice in consultation with the Regional Co-ordination Council for the region and on the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/144",
+   "path": "(6)(b)",
+   "ours": "(b) until the person holding that office has resumed the functions",
+   "scan": "(b) until the person, holding that office has resumed the functions",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 61,
+   "printedPage": 92,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) until the person, holding that office has resumed the functions"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/144",
+   "path": "(11)",
+   "ours": "(9) of this article, a person appointed under clause (9) of this article may",
+   "scan": "(9) of this article, a person appointment under clause (9) of this article may",
+   "change": {
+    "ours": "appointed",
+    "scan": "appointment"
+   },
+   "pdfPage": 61,
+   "printedPage": 92,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(9) of this article, a person appointment under clause (9) of this article may"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/145",
+   "path": "(1)",
+   "ours": "(1) A Justice of a Superior Court or a Chairman of a",
+   "scan": "(1) A Justice of the Superior Court or a Chairman of a",
+   "change": {
+    "ours": "a",
+    "scan": "the"
+   },
+   "pdfPage": 62,
+   "printedPage": 93,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) A Justice of the Superior Court or a Chairman of a"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   },
+   "meaning": "possible",
+   "note": "\"the Superior Court\" against \"a Superior Court\"; probably no legal effect."
+  },
+  {
+   "id": "art/146",
+   "path": "(6)",
+   "ours": ", one of whom shall be appointed chairman by the President, and three other",
+   "scan": ", one of whom shall be appointed Chairman by the President, and three other",
+   "change": {
+    "ours": "chairman",
+    "scan": "Chairman"
+   },
+   "pdfPage": 62,
+   "printedPage": 94,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": ", one of whom shall be appointed Chairman by the President, and three other"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/147",
+   "path": "heading",
+   "ours": "SERVICE CONDITIONS AND REMOVAL OF PANEL MEMBERS OF REGIONAL TRIBUNAL OTHER THAN THE CHAIRMAN",
+   "scan": "SERVICE CONDITIONS AND REMOVAL OF PANEL MEMBERS OF REGIONAL TRIBUNAL OTHER THAN THE CHAIRMAN.",
+   "change": {
+    "ours": "SERVICE CONDITIONS AND REMOVAL OF PANEL MEMBERS OF REGIONAL TRIBUNAL OTHER THAN THE CHAIRMAN",
+    "scan": "SERVICE CONDITIONS AND REMOVAL OF PANEL MEMBERS OF REGIONAL TRIBUNAL OTHER THAN THE CHAIRMAN."
+   },
+   "pdfPage": 63,
+   "printedPage": 95,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "SERVICE CONDITIONS AND REMOVAL OF PANEL MEMBERS OF REGIONAL TRIBUNAL OTHER THAN THE CHAIRMAN."
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/153",
+   "path": "heading",
+   "ours": "JUDICIAL COUNCIL",
+   "scan": "THE JUDICIAL COUNCIL",
+   "change": {
+    "ours": "JUDICIAL COUNCIL",
+    "scan": "THE JUDICIAL COUNCIL"
+   },
+   "pdfPage": 63,
+   "printedPage": 96,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "THE JUDICIAL COUNCIL"
+   },
+   "confidence": "high",
+   "support": "scan and another copy",
+   "note": "Article or section heading.",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as the scan"
+   }
+  },
+  {
+   "id": "art/153",
+   "path": "",
+   "ours": "153. There shall be a Judicial Council which",
+   "scan": "153 There shall be a Judicial Council which",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 63,
+   "printedPage": 96,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "153 There shall be a Judicial Council which"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/159",
+   "path": "heading",
+   "ours": "REGULATIONS BY CHIEF JUSTICE",
+   "scan": "REGUALTIONS BY CHIEF JUSTICE",
+   "change": {
+    "ours": "REGULATIONS BY CHIEF JUSTICE",
+    "scan": "REGUALTIONS BY CHIEF JUSTICE"
+   },
+   "pdfPage": 65,
+   "printedPage": 100,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "REGUALTIONS BY CHIEF JUSTICE"
+   },
+   "confidence": "high",
+   "note": "Article or section heading."
+  },
+  {
+   "id": "art/161",
+   "path": "",
+   "ours": "161. In this Chapter, unless the context otherwise requires –",
+   "scan": "161. In this chapter, unless the context otherwise requires -",
+   "change": {
+    "ours": "Chapter",
+    "scan": "chapter"
+   },
+   "pdfPage": 65,
+   "printedPage": 100,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "161. In this chapter, unless the context otherwise requires -"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/166",
+   "path": "(1)(a)(ix)",
+   "ours": "(ix) the National Council on Women and Development; (x) the Trade Unions Congress; (xi) the Association of Private Broadcasters.",
+   "scan": "",
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "Not printed here.",
+    "by": "no such text on the page in either reading"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 5. The scan prints the 1992 wording. The provision was added by the Act, so the 1992 print has nothing here.",
+   "paths": [
+    "(1)(a)(ix)",
+    "(1)(a)(x)",
+    "(1)(a)(xi)"
+   ]
+  },
+  {
+   "id": "art/166",
+   "path": "(1)",
+   "ours": "(1) There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution, a National Media Commission which shall consist of eighteen members as follows-",
+   "scan": "(1) There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution, a National Media Commission which shall consist of fifteen members as follows -",
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) There shall be established by Act of Parliament within six months after Parliament first meets after the coming into force of this Constitution, a National Media Commission which shall consist of fifteen members as follows -",
+    "by": "the \"old\" text recorded earlier from the page image in data/amendments/enacted.json"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 5. The scan prints the 1992 wording."
+  },
+  {
+   "id": "art/166",
+   "path": "(3)",
+   "ours": "(3) A person who is a founding member of a political party, is a leader or a member of its executive or holds any office in a political party shall not be qualified to be a member of the Commission.",
+   "scan": "",
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "amendedByAct527",
+   "secondReading": {
+    "agrees": true,
+    "text": "Not printed here.",
+    "by": "no such text on the page in either reading"
+   },
+   "confidence": "high",
+   "note": "Act 527 section 5. The scan prints the 1992 wording. The provision was added by the Act, so the 1992 print has nothing here."
+  },
+  {
+   "id": "art/166",
+   "path": "(1)(a)(i)",
+   "ours": "(i) the Ghana Bar Association;",
+   "scan": "- (i) the Ghana Bar Association;",
+   "change": {
+    "ours": "",
+    "scan": "-"
+   },
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "- (i) the Ghana Bar Association;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/166",
+   "path": "(1)(b)",
+   "ours": "(b) two representatives nominated by the Ghana Journalists Association;",
+   "scan": "(b) two representative nominated by the Ghana Journalists Association;",
+   "change": {
+    "ours": "representatives",
+    "scan": "representative"
+   },
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(b) two representative nominated by the Ghana Journalists Association;"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/166",
+   "path": "(1)(d)",
+   "ours": "(d) three persons nominated by Parliament.",
+   "scan": "(d) Three persons nominated by Parliament.",
+   "change": {
+    "ours": "three",
+    "scan": "Three"
+   },
+   "pdfPage": 66,
+   "printedPage": 102,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(d) Three persons nominated by Parliament."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/176",
+   "path": "(1)(b)",
+   "ours": "or on behalf of, the Government,",
+   "scan": "or on behalf of, the Government.",
+   "change": {
+    "ours": ",",
+    "scan": "."
+   },
+   "pdfPage": 68,
+   "printedPage": 105,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "or on behalf of, the Government."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/177",
+   "path": "(2)",
+   "ours": "(2) Where an advance is made from the Contingency Fund a supplementary estimate shall",
+   "scan": "(2) Where an advance is made from ' the Contingency Fund a supplementary estimate shall",
+   "change": {
+    "ours": "",
+    "scan": "'"
+   },
+   "pdfPage": 68,
+   "printedPage": 106,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(2) Where an advance is made from ' the Contingency Fund a supplementary estimate shall"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/179",
+   "path": "(4)",
+   "ours": "this article to be laid before Parliament.",
+   "scan": "this article to be laid before Parliament,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 69,
+   "printedPage": 107,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "this article to be laid before Parliament,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/179",
+   "path": "(9)",
+   "ours": "(9) Where, in the case of a financial year, a",
+   "scan": "(9) Where, in case of a financial year, a",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 69,
+   "printedPage": 108,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(9) Where, in case of a financial year, a"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/181",
+   "path": "(6)",
+   "ours": "(6) For the purposes of this article, \"loan\" includes any moneys lent",
+   "scan": "(6) For the purposes of this article \"loan\" includes any moneys lent",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 70,
+   "printedPage": 109,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(6) For the purposes of this article \"loan\" includes any moneys lent"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

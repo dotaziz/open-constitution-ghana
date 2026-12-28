@@ -1,0 +1,3993 @@
+{
+ "meta": {
+  "title": "Statutes on institutions and government under the 1992 Constitution",
+  "retrieved": "2026-12-27",
+  "verified_means": "true: the number and title were matched by script in a saved copy, or, where no text was saved, read in Parliament's own list or repository index. It does not mean status, amendments or the article mapping were checked against the Gazette.",
+  "status_values": {
+   "presumedInForce": "no repeal found in the sources used; not confirmed",
+   "repealed": "repeal clause read in a saved later Act",
+   "reportedRepealed": "repeal or replacement reported only by a search result or the press",
+   "reportedInForce": "reported as enacted; no text read",
+   "amendingAct": "amends another Act; listed for the amendment chain"
+  },
+  "implements_note": "Article links are editorial (tier T4) unless cited_in_saved_text is true, which is a pattern match on article numbers and can include references to other instruments. article_mentions_legislation is a phrase match on the article text.",
+  "amended_by_note": "Only amendments seen in saved annotations or in the named source; not a complete history.",
+  "text_note": "sources/statutes/core/text holds machine-extracted text; text_kind ocr is unproofed. Repository \"Rev Ed\" files are the Revised Edition, which consolidates and restyles older laws.",
+  "scope_exclusions": [
+   "finance, public funds and taxation",
+   "rights, citizenship, chieftaincy, lands and natural resources",
+   "constitutional instruments (Standing Orders, court rules, service regulations)"
+  ],
+  "access": [
+   "judy.legal: robots.txt disallows AI agents. Four pages (home, legislation index, Acts 459 and 451) were fetched before that line was read; nothing was saved or used.",
+   "GhaLII: Act pages returned a bot challenge and its terms bar bulk downloading. Listing pages were fetched before the terms were read; not used. GhaLII URLs here come from search results.",
+   "policyvault.africa refused connections; Internet Archive copies used.",
+   "WIPO Lex file link for Act 459 returned 404."
+  ]
+ },
+ "constitution_calls": [
+  {
+   "id": "art/31",
+   "path": "(8)",
+   "heading": "EMERGENCY POWERS",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act472"
+   ]
+  },
+  {
+   "id": "art/31",
+   "path": "(10)",
+   "heading": "EMERGENCY POWERS",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act472"
+   ]
+  },
+  {
+   "id": "art/45",
+   "path": "(a)",
+   "heading": "FUNCTIONS OF ELECTORAL COMMISSION",
+   "phrase": "by law",
+   "statutes": [
+    "act451",
+    "act655",
+    "pndcl284",
+    "act473"
+   ]
+  },
+  {
+   "id": "art/45",
+   "path": "(f)",
+   "heading": "FUNCTIONS OF ELECTORAL COMMISSION",
+   "phrase": "by law",
+   "statutes": [
+    "act451",
+    "act655",
+    "pndcl284",
+    "act473"
+   ]
+  },
+  {
+   "id": "art/55",
+   "path": "(14)",
+   "heading": "ORGANIZATION OF POLITICAL PARTIES",
+   "phrase": "by law",
+   "statutes": [
+    "act574"
+   ]
+  },
+  {
+   "id": "art/55",
+   "path": "(17)",
+   "heading": "ORGANIZATION OF POLITICAL PARTIES",
+   "phrase": "Parliament shall by law",
+   "statutes": [
+    "act574"
+   ]
+  },
+  {
+   "id": "art/56",
+   "path": "",
+   "heading": "RESTRICTION OF CERTAIN PROPAGANDA",
+   "phrase": "Parliament shall have no power to enact a law",
+   "statutes": [
+    "act574"
+   ]
+  },
+  {
+   "id": "art/61",
+   "path": "",
+   "heading": "PUBLIC AND PRESIDENTIAL SEALS",
+   "phrase": "by law",
+   "statutes": [
+    "act342"
+   ]
+  },
+  {
+   "id": "art/68",
+   "path": "(6)",
+   "heading": "CONDITIONS OF OFFICE OF PRESIDENT",
+   "phrase": "Parliament may prescribe",
+   "statutes": []
+  },
+  {
+   "id": "art/75",
+   "path": "(2)(a)",
+   "heading": "EXECUTION OF TREATIES",
+   "phrase": "Act of Parliament",
+   "statutes": []
+  },
+  {
+   "id": "art/105",
+   "path": "",
+   "heading": "UNQUALIFIED PERSON SITTING OR VOTING",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act300"
+   ]
+  },
+  {
+   "id": "art/107",
+   "path": "",
+   "heading": "RETROACTIVE LEGISLATION",
+   "phrase": "Parliament shall have no power to pass any law",
+   "statutes": []
+  },
+  {
+   "id": "art/109",
+   "path": "(1)",
+   "heading": "PROFESSIONAL ORGANISATIONS",
+   "phrase": "Parliament may by law",
+   "statutes": []
+  },
+  {
+   "id": "art/125",
+   "path": "(5)",
+   "heading": "THE JUDICIAL POWER OF GHANA",
+   "phrase": "Parliament may, by law",
+   "statutes": [
+    "act459"
+   ]
+  },
+  {
+   "id": "art/126",
+   "path": "(1)(b)",
+   "heading": "COMPOSITION AND MODE OF EXERCISE OF POWER OF JUDICIARY",
+   "phrase": "Parliament may by law",
+   "statutes": [
+    "act459",
+    "act464",
+    "act620",
+    "act674",
+    "tribunals2026"
+   ]
+  },
+  {
+   "id": "art/130",
+   "path": "(1)(b)",
+   "heading": "ORIGINAL JURISDICTION OF SUPREME COURT",
+   "phrase": "by law",
+   "statutes": [
+    "act459"
+   ]
+  },
+  {
+   "id": "art/143",
+   "path": "(1)",
+   "heading": "JURISDICTION OF REGIONAL TRIBUNALS",
+   "phrase": "Parliament may, by law",
+   "statutes": [
+    "act459",
+    "act620",
+    "tribunals2026"
+   ]
+  },
+  {
+   "id": "art/143",
+   "path": "(2)",
+   "heading": "JURISDICTION OF REGIONAL TRIBUNALS",
+   "phrase": "by law",
+   "statutes": [
+    "act459",
+    "act620",
+    "tribunals2026"
+   ]
+  },
+  {
+   "id": "art/166",
+   "path": "(1)",
+   "heading": "NATIONAL MEDIA COMMISSION",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act449",
+    "act561"
+   ]
+  },
+  {
+   "id": "art/167",
+   "path": "(e)",
+   "heading": "FUNCTIONS OF THE COMMISSION",
+   "phrase": "by law",
+   "statutes": [
+    "act449"
+   ]
+  },
+  {
+   "id": "art/186",
+   "path": "(2)",
+   "heading": "STATISTICAL SERVICE BOARD",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "pndcl135",
+    "act1003"
+   ]
+  },
+  {
+   "id": "art/187",
+   "path": "(2)",
+   "heading": "THE AUDITOR-GENERAL",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act584"
+   ]
+  },
+  {
+   "id": "art/190",
+   "path": "(1)(d)",
+   "heading": "THE PUBLIC SERVICES OF GHANA",
+   "phrase": "Parliament may by law",
+   "statutes": [
+    "act1057",
+    "act656",
+    "pndcl327",
+    "act737",
+    "act584",
+    "act658",
+    "pndcl135",
+    "act1003",
+    "act537",
+    "act908",
+    "pndcl320"
+   ]
+  },
+  {
+   "id": "art/190",
+   "path": "(3)",
+   "heading": "THE PUBLIC SERVICES OF GHANA",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act1057",
+    "act656",
+    "pndcl327",
+    "act737",
+    "act584",
+    "act658",
+    "pndcl135",
+    "act1003",
+    "act537",
+    "act908",
+    "pndcl320"
+   ]
+  },
+  {
+   "id": "art/192",
+   "path": "",
+   "heading": "ESTABLISHMENT OF PUBLIC CORPORATIONS",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act990",
+    "pndcl326"
+   ]
+  },
+  {
+   "id": "art/194",
+   "path": "(2)(b)",
+   "heading": "THE PUBLIC SERVICES COMMISSION",
+   "phrase": "Parliament may, subject to article 70 of this Constitution, by law",
+   "statutes": [
+    "act482"
+   ]
+  },
+  {
+   "id": "art/194",
+   "path": "(6)(b)",
+   "heading": "THE PUBLIC SERVICES COMMISSION",
+   "phrase": "by law",
+   "statutes": [
+    "act482"
+   ]
+  },
+  {
+   "id": "art/196",
+   "path": "",
+   "heading": "OTHER FUNCTIONS OF THE PUBLIC SERVICES COMMISSION",
+   "phrase": "Parliament shall, by law",
+   "statutes": [
+    "act482"
+   ]
+  },
+  {
+   "id": "art/200",
+   "path": "(2)",
+   "heading": "THE POLICE SERVICE",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act999",
+    "act350",
+    "pndcl126"
+   ]
+  },
+  {
+   "id": "art/210",
+   "path": "(2)",
+   "heading": "ARMED FORCES OF GHANA",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act999",
+    "act105"
+   ]
+  },
+  {
+   "id": "art/216",
+   "path": "",
+   "heading": "COMMISSION ON HUMAN RIGHTS AND ADMINISTRATIVE JUSTICE",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/218",
+   "path": "",
+   "heading": "FUNCTIONS OF COMMISSION",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/219",
+   "path": "(1)",
+   "heading": "SPECIAL POWERS OF INVESTIGATION",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/220",
+   "path": "",
+   "heading": "REGIONAL AND DISTRICT BRANCHES OF COMMISSION",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/230",
+   "path": "",
+   "heading": "REGULATIONS",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act456"
+   ]
+  },
+  {
+   "id": "art/231",
+   "path": "",
+   "heading": "ESTABLISHMENT OF NATIONAL COMMISSION FOR CIVIC EDUCATION",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act452"
+   ]
+  },
+  {
+   "id": "art/233",
+   "path": "(e)",
+   "heading": "FUNCTIONS OF COMMISSION",
+   "phrase": "Parliament may prescribe",
+   "statutes": [
+    "act452"
+   ]
+  },
+  {
+   "id": "art/237",
+   "path": "",
+   "heading": "REGIONAL AND DISTRICT BRANCHES OF COMMISSION",
+   "phrase": "Parliament shall, by law",
+   "statutes": [
+    "act452"
+   ]
+  },
+  {
+   "id": "art/240",
+   "path": "(2)(a)",
+   "heading": "LOCAL GOVERNMENT",
+   "phrase": "Parliament shall enact appropriate laws",
+   "statutes": [
+    "act936",
+    "act462",
+    "act656",
+    "act647"
+   ]
+  },
+  {
+   "id": "art/240",
+   "path": "(2)(b)",
+   "heading": "LOCAL GOVERNMENT",
+   "phrase": "Parliament shall by law",
+   "statutes": [
+    "act936",
+    "act462",
+    "act656",
+    "act647"
+   ]
+  },
+  {
+   "id": "art/241",
+   "path": "(2)",
+   "heading": "DISTRICTS OF LOCAL GOVERNMENT",
+   "phrase": "Parliament may by law",
+   "statutes": [
+    "act936",
+    "act462",
+    "act834"
+   ]
+  },
+  {
+   "id": "art/244",
+   "path": "(3)(b)",
+   "heading": "PRESIDING MEMBER",
+   "phrase": "by law",
+   "statutes": [
+    "act936",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/245",
+   "path": "",
+   "heading": "FUNCTIONS OF DISTRICT ASSEMBLIES",
+   "phrase": "Parliament shall, by law",
+   "statutes": [
+    "act936",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/247",
+   "path": "",
+   "heading": "QUALIFICATIONS AND PROCEDURES",
+   "phrase": "by law",
+   "statutes": [
+    "act936",
+    "act462",
+    "act473",
+    "act801"
+   ]
+  },
+  {
+   "id": "art/249",
+   "path": "",
+   "heading": "REVOCATION OF MANDATE BY ELECTORATE",
+   "phrase": "by law",
+   "statutes": [
+    "act936",
+    "act940",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/251",
+   "path": "(2)",
+   "heading": "EXECUTIVE COMMITTEE",
+   "phrase": "by law",
+   "statutes": [
+    "act936",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/252",
+   "path": "(5)",
+   "heading": "DISTRICT ASSEMBLIES COMMON FUND AND GRANTS-IN-AID",
+   "phrase": "Parliament shall by law",
+   "statutes": [
+    "act936",
+    "act462",
+    "act455"
+   ]
+  },
+  {
+   "id": "art/254",
+   "path": "",
+   "heading": "FURTHER DECENTRALIZATION",
+   "phrase": "Parliament shall enact laws",
+   "statutes": [
+    "act936",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/255",
+   "path": "(3)",
+   "heading": "REGIONAL CO-ORDINATING COUNCILS",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act936",
+    "act462"
+   ]
+  },
+  {
+   "id": "art/286",
+   "path": "(5)(j)",
+   "heading": "DECLARATION OF ASSETS AND LIABILITIES",
+   "phrase": "Parliament may prescribe",
+   "statutes": [
+    "act550",
+    "pndcl280"
+   ]
+  },
+  {
+   "id": "art/289",
+   "path": "(1)",
+   "heading": "AMENDMENT OF CONSTITUTION",
+   "phrase": "Act of Parliament",
+   "statutes": []
+  },
+  {
+   "id": "art/289",
+   "path": "(2)",
+   "heading": "AMENDMENT OF CONSTITUTION",
+   "phrase": "Act of Parliament",
+   "statutes": []
+  },
+  {
+   "id": "art/294",
+   "path": "(2)",
+   "heading": "LEGAL AID",
+   "phrase": "Act of Parliament",
+   "statutes": [
+    "act977",
+    "act542"
+   ]
+  }
+ ],
+ "calls_without_statute": [
+  {
+   "id": "art/68",
+   "heading": "CONDITIONS OF OFFICE OF PRESIDENT"
+  },
+  {
+   "id": "art/75",
+   "heading": "EXECUTION OF TREATIES"
+  },
+  {
+   "id": "art/107",
+   "heading": "RETROACTIVE LEGISLATION"
+  },
+  {
+   "id": "art/109",
+   "heading": "PROFESSIONAL ORGANISATIONS"
+  },
+  {
+   "id": "art/289",
+   "heading": "AMENDMENT OF CONSTITUTION"
+  }
+ ],
+ "statutes": [
+  {
+   "id": "act459",
+   "title": "Courts Act, 1993",
+   "number": "Act 459",
+   "year": 1993,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/19",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/33",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/64",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/99",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/125",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/126",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/127",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/128",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/129",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/130",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/131",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/132",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/133",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/134",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/135",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/136",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/137",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/138",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/139",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/140",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/141",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/142",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/143",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/144",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/157",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 464",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 560",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 620",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 674",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d5759428-69ae-4533-8635-0ca7d2ae6f4f/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act459_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d5759428-69ae-4533-8635-0ca7d2ae6f4f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1792",
+     "sha256": "749471d0860cf8e1f10fc91e19309fcaa987a155a88ccac854ea63950398dfd9",
+     "bytes": 464627,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act459_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act459rev_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/7f4fac0e-2156-436c-9cb4-dbf0779af5dc/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2432",
+     "sha256": "12807201ecec018a2e4b7f49571eda8b8c2cdcd5feb66f843e277a1b3958a82c",
+     "bytes": 2017994,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act459rev_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "File act459_1 annotates changes to 2004. act459rev is the Revised Edition scan. Effect of the Tribunals Act, 2026 on the tribunal provisions was not checked: no text found."
+  },
+  {
+   "id": "act464",
+   "title": "Courts (Amendment) Act, 1993",
+   "number": "Act 464",
+   "year": 1993,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/126",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Known from annotations in Act 459."
+  },
+  {
+   "id": "act620",
+   "title": "Courts (Amendment) Act, 2002",
+   "number": "Act 620",
+   "year": 2002,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/126",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/142",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/143",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Annotations in Act 459 attribute substitutions and repeals to it. Own text not obtained."
+  },
+  {
+   "id": "act674",
+   "title": "Courts (Amendment) Act, 2004",
+   "number": "Act 674",
+   "year": 2004,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/126",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Own text not obtained."
+  },
+  {
+   "id": "tribunals2026",
+   "title": "Tribunals Act, 2026",
+   "number": null,
+   "year": 2026,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/126",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/142",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/143",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.graphic.com.gh/news/general-news/president-mahama-assents-to-tribunals-bill-and-9-other-bills.html",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "not verified",
+   "notes": "Press reports: assented 26 August 2026 (one outlet says 27 August); reintroduces Regional and District Tribunals. Act number, text and commencement not found."
+  },
+  {
+   "id": "act1057",
+   "title": "Judicial Service Act, 2020",
+   "number": "Act 1057",
+   "year": 2020,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/127",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/190",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://ghalii.org/akn/gh/act/2020/1057/eng@2020-12-29",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "not verified",
+   "notes": "Seen only in search results."
+  },
+  {
+   "id": "act661",
+   "title": "Judiciary (Retention of Revenue) Act, 2003",
+   "number": "Act 661",
+   "year": 2003,
+   "topic": "courts",
+   "implements": [
+    {
+     "id": "art/127",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/176",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/1daffd12-9c40-4ee7-9b6f-1cc896176dfe/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act661_1.docx",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/1daffd12-9c40-4ee7-9b6f-1cc896176dfe/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1893",
+     "sha256": "6c36407db75b4ab6331d3823b160dcfa7d9ded86f09e506199d3a647967fbd7d",
+     "bytes": 26822,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act661_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act451",
+   "title": "Electoral Commission Act, 1993",
+   "number": "Act 451",
+   "year": 1993,
+   "topic": "elections",
+   "implements": [
+    {
+     "id": "art/43",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/44",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/45",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/46",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/54",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 655",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/86f89347-3f58-4fab-ac0e-a52ccfb1fdd0/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act451_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/86f89347-3f58-4fab-ac0e-a52ccfb1fdd0/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1810",
+     "sha256": "349c0a612252c1e2d61477d77017ec27b1ad2c14a9b80c359dad39af08ddaf39",
+     "bytes": 128322,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act451_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act655",
+   "title": "Electoral Commission (Amendment) Act, 2003",
+   "number": "Act 655",
+   "year": 2003,
+   "topic": "elections",
+   "implements": [
+    {
+     "id": "art/45",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Shown as annotations in the saved Act 451."
+  },
+  {
+   "id": "pndcl284",
+   "title": "Representation of the People Law, 1992",
+   "number": "PNDCL 284",
+   "year": 1992,
+   "topic": "elections",
+   "implements": [
+    {
+     "id": "art/42",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/45",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/47",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/48",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/49",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/50",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/51",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/94",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/99",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "PNDCL 296",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 471",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 699",
+     "basis": "searchResult",
+     "verified": false
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/550b2f06-300b-48a7-b345-d910ee79a11d/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl284_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/550b2f06-300b-48a7-b345-d910ee79a11d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2665",
+     "sha256": "fda721a20f55ed0585181ffc700b2032b6329438aa51de8c1d71539a2a09e139",
+     "bytes": 706887,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl284_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/pndcl284_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/553/representation-of-the-people-law/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "700c8add92d1f22654b32b40a654dc1e2007e433de8ab80acecc25079c36e27f",
+     "bytes": 64125,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/pndcl284_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Revised Edition styles it an Act."
+  },
+  {
+   "id": "act471",
+   "title": "Representation of the People (Amendment) Act, 1994",
+   "number": "Act 471",
+   "year": 1994,
+   "topic": "elections",
+   "implements": [
+    {
+     "id": "art/50",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": ""
+  },
+  {
+   "id": "act699",
+   "title": "Representation of the People (Amendment) Act, 2006",
+   "number": "Act 699",
+   "year": 2006,
+   "topic": "elections",
+   "implements": [
+    {
+     "id": "art/42",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Registration of Ghanaians resident abroad, per search results."
+  },
+  {
+   "id": "pndcl285",
+   "title": "Presidential Elections Law, 1992",
+   "number": "PNDCL 285",
+   "year": 1992,
+   "topic": "presidential elections",
+   "implements": [
+    {
+     "id": "art/62",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/63",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/64",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 520",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/886e8263-9e86-4652-9e4f-715ea2c5b1b9/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl285_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/886e8263-9e86-4652-9e4f-715ea2c5b1b9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2639",
+     "sha256": "57526f662bcd17787fe987c7f2c41d56f0498adff4db4e77a345c627081f503d",
+     "bytes": 177148,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl285_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/pndcl285_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/547/presidential-elections-law/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "00a0f4452cb791422c6d2e508d2e15bfc5c4c29f8a4f944b822eea8ece6b65e5",
+     "bytes": 27011,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/pndcl285_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act520",
+   "title": "Presidential Elections (Amendment) Act, 1996",
+   "number": "Act 520",
+   "year": 1996,
+   "topic": "presidential elections",
+   "implements": [
+    {
+     "id": "art/63",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": ""
+  },
+  {
+   "id": "act574",
+   "title": "Political Parties Act, 2000",
+   "number": "Act 574",
+   "year": 2000,
+   "topic": "political parties",
+   "implements": [
+    {
+     "id": "art/55",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/56",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/6670d05e-b414-4951-8559-8adaa833db1b/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act574_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/6670d05e-b414-4951-8559-8adaa833db1b/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1905",
+     "sha256": "20293c9191f8d9f0737b475bef2a83454cb678efa49ff9d491ff91a88386335e",
+     "bytes": 257251,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act574_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act574_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/e17279bf-9d9d-41d9-95ae-37c3b61443b9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1905",
+     "sha256": "7310bfc6c6c05bd3edec5213ec614b324ded7ad2e8672c3c01d06544c2f59937",
+     "bytes": 353108,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act574_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act456",
+   "title": "Commission on Human Rights and Administrative Justice Act, 1993",
+   "number": "Act 456",
+   "year": 1993,
+   "topic": "CHRAJ",
+   "implements": [
+    {
+     "id": "art/216",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/217",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/218",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/219",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/220",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/221",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/222",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/223",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/224",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/225",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/226",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/227",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/228",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/229",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/230",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/79645f9e-53a2-41b8-89ce-418c858b192a/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act456_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/79645f9e-53a2-41b8-89ce-418c858b192a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1778",
+     "sha256": "669808cbb3231f73ef4746c8d658157aa52924c045bc3afdb282e992c3a73578",
+     "bytes": 251237,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act456_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act456_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/58dd2d1e-479a-49f8-884b-d48c8cfee776/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1778",
+     "sha256": "057725411363433e4a0d71ef04e7dee13aa1c3334c836eee50fadb37ab3318c8",
+     "bytes": 2750557,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act456_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act452",
+   "title": "National Commission for Civic Education Act, 1993",
+   "number": "Act 452",
+   "year": 1993,
+   "topic": "NCCE",
+   "implements": [
+    {
+     "id": "art/231",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/232",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/233",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/234",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/235",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/236",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/237",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/238",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/239",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/cadaf65b-5253-4607-bda9-61ecd1e04864/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act452_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/cadaf65b-5253-4607-bda9-61ecd1e04864/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1902",
+     "sha256": "e45c2df6a2d5d61a39d7db7c161a76f3e033d3f618610b41a07e155b20385a94",
+     "bytes": 224295,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act452_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act452_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d536654d-fd8e-484e-a336-77bc940fddb3/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1902",
+     "sha256": "5e478ee61c25767b1116217c563ba39c11038d2a11b3cbb2e8514cf262fffba3",
+     "bytes": 154923,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act452_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act449",
+   "title": "National Media Commission Act, 1993",
+   "number": "Act 449",
+   "year": 1993,
+   "topic": "media",
+   "implements": [
+    {
+     "id": "art/162",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/163",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/166",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/167",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/168",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/169",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/170",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/171",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/172",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/173",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 561",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/584b3ffc-6cec-4e7d-900f-7501e4779480/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act449_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/584b3ffc-6cec-4e7d-900f-7501e4779480/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1928",
+     "sha256": "d1b69de2763b48555e7daacd3a3a66ad811e433b0ff1e1c3ccf8ef3c6b7f27df",
+     "bytes": 245765,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act449_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act449_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/172ae78c-6c67-43a3-9f71-63ca87bc4362/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1928",
+     "sha256": "3e35999a30f15456ab14ee859c352b09349119e38610831ba2a7143dda6977de",
+     "bytes": 270093,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act449_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act561",
+   "title": "National Media Commission (Amendment) Act, 1998",
+   "number": "Act 561",
+   "year": 1998,
+   "topic": "media",
+   "implements": [
+    {
+     "id": "art/166",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": ""
+  },
+  {
+   "id": "act1037",
+   "title": "Council of State Act, 2020",
+   "number": "Act 1037",
+   "year": 2020,
+   "topic": "Council of State",
+   "implements": [
+    {
+     "id": "art/89",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/90",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/91",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/92",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/87163fcf-80d3-4395-943a-716274aa706c/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act1037_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/87163fcf-80d3-4395-943a-716274aa706c/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1791",
+     "sha256": "898829a6b08550017e4c1e6483eef01aa18a4d98313314a325b31df047fba581",
+     "bytes": 238446,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act1037_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act460",
+   "title": "Parliamentary Service Act, 1993",
+   "number": "Act 460",
+   "year": 1993,
+   "topic": "Parliament",
+   "implements": [
+    {
+     "id": "art/124",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 763",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/79bfb481-6189-43c1-b64d-a6893fedd73f/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act460_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/79bfb481-6189-43c1-b64d-a6893fedd73f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1915",
+     "sha256": "e25b54a3a1fab566e65c24bff4707e957596b4c3b18f4e0978c3ba897dc1f0fd",
+     "bytes": 218792,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act460_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act460_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/b8bdeaab-998c-4fa3-bd51-957deec229e1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1915",
+     "sha256": "13359a9ad6351030168bdcaa5cb1dcf3ea43db979d3e7fb6adce842cb72cc741",
+     "bytes": 131302,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act460_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act763",
+   "title": "Parliamentary Service (Amendment) Act, 2008",
+   "number": "Act 763",
+   "year": 2008,
+   "topic": "Parliament",
+   "implements": [
+    {
+     "id": "art/124",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/c5a5a812-033e-46d8-8eb3-535bd6537973/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act763_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/c5a5a812-033e-46d8-8eb3-535bd6537973/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1916",
+     "sha256": "84b1146f768a5c35b0cd09a827cc805b85b7f170d7e3bef1c37fc6a9f140f856",
+     "bytes": 95321,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act763_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act300",
+   "title": "Parliament Act, 1965",
+   "number": "Act 300",
+   "year": 1965,
+   "topic": "Parliament",
+   "implements": [
+    {
+     "id": "art/105",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/110",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/115",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/116",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/117",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/118",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/119",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/120",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/121",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/122",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/123",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/535e5bfe-67f9-466b-9544-94c0eb16f193/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act300_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/535e5bfe-67f9-466b-9544-94c0eb16f193/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2583",
+     "sha256": "31c5e938ff1d97b287e77947cd3b589dd92e953a73101a545573489465ff8e8d",
+     "bytes": 415201,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act300_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Issued as the National Assembly Act, 1965 (OCR of its footnote). Pre-1993; retitled in the Revised Edition."
+  },
+  {
+   "id": "act742",
+   "title": "Statutory Instruments (Amendment) Act, 2007",
+   "number": "Act 742",
+   "year": 2007,
+   "topic": "Parliament",
+   "implements": [
+    {
+     "id": "art/11",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/c8b2d1d7-fbca-4b91-ab03-fbf8c792ba88/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act742_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/c8b2d1d7-fbca-4b91-ab03-fbf8c792ba88/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2080",
+     "sha256": "2838836eae8dddf9ccc0819c95eb291e22db8b7395054e2efb51b13de66e081f",
+     "bytes": 194095,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act742_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Link to art. 11(7) is an interpretation."
+  },
+  {
+   "id": "act463",
+   "title": "Presidential Office Act, 1993",
+   "number": "Act 463",
+   "year": 1993,
+   "topic": "presidency",
+   "implements": [
+    {
+     "id": "art/58",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/41d1e3cf-5686-4801-9ea3-a242c0f9f00c/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act463_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/41d1e3cf-5686-4801-9ea3-a242c0f9f00c/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1936",
+     "sha256": "c20f9d6b6ca038fff8a48c6ab2962849f0fd97a946d03744f030cbc72191a2be",
+     "bytes": 215101,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act463_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act463_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/0e759c18-9dd5-4593-b3d3-4d56c7234e2b/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1936",
+     "sha256": "e6ad173407da63f8cd766c3427d3cc89761348fa095f0fd308cdeced64633d90",
+     "bytes": 88919,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act463_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act845",
+   "title": "Presidential (Transition) Act, 2012",
+   "number": "Act 845",
+   "year": 2012,
+   "topic": "presidential transition",
+   "implements": [
+    {
+     "id": "art/57",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/63",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/66",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20250221030758id_/https://policyvault.africa/wp-content/uploads/policy/GHA365.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/core/act845_1.pdf",
+     "url": "https://web.archive.org/web/20250221030758id_/https://policyvault.africa/wp-content/uploads/policy/GHA365.pdf",
+     "source": "PolicyVault scan via Internet Archive (origin refused connections)",
+     "sha256": "972e94d7e944f3b8c149771edc57f1624a4b7c76d9612a25489160725eb41b18",
+     "bytes": 458371,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act845_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Search results call it Act 843 or 854; the Gazette-style scan prints 845 on its title page and 841 on one running head (OCR). Press reports a 2016 amendment Bill passed; no such Act located."
+  },
+  {
+   "id": "act342",
+   "title": "Public and Presidential Seals Act, 1970",
+   "number": "Act 342",
+   "year": 1970,
+   "topic": "presidency",
+   "implements": [
+    {
+     "id": "art/61",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/7b381a92-272c-490a-b270-1fd33011c7a7/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act342_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/7b381a92-272c-490a-b270-1fd33011c7a7/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2587",
+     "sha256": "e3557a9aff7b064c1dd9371d8136e5ac22145296c7686b20807e3f5dfd657ee0",
+     "bytes": 57526,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act342_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "nrcd6",
+   "title": "Oaths Act, 1972",
+   "number": "NRCD 6",
+   "year": 1972,
+   "topic": "public office",
+   "implements": [
+    {
+     "id": "art/57",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/100",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/156",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/3649f3a4-55d8-4b40-ada7-d2af10c1774d/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/nrcd6_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/3649f3a4-55d8-4b40-ada7-d2af10c1774d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2620",
+     "sha256": "ce30824c6cc451dc26ab350626ea27ba2106e5eb51c5fb75b3030c31dbc10dbe",
+     "bytes": 347863,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/nrcd6_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Issued as the Oaths Decree, 1972. Forms overlap with the Second Schedule of the Constitution."
+  },
+  {
+   "id": "act472",
+   "title": "Emergency Powers Act, 1994",
+   "number": "Act 472",
+   "year": 1994,
+   "topic": "emergency powers",
+   "implements": [
+    {
+     "id": "art/31",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/32",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/fa46e854-145f-49a0-acfe-58f44c4305c0/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act472_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/fa46e854-145f-49a0-acfe-58f44c4305c0/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1814",
+     "sha256": "945f01411b0e7498879fe5f59d74be24d6548a3012ba86bbc7978f38c62cc5e8",
+     "bytes": 129601,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act472_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act472_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/c7905f76-d5e1-4502-ac81-f0ed4d9a0c81/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1814",
+     "sha256": "ca6a21834526760ee21585c05d36cf6160a7a691b87eb375692984e2f9b25adc",
+     "bytes": 137298,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act472_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act491",
+   "title": "Public Order Act, 1994",
+   "number": "Act 491",
+   "year": 1994,
+   "topic": "public order",
+   "implements": [
+    {
+     "id": "art/21",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/405471b0-8620-4063-8267-319f5ba4e424/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act491_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/405471b0-8620-4063-8267-319f5ba4e424/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2040",
+     "sha256": "2a67be67387792124d7f9b28dcf99db3f9504ea1ae7e1d6c9c8b1f59fabebce7",
+     "bytes": 224389,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act491_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act999",
+   "title": "Vigilantism and Related Offences Act, 2019",
+   "number": "Act 999",
+   "year": 2019,
+   "topic": "security",
+   "implements": [
+    {
+     "id": "art/200",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/210",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/bc989a44-0124-486a-afaf-487e61d6b631/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act999_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/bc989a44-0124-486a-afaf-487e61d6b631/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2057",
+     "sha256": "20297aeeb6e45c11220a87b1791112cf9d180c753a0a962f1b88286e49c7be19",
+     "bytes": 225691,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act999_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act936",
+   "title": "Local Governance Act, 2016",
+   "number": "Act 936",
+   "year": 2016,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/240",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/241",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/242",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/243",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/244",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/245",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/246",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/247",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/248",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/249",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/250",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/251",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/253",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/254",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/255",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/256",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 940",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 1118",
+     "basis": "searchResult",
+     "verified": false
+    }
+   ],
+   "url": "https://web.archive.org/web/20251206115714id_/https://policyvault.africa/wp-content/uploads/policy/GHA114.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/core/act936_1.pdf",
+     "url": "https://web.archive.org/web/20251206115714id_/https://policyvault.africa/wp-content/uploads/policy/GHA114.pdf",
+     "source": "PolicyVault copy via Internet Archive (origin refused connections)",
+     "sha256": "6393aa6fd54af45a1f574ea3c521a07a26e1775cc981c717b6f620056dfcb74c",
+     "bytes": 357407,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act936_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act940",
+   "title": "Local Governance (Amendment) Act, 2017",
+   "number": "Act 940",
+   "year": 2017,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/249",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/25bea188-7e2f-4844-98d6-2f5236a7769a/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act940_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/25bea188-7e2f-4844-98d6-2f5236a7769a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1882",
+     "sha256": "e7b5cd5b90e517a8b40acffc90dc92259fc8ba743848d7cc74f8be786c752830",
+     "bytes": 97594,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act940_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act462",
+   "title": "Local Government Act, 1993",
+   "number": "Act 462",
+   "year": 1993,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/240",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/241",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/242",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/243",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/244",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/245",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/246",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/247",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/248",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/249",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/250",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/251",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/252",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/253",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/254",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/255",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/256",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act936",
+   "amended_by": [
+    {
+     "act": "Act 480",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 656",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 834",
+     "basis": "catalogue",
+     "verified": true
+    }
+   ],
+   "url": "https://ghanalegal.com/laws_subdomain/acts/id/167/local-government-act/",
+   "files": [
+    {
+     "path": "sources/statutes/core/act462_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/167/local-government-act/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "14b37af40ded67ea5dc91385f53b1e839cae786b989235b897a2cc74d258fa3f",
+     "bytes": 163061,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act462_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 936, s.235(1)(b)."
+  },
+  {
+   "id": "act834",
+   "title": "Local Government (Amendment) Act, 2012",
+   "number": "Act 834",
+   "year": 2012,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/241",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": "Its principal Act 462 is repealed. Which provision it changed was not checked."
+  },
+  {
+   "id": "act656",
+   "title": "Local Government Service Act, 2003",
+   "number": "Act 656",
+   "year": 2003,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/240",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act936",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/78a604af-5d7c-411a-84f2-decef1fad3db/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act656_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/78a604af-5d7c-411a-84f2-decef1fad3db/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2480",
+     "sha256": "c8f22b37512bdf71ed8bef8cf50ae9927aef3d7babfd2bf16dfa65f78c08aa5b",
+     "bytes": 364463,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act656_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act656_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/168/local-government-service-act/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "2635c2fb6db1fdbc7af4c2395668e6da43d49fa7dfec466867c2e436f5a6b09f",
+     "bytes": 39468,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act656_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 936, s.235(1)(c)."
+  },
+  {
+   "id": "act455",
+   "title": "District Assemblies Common Fund Act, 1993",
+   "number": "Act 455",
+   "year": 1993,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/252",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act936",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/90ab6f78-7bf7-4d86-8281-59e30acd07e6/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act455_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/90ab6f78-7bf7-4d86-8281-59e30acd07e6/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2446",
+     "sha256": "9048595f047744bd7aadf2a1769f4865c999d55258ad4f335df3fdfa4cef5932",
+     "bytes": 131187,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act455_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 936, s.235(1)(a)."
+  },
+  {
+   "id": "act473",
+   "title": "District Assembly Elections Act, 1994",
+   "number": "Act 473",
+   "year": 1994,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/45",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/247",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/248",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 801",
+     "basis": "catalogue",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d98366fa-f5b3-46a6-b28e-c5ac9ee0523a/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act473_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d98366fa-f5b3-46a6-b28e-c5ac9ee0523a/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1805",
+     "sha256": "0a7778598005435b9333865f47ba7b4bfbfc0bfa48e34214222cefc844b31679",
+     "bytes": 127232,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act473_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act473_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/78e03780-55a7-4222-852c-48ae0f308ab5/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1805",
+     "sha256": "b7bf14acbe8f9d7dd7a87749ed7a5b5b3268d8bebe50a863089ead305ca4cc9b",
+     "bytes": 114436,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act473_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act801",
+   "title": "District Assembly Elections (Amendment) Act, 2010",
+   "number": "Act 801",
+   "year": 2010,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/247",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": ""
+  },
+  {
+   "id": "act647",
+   "title": "Institute of Local Government Studies Act, 2003",
+   "number": "Act 647",
+   "year": 2003,
+   "topic": "local government",
+   "implements": [
+    {
+     "id": "art/240",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/e66f1eb0-b6c3-4191-bd31-b2207e56d973/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act647_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/e66f1eb0-b6c3-4191-bd31-b2207e56d973/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1872",
+     "sha256": "fbe723d0e73d8d286ac76fc5a4c35b93f6ab2719196d6be23298da70871caf19",
+     "bytes": 234219,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act647_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act482",
+   "title": "Public Services Commission Act, 1994",
+   "number": "Act 482",
+   "year": 1994,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/194",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/195",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/196",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/197",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/198",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://ghanalegal.com/laws_subdomain/acts/id/202/public-services-commission-act/",
+   "files": [
+    {
+     "path": "sources/statutes/core/act482_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/202/public-services-commission-act/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "6e42ac8753e2bcce35334dc1ae63501cc8d16f57c76228c1e9550908150d516c",
+     "bytes": 28290,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act482_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "A search result says GhaLII flags unapplied amendments; not identified."
+  },
+  {
+   "id": "pndcl327",
+   "title": "Civil Service Law, 1993",
+   "number": "PNDCL 327",
+   "year": 1993,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/193",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 463",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 600",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 656",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://ghanalegal.com/laws_subdomain/acts/id/504/civil-service-act/",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl327_ghanalegal.html",
+     "url": "https://ghanalegal.com/laws_subdomain/acts/id/504/civil-service-act/",
+     "source": "GhanaLegal, unofficial; page carries injected gambling links",
+     "sha256": "df816155f7a25a244709e717b167df25aba31027c67c324fdd6fdb59b3fb8017",
+     "bytes": 70137,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/pndcl327_ghanalegal.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act600",
+   "title": "Civil Service (Amendment) Act, 2001",
+   "number": "Act 600",
+   "year": 2001,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/193",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://web.archive.org/web/20241213110134/https://ir.parliament.gh/bitstream/handle/123456789/610/ACTS%20OF%20THE%20%204TH%20REPUBLIC.DOC?sequence=1&isAllowed=y",
+   "files": [],
+   "text_obtained": false,
+   "verified": true,
+   "verified_basis": "number and title in Parliament list or repository index (data/statutes/catalogue.json); text not saved",
+   "notes": ""
+  },
+  {
+   "id": "act737",
+   "title": "Fair Wages and Salaries Commission Act, 2007",
+   "number": "Act 737",
+   "year": 2007,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3550b2-48b1-4992-b865-303a48885400/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act737_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3550b2-48b1-4992-b865-303a48885400/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1825",
+     "sha256": "f6f386ea5c8b82a441c00aa763a2b4951d348759374b0e5ed6837c263e9f29f8",
+     "bytes": 144669,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act737_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act584",
+   "title": "Audit Service Act, 2000",
+   "number": "Act 584",
+   "year": 2000,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/187",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/188",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/189",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/190",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 921",
+     "basis": "searchResult",
+     "verified": false
+    }
+   ],
+   "url": "https://audit.gov.gh/files/publications/Audit_Service_Act_2000,_Act_584615500996.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/core/act584_1.pdf",
+     "url": "https://audit.gov.gh/files/publications/Audit_Service_Act_2000,_Act_584615500996.pdf",
+     "source": "Ghana Audit Service",
+     "sha256": "78b9b569576b431ceef2ab0e7b63ed10cd1f2901abbb700ceffe7b2040b60676",
+     "bytes": 93680,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act584_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act658",
+   "title": "Internal Audit Agency Act, 2003",
+   "number": "Act 658",
+   "year": 2003,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/4d0498f9-2e44-427a-b400-b48465625cb1/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act658_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/4d0498f9-2e44-427a-b400-b48465625cb1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2479",
+     "sha256": "0b55e91d1235cede420e3a0bfd68131aa01cdd8dbb622a1daec45bd96d1ccdb9",
+     "bytes": 305012,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act658_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "pndcl135",
+   "title": "Statistical Service Law, 1985",
+   "number": "PNDCL 135",
+   "year": 1985,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/185",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/186",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/190",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedRepealed",
+   "repealed_by": "act1003",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3f4b98-c6d0-4c3c-a3fc-d698f9f9a5b1/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl135_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/be3f4b98-c6d0-4c3c-a3fc-d698f9f9a5b1/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2653",
+     "sha256": "eeba024493db02067e49fa9b65e6b91dcc49c0ae177ac6b2c8044feba22b8aad",
+     "bytes": 283598,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl135_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Search result quoting the Ghana Statistical Service says Act 1003 replaced it; repeal clause not read."
+  },
+  {
+   "id": "act1003",
+   "title": "Statistical Service Act, 2019",
+   "number": "Act 1003",
+   "year": 2019,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/185",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/186",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/190",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://ghalii.org/akn/gh/act/2019/1003/eng@2019-09-27",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "not verified",
+   "notes": "Seen only in search results."
+  },
+  {
+   "id": "act537",
+   "title": "Ghana National Fire Service Act, 1997",
+   "number": "Act 537",
+   "year": 1997,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fa5f695-0508-4306-b7fe-3c6be63f60a6/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act537_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/8fa5f695-0508-4306-b7fe-3c6be63f60a6/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2105",
+     "sha256": "63d72af2e4de8e5a0371e1c23162acbe4e0ce14ebb8bb0caf78c013313ced9c6",
+     "bytes": 257826,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act537_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act908",
+   "title": "Immigration Service Act, 2016",
+   "number": "Act 908",
+   "year": 2016,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/190",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/ca097fe3-4805-472b-96c8-83bbbb6556ce/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act908_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/ca097fe3-4805-472b-96c8-83bbbb6556ce/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1861",
+     "sha256": "c01840704cc617b295ae5b38526df81388bfa35a32c420940c3dafb89b3397a5",
+     "bytes": 252193,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act908_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act908_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/070b0edd-954e-4786-bd1e-e97143a1b8f4/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1861",
+     "sha256": "85e4654d088aa0d62dc828537c89ae9086b6808723236f22dfdff821b1e4fe3c",
+     "bytes": 138672,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act908_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "pndcl320",
+   "title": "Legal Service Law, 1993",
+   "number": "PNDCL 320",
+   "year": 1993,
+   "topic": "public services",
+   "implements": [
+    {
+     "id": "art/88",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/190",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/77c6bb54-dab8-41a9-b6a2-07da360e342f/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl320_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/77c6bb54-dab8-41a9-b6a2-07da360e342f/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2459",
+     "sha256": "cef5b00f7136492fd0fdb59931235670e599ff724d2760b069a4228c2b5b18ed",
+     "bytes": 149804,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl320_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act990",
+   "title": "State Interests and Governance Authority Act, 2019",
+   "number": "Act 990",
+   "year": 2019,
+   "topic": "public corporations",
+   "implements": [
+    {
+     "id": "art/192",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/01c3de23-91bd-45a8-9325-b778670bf8d5/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act990_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/01c3de23-91bd-45a8-9325-b778670bf8d5/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2072",
+     "sha256": "dfd8bdafcf34613160a69bf5c9c17ff31d34e2a69ffb8646f9af77a80bad066d",
+     "bytes": 261570,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act990_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "pndcl326",
+   "title": "Divestiture of State Interests (Implementation) Law, 1993",
+   "number": "PNDCL 326",
+   "year": 1993,
+   "topic": "public corporations",
+   "implements": [
+    {
+     "id": "art/192",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act990",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/54ce92b8-2153-44a9-8a6c-03379206ae57/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl326_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/54ce92b8-2153-44a9-8a6c-03379206ae57/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2441",
+     "sha256": "517dd4d2a8be4216e7e6a2df2d3dfac9b2a0003e1c6be9c5ea78c9503ffec83c",
+     "bytes": 150362,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl326_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 990, s.36(1)(b)."
+  },
+  {
+   "id": "act479",
+   "title": "National Development Planning Commission Act, 1994",
+   "number": "Act 479",
+   "year": 1994,
+   "topic": "planning",
+   "implements": [
+    {
+     "id": "art/86",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/87",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a7db4bb2-cf6c-4906-8b3b-ecaf8ace947d/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act479_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a7db4bb2-cf6c-4906-8b3b-ecaf8ace947d/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1972",
+     "sha256": "1fad57f0f1696e843a5578ebc0198e3ce52f825902f7c2c28ad0aa3f8ee53213",
+     "bytes": 231396,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act479_1.txt"
+    },
+    {
+     "path": "sources/statutes/core/act479_2.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/8dafbe0d-50c3-4bc2-8b11-4f192b179142/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1972",
+     "sha256": "c4df32c02031069da5f8bdac416ecf3f7bafc67df8c6452dbca034704c5d9eaa",
+     "bytes": 443303,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act479_2.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act480",
+   "title": "National Development Planning (System) Act, 1994",
+   "number": "Act 480",
+   "year": 1994,
+   "topic": "planning",
+   "implements": [
+    {
+     "id": "art/87",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 936",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/76665ebc-99af-4fc1-8872-1b757b18c3bd/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act480_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/76665ebc-99af-4fc1-8872-1b757b18c3bd/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1911",
+     "sha256": "445e915f5f3668a7d44c698a88ec2c7c700596621c9f18e0bdedf8a6a3f7493b",
+     "bytes": 234994,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act480_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act550",
+   "title": "Public Office Holders (Declaration of Assets and Disqualification) Act, 1998",
+   "number": "Act 550",
+   "year": 1998,
+   "topic": "public office",
+   "implements": [
+    {
+     "id": "art/286",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/3950e49f-cfab-43c4-bca9-d080b05f2d01/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act550_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/3950e49f-cfab-43c4-bca9-d080b05f2d01/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2041",
+     "sha256": "cef932d45d790368467c6e4652453f5a41ef2cf33e8d10ba37c66bbdf4ab92e4",
+     "bytes": 250612,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act550_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "pndcl280",
+   "title": "Public and Political Party Office Holders (Declaration of Assets and Eligibility) Law, 1992",
+   "number": "PNDCL 280",
+   "year": 1992,
+   "topic": "public office",
+   "implements": [
+    {
+     "id": "art/286",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act550",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/97940d34-277b-4ca2-86b4-6ebdb061c1d9/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl280_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/97940d34-277b-4ca2-86b4-6ebdb061c1d9/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2638",
+     "sha256": "500f89ab1385ba8fa53c43281664388a1ba448a7b3d0831fa9a8bffa9aa824b0",
+     "bytes": 191401,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl280_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 550, s.15."
+  },
+  {
+   "id": "act350",
+   "title": "Police Service Act, 1970",
+   "number": "Act 350",
+   "year": 1970,
+   "topic": "police",
+   "implements": [
+    {
+     "id": "art/200",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/201",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/202",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/203",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/204",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "NRCD 303",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "PNDCL 126",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "Act 527",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/9c80104c-6a33-486d-adb3-c3397e5fdfb5/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act350_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/9c80104c-6a33-486d-adb3-c3397e5fdfb5/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2588",
+     "sha256": "4a11f25b72606915056763301e78fbb5ca1a903359af2227042efafc3f77b763",
+     "bytes": 554083,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act350_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "The Act 527 entry is an annotation in the Revised Edition on the text of the Police Council functions."
+  },
+  {
+   "id": "pndcl126",
+   "title": "Police Service (Pensions) Law, 1985",
+   "number": "PNDCL 126",
+   "year": 1985,
+   "topic": "police",
+   "implements": [
+    {
+     "id": "art/199",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/200",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "amendingAct",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/4f65ffd3-631c-4314-b217-820c040ef158/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl126_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/4f65ffd3-631c-4314-b217-820c040ef158/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2610",
+     "sha256": "3db23c7ed5420e0fd1904ea64aa28303480c3456c9cdd1d6de44b3ebd1114294",
+     "bytes": 45778,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl126_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "nrcd46",
+   "title": "Prisons Service Act, 1972",
+   "number": "NRCD 46",
+   "year": 1972,
+   "topic": "prisons",
+   "implements": [
+    {
+     "id": "art/205",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/206",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/207",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/208",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/209",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 735",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/a11e1e3f-4f76-4e57-935b-62908d6417a5/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/nrcd46_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/a11e1e3f-4f76-4e57-935b-62908d6417a5/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2622",
+     "sha256": "dfd3ef60d960fe90bccae83134e017ccc42245349e5b316ca9c9080017fc570f",
+     "bytes": 750602,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/nrcd46_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "pndcl168",
+   "title": "Prisons Service (Pensions) Law, 1987",
+   "number": "PNDCL 168",
+   "year": 1987,
+   "topic": "prisons",
+   "implements": [
+    {
+     "id": "art/199",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/205",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/bc4cc05c-9be2-46d3-aa16-2037bdbb4f5c/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/pndcl168_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/bc4cc05c-9be2-46d3-aa16-2037bdbb4f5c/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2613",
+     "sha256": "901d31759d1c8aaaa6e7f61ee14471b70c77a7e51a8d78cfd1e90d4e00debc13",
+     "bytes": 46662,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/pndcl168_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act105",
+   "title": "Armed Forces Act, 1962",
+   "number": "Act 105",
+   "year": 1962,
+   "topic": "armed forces",
+   "implements": [
+    {
+     "id": "art/210",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    },
+    {
+     "id": "art/211",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/212",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/213",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/214",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/215",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [
+    {
+     "act": "Act 131",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "NRCD 45",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "NRCD 125",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "NRCD 222",
+     "basis": "text",
+     "verified": true
+    },
+    {
+     "act": "PNDCL 63",
+     "basis": "text",
+     "verified": true
+    }
+   ],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/4659b66a-5f9d-45f9-98f6-50eec78e3ed3/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act105_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/4659b66a-5f9d-45f9-98f6-50eec78e3ed3/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2044",
+     "sha256": "8a0eeb3e01060015c5777c582b1793718e73a8e25ecec3b40187b31318d3004d",
+     "bytes": 392928,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act105_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act526",
+   "title": "Security and Intelligence Agencies Act, 1996",
+   "number": "Act 526",
+   "year": 1996,
+   "topic": "security",
+   "implements": [
+    {
+     "id": "art/83",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/84",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/85",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "reportedRepealed",
+   "repealed_by": "act1030",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/56b2738c-2865-4e1e-b8b2-e8883088c950/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act526_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/56b2738c-2865-4e1e-b8b2-e8883088c950/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2677",
+     "sha256": "a90905b961f65e94309f34d33015f7d00d60f5272551dc4feb67ee926cd945c9",
+     "bytes": 417927,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act526_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Search results say Act 1030 repealed it on 6 October 2020; Act 1030 was not read."
+  },
+  {
+   "id": "act1030",
+   "title": "Security and Intelligence Agencies Act, 2020",
+   "number": "Act 1030",
+   "year": 2020,
+   "topic": "security",
+   "implements": [
+    {
+     "id": "art/83",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/84",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/85",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "reportedRepealed",
+   "repealed_by": "act1168",
+   "amended_by": [],
+   "url": "https://ghalii.org/akn/gh/act/2020/1030/eng@2020-10-06",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "not verified",
+   "notes": "Press says it was replaced by Act 1168. No repeal clause read."
+  },
+  {
+   "id": "act1168",
+   "title": "Security and Intelligence Agencies Act, 2026",
+   "number": "Act 1168",
+   "year": 2026,
+   "topic": "security",
+   "implements": [
+    {
+     "id": "art/83",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/84",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/85",
+     "cited_in_saved_text": null,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "reportedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.myjoyonline.com/national-security-implications-of-the-security-and-intelligence-agencies-act-2026-act-1168-of-ghana/",
+   "files": [],
+   "text_obtained": false,
+   "verified": false,
+   "verified_basis": "not verified",
+   "notes": "Assent reported 31 March 2026; the number comes from one press opinion article. Text not found."
+  },
+  {
+   "id": "act1040",
+   "title": "National Signals Bureau Act, 2020",
+   "number": "Act 1040",
+   "year": 2020,
+   "topic": "security",
+   "implements": [
+    {
+     "id": "art/83",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    },
+    {
+     "id": "art/85",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/6fac01a1-28c7-400c-8008-3ff04c92a477/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act1040_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/6fac01a1-28c7-400c-8008-3ff04c92a477/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2004",
+     "sha256": "d6ca0d67cf6b6072561116c6648147297cd640341f0d6cb24be3b53540f1931c",
+     "bytes": 260909,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act1040_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act959",
+   "title": "Office of the Special Prosecutor Act, 2017",
+   "number": "Act 959",
+   "year": 2017,
+   "topic": "prosecution",
+   "implements": [
+    {
+     "id": "art/88",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://www.osp.gov.gh/media/Resources/act959.pdf",
+   "files": [
+    {
+     "path": "sources/statutes/core/act959_1.pdf",
+     "url": "https://www.osp.gov.gh/media/Resources/act959.pdf",
+     "source": "Office of the Special Prosecutor",
+     "sha256": "742eefc92953c783a71a2c1c95e09fded35d6bb3752dd6ff8b81cb81aafffe0d",
+     "bytes": 7546013,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act959_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Press reports the Supreme Court upheld it on 29 July 2026; judgment not read."
+  },
+  {
+   "id": "nrcd279",
+   "title": "Law Officers Act, 1974",
+   "number": "NRCD 279",
+   "year": 1974,
+   "topic": "prosecution",
+   "implements": [
+    {
+     "id": "art/88",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/2ec15c9a-957e-41ca-8325-dbf906359360/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/nrcd279_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/2ec15c9a-957e-41ca-8325-dbf906359360/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2462",
+     "sha256": "88e106fcf970768ccb29deb73eb9b0059a8d4df2c614d99f1505ddc0a9693c28",
+     "bytes": 50383,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/nrcd279_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act555",
+   "title": "State Proceedings Act, 1998",
+   "number": "Act 555",
+   "year": 1998,
+   "topic": "government liability",
+   "implements": [
+    {
+     "id": "art/293",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/cc8f756e-c6cf-4785-b5b1-27bfb1c23a9c/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act555_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/cc8f756e-c6cf-4785-b5b1-27bfb1c23a9c/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2679",
+     "sha256": "029932c4debfd9393c4c696a91ab38b794301ef684365f6db2b9686568f96b50",
+     "bytes": 277892,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act555_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "nrcd261",
+   "title": "Commissions of Inquiry (Implementation of Findings) Act, 1974",
+   "number": "NRCD 261",
+   "year": 1974,
+   "topic": "inquiries",
+   "implements": [
+    {
+     "id": "art/280",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": false
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/d8a80449-6c99-46df-9f98-8a9d0e34eeb2/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/nrcd261_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/d8a80449-6c99-46df-9f98-8a9d0e34eeb2/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2418",
+     "sha256": "151cea0623e699bb3223f5015ba07fdcb4699bad28c7dca996d292b56d2d1e4e",
+     "bytes": 655766,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/nrcd261_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act977",
+   "title": "Legal Aid Commission Act, 2018",
+   "number": "Act 977",
+   "year": 2018,
+   "topic": "legal aid",
+   "implements": [
+    {
+     "id": "art/294",
+     "cited_in_saved_text": true,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "presumedInForce",
+   "repealed_by": null,
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/83ff5edc-2782-45ac-b419-b8bff630e450/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act977_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/83ff5edc-2782-45ac-b419-b8bff630e450/content",
+     "source": "Parliament of Ghana repository, handle 123456789/1881",
+     "sha256": "e6e6b65ddc25a998a93483ecbd08e452f3af1d19c863b9f4a5ff814c0bd88c53",
+     "bytes": 281089,
+     "retrieved": "2026-12-27",
+     "text_kind": "textLayer",
+     "text_path": "sources/statutes/core/text/act977_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": ""
+  },
+  {
+   "id": "act542",
+   "title": "Legal Aid Scheme Act, 1997",
+   "number": "Act 542",
+   "year": 1997,
+   "topic": "legal aid",
+   "implements": [
+    {
+     "id": "art/294",
+     "cited_in_saved_text": false,
+     "article_mentions_legislation": true
+    }
+   ],
+   "status": "repealed",
+   "repealed_by": "act977",
+   "amended_by": [],
+   "url": "https://repository.parliament.gh/server/api/core/bitstreams/64ec1cc8-bad9-4914-9e8a-4cd2046fb328/content",
+   "files": [
+    {
+     "path": "sources/statutes/core/act542_1.pdf",
+     "url": "https://repository.parliament.gh/server/api/core/bitstreams/64ec1cc8-bad9-4914-9e8a-4cd2046fb328/content",
+     "source": "Parliament of Ghana repository, handle 123456789/2485",
+     "sha256": "8be41e2e9c72f833f8bc98197aa3fbeaf03b65856273b9b08fe2738ea73f94b7",
+     "bytes": 259402,
+     "retrieved": "2026-12-27",
+     "text_kind": "ocr",
+     "text_path": "sources/statutes/core/text/act542_1.txt"
+    }
+   ],
+   "text_obtained": true,
+   "verified": true,
+   "verified_basis": "number and title found in saved text",
+   "notes": "Repealed by Act 977, s.60(1)."
+  }
+ ]
+}

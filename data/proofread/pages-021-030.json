@@ -1,0 +1,878 @@
+{
+ "pdfPages": [
+  21,
+  30
+ ],
+ "pages": [
+  {
+   "pdfPage": 21,
+   "side": "left",
+   "printedPage": 11,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/12",
+    "art/13"
+   ]
+  },
+  {
+   "pdfPage": 21,
+   "side": "right",
+   "printedPage": 12,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/14"
+   ]
+  },
+  {
+   "pdfPage": 22,
+   "side": "left",
+   "printedPage": 13,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/14",
+    "art/15"
+   ]
+  },
+  {
+   "pdfPage": 22,
+   "side": "right",
+   "printedPage": 14,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/15",
+    "art/16",
+    "art/17"
+   ]
+  },
+  {
+   "pdfPage": 23,
+   "side": "left",
+   "printedPage": 15,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/17",
+    "art/18",
+    "art/19"
+   ]
+  },
+  {
+   "pdfPage": 23,
+   "side": "right",
+   "printedPage": 16,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/19"
+   ]
+  },
+  {
+   "pdfPage": 24,
+   "side": "left",
+   "printedPage": 17,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/19"
+   ]
+  },
+  {
+   "pdfPage": 24,
+   "side": "right",
+   "printedPage": 18,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/19"
+   ]
+  },
+  {
+   "pdfPage": 25,
+   "side": "left",
+   "printedPage": 19,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/19",
+    "art/20"
+   ]
+  },
+  {
+   "pdfPage": 25,
+   "side": "right",
+   "printedPage": 20,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/20"
+   ]
+  },
+  {
+   "pdfPage": 26,
+   "side": "left",
+   "printedPage": 21,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/20",
+    "art/21"
+   ]
+  },
+  {
+   "pdfPage": 26,
+   "side": "right",
+   "printedPage": 22,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/21"
+   ]
+  },
+  {
+   "pdfPage": 27,
+   "side": "left",
+   "printedPage": 23,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/21",
+    "art/22",
+    "art/23",
+    "art/24"
+   ]
+  },
+  {
+   "pdfPage": 27,
+   "side": "right",
+   "printedPage": 24,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/24",
+    "art/25",
+    "art/26"
+   ]
+  },
+  {
+   "pdfPage": 28,
+   "side": "left",
+   "printedPage": 25,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/27",
+    "art/28"
+   ]
+  },
+  {
+   "pdfPage": 28,
+   "side": "right",
+   "printedPage": 26,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/28",
+    "art/29",
+    "art/30"
+   ]
+  },
+  {
+   "pdfPage": 29,
+   "side": "left",
+   "printedPage": 27,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/31"
+   ]
+  },
+  {
+   "pdfPage": 29,
+   "side": "right",
+   "printedPage": 28,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/31",
+    "art/32"
+   ]
+  },
+  {
+   "pdfPage": 30,
+   "side": "left",
+   "printedPage": 29,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/32"
+   ]
+  },
+  {
+   "pdfPage": 30,
+   "side": "right",
+   "printedPage": 30,
+   "read": true,
+   "content": "text",
+   "provisions": [
+    "art/32",
+    "art/33"
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "id": "art/13",
+   "path": "(2)(d)",
+   "ours": "(d) in order to prevent the commission of a",
+   "scan": "(d) In order to prevent the commission of a",
+   "change": {
+    "ours": "in",
+    "scan": "In"
+   },
+   "pdfPage": 21,
+   "printedPage": 11,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(d) In order to prevent the commission of a"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/14",
+   "path": "(1)(g)",
+   "ours": "criminal offence under the laws of Ghana.",
+   "scan": "criminal offence under the laws of Ghana",
+   "change": {
+    "ours": ".",
+    "scan": ""
+   },
+   "pdfPage": 21,
+   "printedPage": 12,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "criminal offence under the laws of Ghana"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/14",
+   "path": "(2)",
+   "ours": "restricted or detained shall be informed immediately, in a language that he understands,",
+   "scan": "restricted or detained shall be informed immediately; in a language that he understands,",
+   "change": {
+    "ours": ",",
+    "scan": ";"
+   },
+   "pdfPage": 21,
+   "printedPage": 12,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "restricted or detained shall be informed immediately; in a language that he understands,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/14",
+   "path": "(4)",
+   "ours": "against him, he shall be released either unconditionally or upon reasonable conditions,",
+   "scan": "against him, he shall be released, either unconditionally or upon reasonable conditions,",
+   "change": {
+    "ours": "",
+    "scan": ","
+   },
+   "pdfPage": 22,
+   "printedPage": 13,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "against him, he shall be released, either unconditionally or upon reasonable conditions,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "neither reading found"
+   }
+  },
+  {
+   "id": "art/14",
+   "path": "(4)",
+   "ours": "upon reasonable conditions, including in particular, conditions reasonably necessary to ensure that he",
+   "scan": "upon reasonable conditions, including in particular conditions reasonably necessary to ensure that he",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 22,
+   "printedPage": 13,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "upon reasonable conditions, including in particular conditions reasonably necessary to ensure that he"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/16",
+   "path": "(3)(d)",
+   "ours": "part of normal communal or other civic obligations.",
+   "scan": "part of normal communal or other civic obligation.",
+   "change": {
+    "ours": "obligations",
+    "scan": "obligation"
+   },
+   "pdfPage": 22,
+   "printedPage": 14,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "part of normal communal or other civic obligation."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/17",
+   "path": "(3)",
+   "ours": "(3) For the purposes of this article, \"discriminate\"",
+   "scan": "(3) For the purpose of this article, \"discriminate\"",
+   "change": {
+    "ours": "purposes",
+    "scan": "purpose"
+   },
+   "pdfPage": 22,
+   "printedPage": 14,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(3) For the purpose of this article, \"discriminate\""
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/17",
+   "path": "(4)(b)",
+   "ours": "for matters relating to adoption, marriage, divorce, burial, devolution of property",
+   "scan": "for matters relating to adoption, marriage divorce, burial, devolution of property",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 23,
+   "printedPage": 15,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "for matters relating to adoption, marriage divorce, burial, devolution of property"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/17",
+   "path": "(4)(c)",
+   "ours": "(c) for the imposition of restrictions on the",
+   "scan": "for the imposition of restrictions on the",
+   "change": {
+    "ours": "(c)",
+    "scan": ""
+   },
+   "pdfPage": 23,
+   "printedPage": 15,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "for the imposition of restrictions on the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "The print has no marker (c), so its text runs on inside paragraph (b), and (d) follows. A citation of article 17(4)(c) has no printed counterpart."
+  },
+  {
+   "id": "art/19",
+   "path": "(2)(a)",
+   "ours": "(a) in the case of an offence other",
+   "scan": "a) in the case of an offence other",
+   "change": {
+    "ours": "(a)",
+    "scan": "a)"
+   },
+   "pdfPage": 23,
+   "printedPage": 16,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "a) in the case of an offence other"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/19",
+   "path": "(2)(d)",
+   "ours": "(d) be informed immediately in a language that he understands, and in detail,",
+   "scan": "(d) be informed immediately in a language he understands, and in detail;",
+   "change": {
+    "ours": "that",
+    "scan": ""
+   },
+   "pdfPage": 23,
+   "printedPage": 16,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(d) be informed immediately in a language he understands, and in detail;"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/19",
+   "path": "(2)(d)",
+   "ours": "that he understands, and in detail, of the nature of the offence charged",
+   "scan": "language he understands, and in detail; of the nature of the offence charged",
+   "change": {
+    "ours": ",",
+    "scan": ";"
+   },
+   "pdfPage": 23,
+   "printedPage": 16,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "language he understands, and in detail; of the nature of the offence charged"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as the scan"
+   }
+  },
+  {
+   "id": "art/19",
+   "path": "(3)(b)",
+   "ours": "court orders him to be removed for the trial to proceed in his absence.",
+   "scan": "court orders him to be removed for trial to proceed in his absence.",
+   "change": {
+    "ours": "the",
+    "scan": ""
+   },
+   "pdfPage": 24,
+   "printedPage": 17,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "court orders him to be removed for trial to proceed in his absence."
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/19",
+   "path": "(9)",
+   "ours": "(9) Paragraphs (a) and (b) of clause (2) of",
+   "scan": "(9) Paragraph (a) and (b) of clause (2) of",
+   "change": {
+    "ours": "Paragraphs",
+    "scan": "Paragraph"
+   },
+   "pdfPage": 24,
+   "printedPage": 17,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(9) Paragraph (a) and (b) of clause (2) of"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/19",
+   "path": "(21)",
+   "ours": "(21) For the purposes of this article \"criminal offence\" means a criminal",
+   "scan": "(21) For the purposes of this article; \"criminal offence\" means a criminal",
+   "change": {
+    "ours": "",
+    "scan": ";"
+   },
+   "pdfPage": 25,
+   "printedPage": 19,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "(21) For the purposes of this article; \"criminal offence\" means a criminal"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "neither reading found",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/21",
+   "path": "(4)(d)",
+   "ours": "freedom of entry into Ghana, or of movement in Ghana, of a person",
+   "scan": "freedom of entry into Ghana, or movement in Ghana, of a person",
+   "change": {
+    "ours": "of",
+    "scan": ""
+   },
+   "pdfPage": 26,
+   "printedPage": 22,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "freedom of entry into Ghana, or movement in Ghana, of a person"
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "alreadyRecorded": true
+  },
+  {
+   "id": "art/21",
+   "path": "(4)+tail",
+   "ours": "except so far as that provision or, as the case may be, the",
+   "scan": "except so far as that provision or as the case may be, the",
+   "change": {
+    "ours": ",",
+    "scan": ""
+   },
+   "pdfPage": 26,
+   "printedPage": 22,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "except so far as that provision or as the case may be, the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/21",
+   "path": "(5)",
+   "ours": "of clause (4) of this article, requests at any time during the period of",
+   "scan": "of clause (4) of this article, request at any time during the period of",
+   "change": {
+    "ours": "requests",
+    "scan": "request"
+   },
+   "pdfPage": 26,
+   "printedPage": 22,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "of clause (4) of this article, request at any time during the period of"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/21",
+   "path": "(6)",
+   "ours": "restriction as it considers necessary or expedient.",
+   "scan": "restriction as it considers necessary or expedient,",
+   "change": {
+    "ours": ".",
+    "scan": ","
+   },
+   "pdfPage": 27,
+   "printedPage": 23,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "restriction as it considers necessary or expedient,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/24",
+   "path": "(3)",
+   "ours": "(3) Every worker has a right to form or join a trade union of his",
+   "scan": "(3) Every worker has a right to for or join a trade union of his",
+   "change": {
+    "ours": "form",
+    "scan": "for"
+   },
+   "pdfPage": 27,
+   "printedPage": 23,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(3) Every worker has a right to for or join a trade union of his"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   },
+   "meaning": "misprintOnly",
+   "note": "\"for\" for \"form\"; as printed, the right to form a trade union is lost."
+  },
+  {
+   "id": "art/25",
+   "path": "(2)",
+   "ours": "and in accordance with such conditions as may be provided by law.",
+   "scan": "and in accordance with such conditions as my be provided by law.",
+   "change": {
+    "ours": "may",
+    "scan": "my"
+   },
+   "pdfPage": 27,
+   "printedPage": 24,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "and in accordance with such conditions as my be provided by law."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/28",
+   "path": "(1)(c)",
+   "ours": "the interest of the children are paramount;",
+   "scan": "the interest of the children are paramount.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 28,
+   "printedPage": 25,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the interest of the children are paramount."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/28",
+   "path": "(5)",
+   "ours": "(5) For the purposes of this article, \"child\"",
+   "scan": "(5) For the purpose of this article, \"child\"",
+   "change": {
+    "ours": "purposes",
+    "scan": "purpose"
+   },
+   "pdfPage": 28,
+   "printedPage": 26,
+   "class": "ourError",
+   "secondReading": {
+    "agrees": true,
+    "text": "(5) For the purpose of this article, \"child\""
+   },
+   "confidence": "high",
+   "support": "scan alone",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/32",
+   "path": "(1)(a)",
+   "ours": "restriction or detention, be furnished with a statement in writing specifying in detail the",
+   "scan": "restriction or detention, be furnished with statement in writing specifying in details the",
+   "change": {
+    "ours": "a",
+    "scan": ""
+   },
+   "pdfPage": 29,
+   "printedPage": 28,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "restriction or detention, be furnished with statement in writing specifying in details the"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/32",
+   "path": "(1)(a)",
+   "ours": "with a statement in writing specifying in detail the grounds upon which he is restricted",
+   "scan": "furnished with statement in writing specifying in details the grounds upon which he is restricted",
+   "change": {
+    "ours": "detail",
+    "scan": "details"
+   },
+   "pdfPage": 29,
+   "printedPage": 28,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "furnished with statement in writing specifying in details the grounds upon which he is restricted"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/32",
+   "path": "(1)(a)",
+   "ours": "interpreted to the person restricted or detained;",
+   "scan": "interpreted to the person restricted or detained.",
+   "change": {
+    "ours": ";",
+    "scan": "."
+   },
+   "pdfPage": 29,
+   "printedPage": 28,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "interpreted to the person restricted or detained."
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/32",
+   "path": "(1)(c)",
+   "ours": "(c) not more than ten days after the commencement of his",
+   "scan": "(c) not more that ten days after the commencement of his",
+   "change": {
+    "ours": "than",
+    "scan": "that"
+   },
+   "pdfPage": 29,
+   "printedPage": 28,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(c) not more that ten days after the commencement of his"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/32",
+   "path": "(1)(c)",
+   "ours": "the grounds of his restriction or detention;",
+   "scan": "the grounds of his restriction or detention,",
+   "change": {
+    "ours": ";",
+    "scan": ","
+   },
+   "pdfPage": 30,
+   "printedPage": 29,
+   "class": "punctuationOnly",
+   "secondReading": {
+    "agrees": true,
+    "text": "the grounds of his restriction or detention,"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  },
+  {
+   "id": "art/33",
+   "path": "(2)",
+   "ours": "(1) of this article, issue such directions or orders or writs including writs or",
+   "scan": "(1) of this article, issue such direction or orders or writs including writs or",
+   "change": {
+    "ours": "directions",
+    "scan": "direction"
+   },
+   "pdfPage": 30,
+   "printedPage": 30,
+   "class": "scanMisprint",
+   "secondReading": {
+    "agrees": true,
+    "text": "(1) of this article, issue such direction or orders or writs including writs or"
+   },
+   "confidence": "high",
+   "otherCopies": {
+    "osp": "reads as ours",
+    "icla": "reads as ours"
+   }
+  }
+ ]
+}

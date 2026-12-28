@@ -1,0 +1,18 @@
+---
+layout: base.njk
+pagination: { data: model.acts, size: 1, alias: act }
+permalink: "/amendments/{{ act.slug }}/"
+eleventyComputed:
+  title: "{{ act.number }}"
+---
+{% import "macros.njk" as m %}
+<h1>{{ act.short_title }}</h1>
+<p>{{ act.number }}. Signed {{ act.date_of_assent | date }}, published in the Gazette {{ act.date_of_gazette_notification | date }}.</p>
+<nav aria-label="Articles changed by this Act">
+<h2>Articles changed</h2>
+<ul>{% for a in act.affectedArticles %}<li><a href="{{ a.url }}">Article {{ a.num }}: {{ a.title }}</a></li>{% endfor %}</ul>
+</nav>
+{% for section in act.sections %}
+<section><h2><a href="/article/{{ section.changes[0].article }}/">Article {{ section.changes[0].article }}</a></h2>
+{% for item in section.changes %}{{ m.change(item) }}{% endfor %}</section>
+{% endfor %}

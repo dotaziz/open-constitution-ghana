@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: What we found in the text
+description: Gaps, unclear wording and small slips found in Ghana's Constitution and in some Acts, with the arguments against each one.
+permalink: /findings/
+---
+{% macro card(item) %}
+<article class="finding" id="{{ item.id }}">
+  <h3>{{ item.title }}</h3>
+  <p>{{ item.summary }}</p>
+  {% if item.certainty or item.needsLawyer %}<p class="status">{{ item.certainty }}{% if item.needsLawyer %} A lawyer should confirm what it means.{% endif %}</p>{% endif %}
+  <p>{% for a in item.links %}<a href="{{ a.url }}">{{ a.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+  <details><summary>The full note and the case against it</summary>
+    <h4>The words</h4>
+    {% for p in item.provisions %}<blockquote><p>{{ p.quote }}</p><p class="source-reference"><a href="{{ p.url }}">{{ p.name }}</a></p></blockquote>{% endfor %}
+    <h4>What we say</h4><p>{{ item.statement }}</p>
+    {% if findingElsewhere[item.id] %}<h4>What others have said</h4><p>{{ findingElsewhere[item.id].text }} <a href="{{ findingElsewhere[item.id].url }}">{{ findingElsewhere[item.id].source }}</a></p>{% endif %}
+    <h4>Why it may not be a problem</h4><p>{{ item.bestCounterargument }}</p>
+    {% if item.lawyerQuestion %}<h4>Question for a lawyer</h4><p>{{ item.lawyerQuestion }}</p>{% endif %}
+  </details>
+</article>
+{% endmacro %}
+<h1>What we found in the text</h1>
+<p>We searched the Constitution for rules that clash, leave something out or use unclear words. We found {{ model.findings.main.length + model.findings.minor.length }} points worth noting. Most are gaps or unclear wording. In a few places two articles read differently, and the usual rules for reading a law seem to settle them. This list is what we found. It does not show that nothing else is there.</p>
+<p class="rule hard">Not yet verified by a lawyer. This is not legal advice.</p>
+<ul class="jump findings-jump">
+  <li><a href="#matter">Points that may matter</a> <span class="count">{{ model.findings.main.length }}</span></li>
+  <li><a href="#minor">Smaller points</a> <span class="count">{{ model.findings.minor.length }}</span></li>
+  <li><a href="#acts">Slips in ordinary Acts</a> <span class="count">{{ model.findings.acts.length }}</span></li>
+  <li><a href="#sound">What fits together</a> <span class="count">{{ model.findings.sound.length }}</span></li>
+  <li><a href="#dropped">Ideas we dropped</a> <span class="count">{{ model.findings.dropped.length }}</span></li>
+</ul>
+<section id="matter"><h2>Points that may matter</h2>{% for item in model.findings.main %}{{ card(item) }}{% endfor %}</section>
+<section id="minor"><h2>Smaller points</h2>{% for item in model.findings.minor %}{{ card(item) }}{% endfor %}</section>
+<section id="acts"><h2>Slips in ordinary Acts</h2>
+<p>We checked references in the Acts we could save. These are mistakes in printed references, confirmed on the page. Most have no legal effect. We did not check them against the Gazette.</p>
+{% for item in model.findings.acts %}
+<article class="finding" id="{{ item.id }}"><h3>{{ item.name }}</h3>
+<p class="status">{{ item.at }}</p><p>{{ item.claim }}</p><p>{{ item.reading }}</p></article>
+{% endfor %}</section>
+<section id="sound"><h2>What fits together</h2>
+<p>The search also confirmed that some things work as they should.</p>
+{% for item in model.findings.sound %}<article class="finding"><h3>{{ item.title }}</h3><p>{{ item.statement }}</p></article>{% endfor %}</section>
+<section id="dropped"><h2>Ideas we dropped</h2>
+<p>These looked like problems at first. We checked and rejected them, and we list them so that nobody has to repeat the work.</p>
+{% for item in model.findings.dropped %}<details class="dropped"><summary>{{ item.title }}</summary><p>{{ item.reason }}</p></details>{% endfor %}</section>
+{% if not config.readOnly or config.reportUrl %}<p>Think we got one wrong? <a href="{{ config.reportUrl if config.readOnly else '/suggest/' }}">Tell us</a>, with a source.</p>{% endif %}

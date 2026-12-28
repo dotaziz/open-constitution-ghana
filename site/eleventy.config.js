@@ -1,0 +1,42 @@
+export default function (config) {
+  config.addPassthroughCopy({ "src/assets": "assets", "src/_headers": "_headers" });
+  for (const family of ["andika", "gentium-book-plus"]) {
+    for (const subset of ["latin", "latin-ext"]) {
+      for (const weight of ["400", "700"]) {
+        const file = `${family}-${subset}-${weight}-normal.woff2`;
+        config.addPassthroughCopy({
+          [`node_modules/@fontsource/${family}/files/${file}`]: `assets/fonts/${file}`,
+        });
+      }
+    }
+  }
+  // These pages need the Worker, so a read-only build leaves them out.
+  if (process.env.READ_ONLY === "1") {
+    for (const page of ["suggest", "suggestions", "review"]) config.ignores.add(`src/${page}.njk`);
+  }
+  // A project page on GitHub is served from a subfolder, so root links need its name in front.
+  const base = (process.env.BASE_PATH ?? "").replace(/\/$/, "");
+  if (base) {
+    config.addTransform("base-path", (content, path) =>
+      path?.endsWith(".html")
+        ? content.replaceAll(/( (?:href|src|action)=")\/(?!\/)/g, `$1${base}/`)
+        : content,
+    );
+  }
+  config.addWatchTarget("../data/");
+  config.addFilter("date", (iso) => {
+    const [year, month, day] = iso.split("-").map(Number);
+    const options = { year: "numeric", timeZone: "UTC" };
+    if (month) options.month = "long";
+    if (day) options.day = "numeric";
+    return new Intl.DateTimeFormat("en-GB", options).format(
+      Date.UTC(year, (month || 1) - 1, day || 1),
+    );
+  });
+
+  return {
+    dir: { input: "src", output: "_site" },
+    htmlTemplateEngine: "njk",
+    markdownTemplateEngine: "njk",
+  };
+}
