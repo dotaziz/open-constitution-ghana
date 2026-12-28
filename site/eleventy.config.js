@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+
 export default function (config) {
   config.addPassthroughCopy({ "src/assets": "assets", "src/_headers": "_headers" });
   for (const family of ["andika", "gentium-book-plus"]) {
@@ -14,6 +17,20 @@ export default function (config) {
   if (process.env.READ_ONLY === "1") {
     for (const page of ["suggest", "suggestions", "review"]) config.ignores.add(`src/${page}.njk`);
   }
+  // Hosts may cache assets for hours, so their address changes whenever their content does.
+  const version = (name) =>
+    createHash("sha256")
+      .update(readFileSync(new URL(`src/assets/${name}`, import.meta.url)))
+      .digest("hex")
+      .slice(0, 8);
+  config.addTransform("asset-version", (content, path) =>
+    path?.endsWith(".html")
+      ? content.replaceAll(
+          /"\/assets\/([\w-]+\.(?:css|js|svg))"/g,
+          (_, name) => `"/assets/${name}?v=${version(name)}"`,
+        )
+      : content,
+  );
   // A project page on GitHub is served from a subfolder, so root links need its name in front.
   const base = (process.env.BASE_PATH ?? "").replace(/\/$/, "");
   if (base) {
