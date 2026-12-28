@@ -5,8 +5,9 @@
 A plain website for reading Ghana's 1992 Constitution: every article, what changed in 1996, bills to amend it, the 2026
 review proposals beside the Government's position, and points found in the wording.
 
-**The text is unofficial and nothing here is legal advice.** No copy proven to be the official Gazette print was found,
-and no lawyer has reviewed the findings. This is an independent project, not a government one.
+> **Disclaimer:** Independent computational law and formal verification research project, not legal advice.
+
+The text is unofficial: no copy proven to be the official Gazette print was found. No lawyer has reviewed the findings.
 
 The checking itself (Lean 4 proofs, tools, sources and review logs) is in
 [lean-ghana-constitution](https://github.com/dotaziz/lean-ghana-constitution).
