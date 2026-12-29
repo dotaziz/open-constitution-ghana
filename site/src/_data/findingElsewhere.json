@@ -15,8 +15,12 @@
     "url": "/bills/2016-election-date/"
   },
   "vice-president-vacancy": {
-    "text": "The government's 2014 amendment bill tried to fill this gap: the President would name a new Vice-President within fourteen days, with Parliament's approval. The bill did not become law.",
-    "source": "The 2014 bill",
-    "url": "/bills/2014-entrenched/"
+    "text": "The government set out to fill this gap in its 2012 White Paper on the Constitution Review Commission's report. It accepted a new clause for article 60: if the Vice-President dies, resigns or is removed, the President appoints a new one within 14 days, with Parliament's approval. A 2014 bill had a similar rule, but it did not become law.",
+    "source": "The White Paper",
+    "url": "https://rodra.co.za/images/countries/ghana/research/WHITE%20PAPER%20%20ON%20THE%20REPORT%20OF%20THE%20CONSTITUTION%20REVIEW%20COMMISSION%20PRESENTED%20TO%20THE%20PRESIDENT%20.pdf",
+    "also": {
+      "source": "The 2014 bill",
+      "url": "/bills/2014-entrenched/"
+    }
   }
 }

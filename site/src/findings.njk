@@ -14,7 +14,7 @@ permalink: /findings/
     <h4>The words</h4>
     {% for p in item.provisions %}<blockquote><p>{{ p.quote }}</p><p class="source-reference"><a href="{{ p.url }}">{{ p.name }}</a></p></blockquote>{% endfor %}
     <h4>What we say</h4><p>{{ item.statement }}</p>
-    {% if findingElsewhere[item.id] %}<h4>What others have said</h4><p>{{ findingElsewhere[item.id].text }} <a href="{{ findingElsewhere[item.id].url }}">{{ findingElsewhere[item.id].source }}</a></p>{% endif %}
+    {% if findingElsewhere[item.id] %}<h4>What others have said</h4><p>{{ findingElsewhere[item.id].text }} <a href="{{ findingElsewhere[item.id].url }}">{{ findingElsewhere[item.id].source }}</a>{% if findingElsewhere[item.id].also %}, <a href="{{ findingElsewhere[item.id].also.url }}">{{ findingElsewhere[item.id].also.source }}</a>{% endif %}</p>{% endif %}
     <h4>Why it may not be a problem</h4><p>{{ item.bestCounterargument }}</p>
     {% if item.lawyerQuestion %}<h4>Question for a lawyer</h4><p>{{ item.lawyerQuestion }}</p>{% endif %}
   </details>
